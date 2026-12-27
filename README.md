@@ -1,0 +1,82 @@
+![Took: a dragon flies past a mountain at sunset, with a road leading up to it](assets/took.webp)
+
+<h1 align="center">Three long films. One short book. One movie.</h1>
+
+<p align="center">
+Took is a fan cut that follows the book’s 19 chapters through the three films made from it.<br>
+It is 4 h 47 min long. The films are 8 h 53 min.
+</p>
+
+<p align="center">
+<a href="https://fanscut.com/community/jhd3197/took/"><img src="https://fanscut.com/badge/open-in-fanscut.svg" width="196" height="40" alt="Open in FansCut"></a>
+</p>
+
+<p align="center">
+There is no video here. Took is a list of times, and <a href="https://github.com/jhd3197/FansCut">FansCut</a><br>
+makes the movie on your computer from your own copies.
+</p>
+
+![Where every scene comes from: film 1 gives 1 h 53 min, film 2 gives 1 h 26 min and film 3 gives 1 h 28 min](assets/scenes.svg)
+
+## What it’s like
+
+- **The dragon comes first.** The mountain falls, then it’s a quiet morning with a wizard at the gate.
+- **The dinner plays straight through,** with no flashback in the middle.
+- **The riddles in the dark are whole.** Nothing is cut from that scene.
+- **It ends at home,** right after the journey, without the jump to years later.
+
+## What’s left out
+
+About four hours, most of it added for the films:
+
+- the pale orc’s hunt through films 1 and 2
+- the wizards’ council, and everything at the dark fortress
+- the love story
+- the chase through the forges, and the golden statue
+- a lot of the extra fighting
+
+The [outline](outline.md) goes through it scene by scene, with notes on why. It gives away the whole story.
+
+## Make it
+
+1. [Get FansCut](https://fanscut.com/install/). It’s free. If you already have it, update it first.
+2. Have the three films below in your library.
+3. Press **Open in FansCut** above. You can also open **Discover** in FansCut, choose **Add by repo URL** and paste `https://github.com/jhd3197/took`.
+4. Build it. FansCut can put the finished movie in Plex. Your own files stay as they are.
+
+| | Edition | Length | In Took |
+|---|---|---|---|
+| [Film 1](https://www.themoviedb.org/movie/49051) | Extended | 3 h 02 min | 1 h 53 min |
+| [Film 2](https://www.themoviedb.org/movie/57158) | Extended | 3 h 07 min | 1 h 26 min |
+| [Film 3](https://www.themoviedb.org/movie/122917) | Extended | 2 h 44 min | 1 h 28 min |
+
+## Good to know
+
+Took is still a draft.
+
+- **Other releases:** I timed it on my copies. Every cut has a fingerprint of the sound and the picture around it, so FansCut can find the same spot in yours, even if your copy starts a little earlier or later. It does this by itself before it builds.
+- **Subtitles** come from your copies. FansCut carries over text subtitles, but not picture subtitles.
+- **Credits:** the movie ends without any for now.
+
+## What I want to try next
+
+These are ideas. Neither is in Took yet.
+
+- **A better picture** for the few computer-made shots that aged badly, using an AI model on your own computer.
+- **A song video:** one of the films’ own songs, with scenes from the journey over it.
+
+## Tell me what’s wrong
+
+If a cut feels off, or a scene should be in or out, [open an issue](https://github.com/jhd3197/took/issues). Use the code from the [outline](outline.md), like A17, so I know which scene you mean.
+
+## Make your own
+
+Fork this repository, change the cut in FansCut’s editor, export it over `fanscut.json` and put your name in `credits`. You can use the times, the notes and the drawings for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). The version to watch is on `main`. I work on the next one on `dev`.
+
+## Fair play
+
+This repository has times, notes and original drawings. It has no video, sound, subtitles or posters from the films, and please keep it that way in a fork. Took comes from my own reading of the book and the films, and isn’t copied from another fan edit.
+
+If you like it, buy the films and read the book.
+
+[![Back to FansCut](assets/back-to-fanscut.webp)](https://github.com/jhd3197/FansCut)
