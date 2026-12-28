@@ -12,8 +12,8 @@ It is 5 h 12 min long with the credits. The films are 8 h 53 min.
 </p>
 
 <p align="center">
-There is no video here. Took is a list of times, and <a href="https://github.com/jhd3197/FansCut">FansCut</a><br>
-makes the movie on your computer from your own copies.
+Took is made with <a href="https://github.com/jhd3197/FansCut">FansCut</a>, a free app. There is no video here, only a list of times.<br>
+FansCut reads it and makes the movie on your computer, from your own copies of the films.
 </p>
 
 ![Where every scene comes from: film 1 gives 2 h 00 min, film 2 gives 1 h 31 min and film 3 gives 1 h 41 min](assets/scenes.svg)
@@ -37,12 +37,14 @@ More than three and a half hours, most of it added for the films:
 
 The [outline](outline.md) goes through it scene by scene, with notes on why. It gives away the whole story.
 
-## Make it
+## What you need
 
-1. [Get FansCut](https://fanscut.com/install/). It’s free. If you already have it, update it first.
-2. Have the three films below in your library.
-3. Press **Open in FansCut** above. You can also open **Discover** in FansCut, choose **Add by repo URL** and paste `https://github.com/jhd3197/took`.
-4. Build it. FansCut can put the finished movie in Plex. Your own files stay as they are.
+- **The three films below,** each as a file on your computer or server, in the Extended edition. Discs and streaming apps don’t work.
+- **[FansCut](https://fanscut.com/install/),** a free app. On Windows and Linux you need a version newer than 0.1.11, because the 0.1.11 downloads can’t build a cut. On a Mac or in Docker, 0.1.11 works too.
+- **Free space:** about 40 GB for a 1080p movie, or about 90 GB to keep 4K and HDR. The movie itself takes half of that. Your films’ own size comes on top.
+- **Time:** up to three hours with an NVIDIA graphics card. Without one it can take half a day in 1080p, and more than a day in 4K.
+
+You don’t need Plex. If you have it, FansCut can put the movie there.
 
 | | Edition | Length | In Took |
 |---|---|---|---|
@@ -50,11 +52,28 @@ The [outline](outline.md) goes through it scene by scene, with notes on why. It 
 | [Film 2](https://www.themoviedb.org/movie/57158) | Extended | 3 h 07 min | 1 h 31 min |
 | [Film 3](https://www.themoviedb.org/movie/122917) | Extended | 2 h 44 min | 1 h 41 min |
 
+## Make it
+
+1. [Get FansCut](https://fanscut.com/install/). If you already have it, update it first.
+2. Show it your films. It finds Plex and Radarr by itself. For a normal folder, go to **Settings**, then **Sources**. Each film needs a folder of its own in there.
+3. Press **Open in FansCut** above. You can also open **Discover** in FansCut, choose **Add by repo URL** and paste `https://github.com/jhd3197/took`.
+4. Build it. FansCut shows how long it takes and how big it gets on your computer. Your own files stay as they are.
+
+### Or let your AI help you
+
+If you have the three films, give your AI this link and ask it to help you:
+
+```
+https://github.com/jhd3197/took
+```
+
+An agent on your computer, such as Claude Code or Codex, can do the steps with you. One in a chat window can tell you what to press. [AGENTS.md](AGENTS.md) has everything it needs to know.
+
 ## Good to know
 
 Took is still a draft.
 
-- **Other releases:** I timed it on my copies. Every cut has a fingerprint of the sound and the picture around it, so FansCut can find the same spot in yours, even if your copy starts a little earlier or later. It does this by itself before it builds.
+- **Other releases:** I timed it on my copies. Every cut point has a fingerprint of the sound and the picture around it, so FansCut can find the same spot in yours, even if your copy starts a little earlier or later. It does this by itself before it builds.
 - **Subtitles** come from your copies. FansCut carries over text subtitles, but not picture subtitles.
 - **Credits:** they are the ones from film 3, with its song.
 
