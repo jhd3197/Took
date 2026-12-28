@@ -10,18 +10,18 @@ Every scene has a code: **A** is film 1, **D** is film 2 and **B** is film 3. Th
 - **One movie.** No parts and no break.
 - **The Extended films.** Some scenes from the book are only in those, like D06, D09 and B48.
 - **The dragon first.** The mountain falls, and then you meet Bilbo. The dinner plays straight through.
-- **Azog only at the end.** In the book he is long dead. He is gone from films 1 and 2, but film 3 can’t do without him, so he is there as the orc leader in the battle.
+- **Less of Azog.** In the book he is long dead. In Took he hunts the dwarves up to Beorn’s house, because without the fight under the burning trees you don’t know why Thorin is hurt, or why he thanks Bilbo. Then he is gone until the battle in film 3.
 - **Four dwarves stay in the town.** In the book all thirteen go on. In the films these four are missing from every scene inside the mountain, so Took shows why.
-- **It ends at home.** The visit years later is left out.
+- **It ends at home.** The visit years later is left out. The map on the desk leads into the credits.
 
 ## How long it is
 
 | | Film | In Took | Left out |
 |---|---|---|---|
-| Film 1 | 3 h 02 min | 1 h 53 min | 1 h 09 min |
-| Film 2 | 3 h 07 min | 1 h 26 min | 1 h 41 min |
-| Film 3 | 2 h 44 min | 1 h 28 min | 1 h 16 min |
-| **All** | **8 h 53 min** | **4 h 47 min** | **4 h 06 min** |
+| Film 1 | 3 h 02 min | 2 h 00 min | 1 h 02 min |
+| Film 2 | 3 h 07 min | 1 h 31 min | 1 h 36 min |
+| Film 3 | 2 h 44 min | 1 h 41 min | 1 h 03 min |
+| **All** | **8 h 53 min** | **5 h 12 min** | **3 h 41 min** |
 
 The times in the tables are rounded to the second. The exact ones are in `fanscut.json`.
 
@@ -84,23 +84,25 @@ In the book, but not in the films in a way I could use: the elves singing in the
 | A38 | Bilbo falls, the ring slips on | 2:25:37 – 2:26:30 | 0:52 |  |
 | A40 | Bilbo spares Gollum | 2:30:48 – 2:33:01 | 2:14 |  |
 
-### 6. Wolves and eagles (9:47)
+### 6. Wolves and eagles (16:54)
 
 | | Scene | In the film | In Took | Notes |
 |---|---|---|---|---|
 | A41 | Outside again: where is Bilbo? | 2:33:01 – 2:35:57 | 2:56 | Gandalf's smile moved to the end. Then the howl, from A42 |
 | A42 | Wargs; up the trees | 2:35:57 – 2:38:04 | 2:07 | One line from A19 tells you who the wolves are, over a shot of their leader |
-| A44 | Burning pine cones; the trees fall | 2:39:09 – 2:41:55 | 1:53 | Skips the shots of Azog |
-| A46 | The Eagles rescue them | 2:44:30 – 2:48:02 | 1:48 | Skips Azog, and Thorin lying hurt |
-| A47 | On the Carrock; the Lonely Mountain in sight | 2:48:02 – 2:51:16 | 1:04 | Starts after Thorin's apology, which only makes sense with the duel |
+| A44 | Burning pine cones; the trees fall | 2:39:09 – 2:41:55 | 2:29 | Starts after Azog has ridden in |
+| A45 | Thorin charges Azog; Bilbo saves him | 2:41:55 – 2:44:30 | 2:35 | Not in the book, but the next two scenes need it |
+| A46 | The Eagles rescue them | 2:44:30 – 2:48:02 | 3:32 |  |
+| A47 | On the Carrock: Thorin thanks Bilbo; the Lonely Mountain in sight | 2:48:02 – 2:51:19 | 3:16 |  |
 
 In the book, but not in the films in a way I could use: the goblins' song under the trees, the night in the Eagles' nest.
 
-### 7. The skin-changer (11:10)
+### 7. The skin-changer (14:23)
 
 | | Scene | In the film | In Took | Notes |
 |---|---|---|---|---|
-| D03 | Inside Beorn's house: "He's a skin-changer" | 0:10:16 – 0:12:08 | 1:09 | Keeps Gandalf's explanation |
+| D02 | The orc pack is close; the bear chases them to a house | 0:07:33 – 0:10:16 | 2:31 | Not in the book. Without it they were suddenly indoors. Skips the film's title |
+| D03 | Inside Beorn's house: "He's a skin-changer" | 0:10:16 – 0:12:08 | 1:51 |  |
 | D05 | The bear becomes a man at dawn | 0:15:39 – 0:16:11 | 0:32 |  |
 | D06 | The dwarves are introduced in pairs | 0:16:11 – 0:20:52 | 4:41 | Straight from the book |
 | D07 | Beorn agrees to help | 0:20:52 – 0:25:58 | 1:38 | Keeps the warning about the forest, skips Azog and Dol Guldur |
@@ -118,7 +120,7 @@ In the book, but not in the films in a way I could use: the goblins' song under 
 
 In the book, but not in the films in a way I could use: the elf feasts that vanish when approached.
 
-### 9. Barrels (10:34)
+### 9. Barrels (11:44)
 
 | | Scene | In the film | In Took | Notes |
 |---|---|---|---|---|
@@ -126,7 +128,7 @@ In the book, but not in the films in a way I could use: the elf feasts that vani
 | D15 | Thorin before the Elvenking | 0:49:45 – 0:52:52 | 3:07 | End of chapter 8 in the book |
 | D16 | "A deal was our only hope" | 0:52:52 – 0:53:19 | 0:26 |  |
 | D18 | Drunk guards; Bilbo frees the dwarves; the barrels | 0:58:07 – 1:01:34 | 3:27 |  |
-| D19 | Down the river | 1:01:34 – 1:08:41 | 2:53 | The hardest one to shorten. Kili is wounded at the gate and that matters later, so some elves and orcs are still in it |
+| D19 | Down the river | 1:01:34 – 1:08:41 | 4:03 | The orcs aren't in the book. Kili is wounded at the gate and that matters later, so the fight plays whole up to there. The long chase after it is out |
 
 In the book, but not in the films in a way I could use: Bilbo's weeks living unseen in the palace.
 
@@ -242,13 +244,14 @@ In the book, but not in the films in a way I could use: the talking raven.
 
 In the book, but not in the films in a way I could use: the stay with Beorn at midwinter.
 
-### 19. Home (5:47)
+### 19. Home (18:52)
 
 | | Scene | In the film | In Took | Notes |
 |---|---|---|---|---|
 | B50 | Gandalf leaves Bilbo at the Shire | 2:24:19 – 2:26:00 | 1:41 | Uses the book's closing line |
 | B51 | The auction at Bag End | 2:26:00 – 2:28:20 | 2:20 |  |
-| B52 | Home again | 2:28:20 – 2:30:05 | 1:45 | The end |
+| B52 | Home again | 2:28:20 – 2:30:05 | 1:44 | Its music plays on over the map |
+| B54 | The credits, with the song | 2:30:46 – 2:43:53 | 13:07 | Film 3's own. The map on the desk turns into a drawing, and they start |
 
 In the book, but not in the films in a way I could use: the stop in Rivendell, Balin's visit years later.
 
@@ -273,8 +276,7 @@ None of these come from a chapter of the book. A few bits are used after all, an
 | A27 | Gandalf and Elrond argue; the White Council | 1:42:13 – 1:50:24 | 8:11 | The book only mentions the council, in chapter 19 |
 | A29 | Galadriel and Gandalf: "Why the halfling?" | 1:50:52 – 1:53:09 | 2:18 |  |
 | A43 | Azog rides in | 2:38:04 – 2:39:09 | 1:06 |  |
-| A45 | Thorin charges Azog; Bilbo saves him | 2:41:55 – 2:44:30 | 2:35 | Goes with the rest of Azog's hunt |
-| A48 | The thrush; Smaug's eye opens | 2:51:16 – 2:52:17 | 1:00 |  |
+| A48 | The thrush; Smaug's eye opens | 2:51:19 – 2:52:17 | 0:58 |  |
 | A49 | Credits | 2:52:17 – 3:02:27 | 10:11 |  |
 
 ### Film 2
@@ -282,7 +284,6 @@ None of these come from a chapter of the book. A few bits are used after all, an
 | | Scene | In the film | Length | Notes |
 |---|---|---|---|---|
 | D01 | Logos; Gandalf meets Thorin at Bree | 0:00:00 – 0:07:33 | 7:33 | Not in this book |
-| D02 | Orc pack and the bear chase | 0:07:33 – 0:10:16 | 2:44 |  |
 | D04 | Azog in the woods; Dol Guldur; Bolg | 0:12:08 – 0:15:39 | 3:31 | Includes a short shot of Bilbo awake with the ring |
 | D17 | Thranduil and Tauriel; orcs; Kili's stone and the stars | 0:53:19 – 0:58:07 | 4:48 |  |
 | D20 | Gandalf and Radagast at the High Fells | 1:08:41 – 1:12:21 | 3:40 |  |
@@ -317,12 +318,10 @@ None of these come from a chapter of the book. A few bits are used after all, an
 | B38 | More battle; the women of Lake-town | 1:37:33 – 1:39:40 | 2:07 |  |
 | B40 | War chariot; Alfrid leaves | 1:40:43 – 1:47:11 | 6:28 |  |
 | B46 | Legolas and Thranduil; Tauriel mourns | 2:15:24 – 2:18:30 | 3:06 |  |
-| B53 | Old Bilbo opens the door to Gandalf | 2:30:05 – 2:30:52 | 0:46 | Took stops before it |
-| B54 | Credits | 2:30:52 – 2:43:58 | 13:06 |  |
+| B53 | Old Bilbo opens the door to Gandalf | 2:30:05 – 2:30:52 | 0:46 | Took only uses four seconds of the map on the desk |
 
 ## What still isn’t right
 
-- **The barrel ride (D19)** is made of six short pieces, so it can feel choppy.
 - **The way out from the dragon (D48 to D51):** he breathes fire at the dwarves, and next he is talking to Bilbo in another hall. You never see how they got away.
 - **Kili’s death (B43)** is cut around Tauriel. She is still in it for about four seconds.
-- **Credits:** there are none yet.
+- **The credits (B54)** are the ones from film 3, so people who only worked on films 1 and 2 aren’t in them.

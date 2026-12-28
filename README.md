@@ -4,7 +4,7 @@
 
 <p align="center">
 Took is a fan cut that follows the book’s 19 chapters through the three films made from it.<br>
-It is 4 h 47 min long. The films are 8 h 53 min.
+It is 5 h 12 min long with the credits. The films are 8 h 53 min.
 </p>
 
 <p align="center">
@@ -16,20 +16,20 @@ There is no video here. Took is a list of times, and <a href="https://github.com
 makes the movie on your computer from your own copies.
 </p>
 
-![Where every scene comes from: film 1 gives 1 h 53 min, film 2 gives 1 h 26 min and film 3 gives 1 h 28 min](assets/scenes.svg)
+![Where every scene comes from: film 1 gives 2 h 00 min, film 2 gives 1 h 31 min and film 3 gives 1 h 41 min](assets/scenes.svg)
 
 ## What it’s like
 
 - **The dragon comes first.** The mountain falls, then it’s a quiet morning with a wizard at the gate.
 - **The dinner plays straight through,** with no flashback in the middle.
 - **The riddles in the dark are whole.** Nothing is cut from that scene.
-- **It ends at home,** right after the journey, without the jump to years later.
+- **It ends at home,** right after the journey, without the jump to years later. The map on the desk leads into the credits.
 
 ## What’s left out
 
-About four hours, most of it added for the films:
+More than three and a half hours, most of it added for the films:
 
-- the pale orc’s hunt through films 1 and 2
+- most of the pale orc’s hunt through films 1 and 2
 - the wizards’ council, and everything at the dark fortress
 - the love story
 - the chase through the forges, and the golden statue
@@ -46,9 +46,9 @@ The [outline](outline.md) goes through it scene by scene, with notes on why. It 
 
 | | Edition | Length | In Took |
 |---|---|---|---|
-| [Film 1](https://www.themoviedb.org/movie/49051) | Extended | 3 h 02 min | 1 h 53 min |
-| [Film 2](https://www.themoviedb.org/movie/57158) | Extended | 3 h 07 min | 1 h 26 min |
-| [Film 3](https://www.themoviedb.org/movie/122917) | Extended | 2 h 44 min | 1 h 28 min |
+| [Film 1](https://www.themoviedb.org/movie/49051) | Extended | 3 h 02 min | 2 h 00 min |
+| [Film 2](https://www.themoviedb.org/movie/57158) | Extended | 3 h 07 min | 1 h 31 min |
+| [Film 3](https://www.themoviedb.org/movie/122917) | Extended | 2 h 44 min | 1 h 41 min |
 
 ## Good to know
 
@@ -56,7 +56,7 @@ Took is still a draft.
 
 - **Other releases:** I timed it on my copies. Every cut has a fingerprint of the sound and the picture around it, so FansCut can find the same spot in yours, even if your copy starts a little earlier or later. It does this by itself before it builds.
 - **Subtitles** come from your copies. FansCut carries over text subtitles, but not picture subtitles.
-- **Credits:** the movie ends without any for now.
+- **Credits:** they are the ones from film 3, with its song.
 
 ## What I want to try next
 
