@@ -5,7 +5,16 @@
   "version": "0.1.0-draft",
   "title": "Took",
   "series": {"title": "Took"},
-  "extras": ["cuts/trailer.cut.json", "cuts/fireside-song.cut.json"],
+  "extras": [
+    "cuts/where-the-wizard-went.cut.json",
+    "cuts/fireside-song.cut.json",
+    "cuts/road-song.cut.json",
+    "cuts/dragon-song.cut.json",
+    "cuts/farewell-song.cut.json",
+    "cuts/trailer.cut.json",
+    "cuts/trailer-wizard.cut.json",
+    "cuts/trailer-gen-z.cut.json"
+  ],
   "poster": "https://raw.githubusercontent.com/jhd3197/took/main/assets/poster.jpg",
   "credits": {
     "author": "jhd3197",

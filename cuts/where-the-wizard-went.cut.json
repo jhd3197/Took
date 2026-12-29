@@ -1,0 +1,364 @@
+{
+ "schema": 2,
+ "kind": "timeline",
+ "id": "jhd3197/took-where-the-wizard-went",
+ "type": "short",
+ "title": "Where the wizard went",
+ "series": {
+  "title": "Took"
+ },
+ "credits": {
+  "author": "jhd3197",
+  "license": "CC-BY-4.0"
+ },
+ "sources": {
+  "AUJ": {
+   "kind": "movie",
+   "tmdb": 49051,
+   "edition": "Extended",
+   "duration": 10947.811
+  },
+  "DOS": {
+   "kind": "movie",
+   "tmdb": 57158,
+   "edition": "Extended",
+   "duration": 11194.541
+  },
+  "BOTFA": {
+   "kind": "movie",
+   "tmdb": 122917,
+   "edition": "Extended",
+   "duration": 9838.245
+  }
+ },
+ "parts": [
+  {
+   "title": "Where the wizard went",
+   "segments": [
+    {
+     "src": "DOS",
+     "start": 74.971,
+     "end": 452.139,
+     "desc": "An inn on a wet night: the wizard tells Thorin to take back the Mountain",
+     "video": {
+      "fade_in": 1.5
+     },
+     "audio": {
+      "fade_in": 1.5
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:bSqZl6mbWOVrD063mYVY2LNbptM1ZZnA662KtK2HKMuJKvJJ1S0kRtmr2qy1i9eVTmaVLSjVaKWnCoZVo0zODMtpTZrsnmrMRhQsSl+UaMSUpmus2VaG7g2zrmWclLTaj4HJcTZy2KctLdG5y1JbvtUiytwrOKmUqZQdYsatFxJo2tlqqlSnOKO2bVXOxViYpc1xdqVpZYFpatTgCsbZ6GeHVHvUzNpNtY2qYqpab0TMdMtbvDTmltp46kyqtVVcVTK1mPbp6Wq5TbZNaRVWXMdVmE1Sy9OpRamiDZZLPVKlqs1wU1oi0M2p1UlqVquRUvSpRLqsSUqoqVKPrUuW41k3Ba8WKtKNrFrdxclKlS00C2jkpXjSmo3WI2SXW2yTpYSoo1ZpcrZVs23NZJKGVRamadTaymUp6rnVYliVFI5JU12q5Faoqqds23JXaur1Bi1RtaqfojNqVaXlUtSlzNamjU5q56TrSMXtNsiudDlmrV1DFExZOpXq5XRA",
+       "v": "v1:QFhZ+bmZmbh5YzCwNbVzcmlhMLC1tbNyaWEwsDU1s3JpYbCwNbVxcnlhMrA1NTFycXMyODU1NXJxczI4NDU1cjEzMjgwNTVyMTIyODE1NXIwMjI4OTU1cjAyMjg4NTVyMDIyODg1MXIwMjI4ODUxcjAyMDg4NTFycHIwsDg1MXJwcjCwODUxcnBycLA4NTFycHJwsDg1MXJwcHCwODUxcjh6SkNjocHROHpKQ2OhwdE4elpTa6HB0Th6WlNzsdHROHpKWnOx5dE4ekpTc7Hl4Th6SlNzseXhOHpKU3Ox4eE4akpTc7HhcTB6SlNjoeVxOGpKU2Gh4XA4akpTYaHhcA=="
+      },
+      "start": {
+       "a": "a1:pjZ1K6o9J1W11komqpklt2Kpdp9XZaTTy0q2qqSnhWVOZMHVNy1Rgatoimhqr2Uq07F6Witk5VZsrUGalcVauVE9krZlkTesyRJjrd0yRKFZWL6qcxR5VRlpulcVJCtWXK+MlRanL6xSpszNy6ulbVG2ckzUual1Kta3VFaKaWlYp1Sg8p0qWtlNGtLtWNmFJrUSsdisaiRBiWkr7aWbWleyKrVVRqTpSuUNo3JrSmdOmtVGrPQxaVVk1RY7ahpRMt60WKulahq2K1SGqh1zmlUEGteq9lczIVbsqVYqNdsaLGSLlls+qy9nlnZ3Y67ZJU5LZbZmazLQjCra1qkyxvVsnE1c1TJxm3Sq5e5arQq1vLJilMZLlVMptBZKtaCkGdyr0SQinVMyd1mbVmUuaSasyi6fOqmVrhtq3dopWx1ZrVNmVKjWYoWqWL5iLq1Mlm1pEqW2GWVKyyrwW5yrlTqjlGPYa2upmLlDdSphOpajN9y5KBpXu3HNNTDA",
+       "v": "v1:cnLzc1AQACB2cnLycDAAIDB2cvLyMBAgMHR0duYgISAwdGR25qGhADB0ZGTm4aEAMHRkZeTloSEwdGRk5OXhoTB0ZGTl5eGhMDRkZOXl4aEwNGRkZOXhoTA0JGRk5eGhMDQkZGTl4aEwNCRkZOXhoTA0JGRk5eGhMDQkZGTl4aE4eHjYuDg4SDh4eJq4OBhIOHh4uph4OEh4WGi6unh4SGhYaKo6ODhYaEhoanB4eFhsbGxuZDh4WGgoaGg4aHhYKCgoKChoOFgsKCgqeHg4ODw4ODJYeDg4GBgaMllYODgYGBoy8dg4OBgYGhLZaDg6mBiY2tl5ODqImNjY2Vl4Og=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 3193.722,
+     "end": 3483.678,
+     "desc": "Riding in the rain, he tells Bilbo about the wizard who looks after the woods; those woods are sick",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:xYkYjS1jOiqmpOiZRuNpOjZmdSxZaudnL1ti12tKmkjSYSKqjbRUtpHN5KuWUlrKsU01QhFQsnef02CvgdMq1Wak5XKrZKkVZKllW3pbZ83KqGVYSps7FmHJVRplVxsrEq06s1thIq1anDVblRKWa1TSyU0rHtm5SVSctDbKUraZTrfs1Vs6MVosksFS/aKVlRqP7izmvgpc2MjV2kzqpibOmpSuydWddFVc6VWJMEqZq1x3SFtSmwplvK0aItTSZXZTafUKW3ZuaiUypJorWFMttpmXFGVesorTSXUWrL0y9zFKUvEtIUeJsmM7VrC7u3apWRtHXS11W7JFWv3U7cNLatVaVbSI7srGmlaLEqtJzWWq5ZLpSpVimMq1k4u+eq21Z9nlSTXpglVZZUaYmrGq1XGZliRqkcopUqs5nGVm27Rw2q5UqaJK5JZTcMJWyWl21D1nS4p0jFipVbsaclkXNYS1WjvQbupKaqH5tZWWhlSrVlW8OK05CeIA",
+       "v": "v1:UHwsKCio6Oj0fBg6KEhISOhYWBAQWNDIWRgwMNDQ0NBpKJgwoLCwsCmYmJGgsLCwMooYkmJgICAwkFBWREFAQKOYlISEhoaELqmYmBiMjKg8uBIwcDAgIDwgBBAQYCBgOiCAIqBgYCAyYoKiwkBgYDQikrLCQ2JgdiaYFDTl5GSBFEyAhIWEhCAESICEhYSEIAzAgISEhAQwTMCEhIWEBBDMwJSEhQQEAMzAhISFhISExMCEhIWEhIzAwJSQgYSEzMDQlJCEBITEwNCUhIUEBMTA1JSAhQQEwNDUlIQFBASA0NSUlIUMBKDY1JSEhQwE8NzUlISFBATw3NSUFIUMBA=="
+      },
+      "end": {
+       "a": "a1:kTZCsXWq7ZKpqzcUlNoebVmtmlK0uXa0hMXWrcYNozpJHOkmTcjVSxiWTKyNWS1UnlG2pMlZo1NSzZWrZaXbt1KppK1q5UtamTJcp0tako1an7CFsXJyrSyq5tLKaTWUtVLVh2e2NZs2rc7zJWWzrbNtpGTTkmopdU2bVURilrWdWMq1ilrOnfZUiVxYrqWadNi2SleqlTZI8lW9IJTlmaks41vrOinM5aKu2rnS1dWxVK0txzMlVGuJRyq09dLTdQmT1appJjc4x6VY0unGSnWpWtLOqNClppaVypMUsTiVYSqumWSiNVcrqW005RJFw2yvHllvJFJ25LouSs6pLQyxTT1WtvOZWcpNNmKqrVcmWcXcyoRmUqaXDujsjUtPblFsQEbaujaSdpSWdn6p1bUPfDWFpiosm6cpkg0tbXXMTYObparJjgupbdnimjSZ00rKKyuaybFdWLLR5zGRpJJ6jqEVstOO6WnXXlZbC2XV1l2ym1akk3BoWqqA",
+       "v": "v1:PPi5uKy8tPQ4+Li8vLT09jj0+vy0tPTmNHj4sDj09sw9eLi4/PTmzDhYuNz09uTIGHzs0rT25Mgs7NmYtPbMyEjMyLC09szI3NywsPT2zMi43PCw9PbMyNjc8LD09szI2NzwsPT2zMjY3PC09PbMyNjc8LD09szI0dzwtPT2zMjRzPC09PbMyNHM8LT09szI0YzwtPT2zMjRjPC09PbMyMyg0Y6WFMjYjKHQjpQU2NCMoNCOpBTYkIji0I6lEJiQmOLQjKUAkJCY4pQMpamQkFDEvByqqZCw1MC8HGqpsKDEwLwcSjExIIzAPBxCMyEgiNB4nNZzIGCI8Hic1nNgQA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 4500.856,
+     "end": 4733.63,
+     "desc": "The wizard of the woods comes with bad news and an old blade",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:ay1KprX4vJxSYVVssXSUywuc1GiLRtWpRJaVVrbXkPVVRo0lrq1crkzMpIPrSVdKi1bMynGMTZjy5tqlStUzfRUWI1YRHJzStoq7eXaxs9pMNnVNlBLNWRisRoiqzJqy9sVVd2TtZizptVzqqYo7SXNS2UaYU1ybUjaUs1zpPWdtTtcmZSudZsrR02rUJqMerTjVnZV2qW0rbSuKt4qLUsrjKu1RRYlUypdbXHGjWnnQmUa02rky0VNLKVRluXU1LRK1ZuuaSx6ooSs1eO1SklO5WzdtTQqy9MlbE1mmTNnlFcxYieOrTO4b05zCWQnEVux7UCWq9pRQ5OVNGUMblLWOVU1VtVpXEZUs0gqIqqlGrrXNrTfYiV9a5lcqkdqYzT7SuWc9crWzigtm1StRZUyVozbKpQtaSW4qqVamDmbWjRHVt1Pt0smSJVy1mWJzUUw6lctpulqqtvJnNRjUVNVVXqbpMqqJmcOjJEajyzdtWwKRJtrFdYb2T87A",
+       "v": "v1:w6MyMDCygpjDoyMwMLICmMMjIzIwUlKQwyMjMjBSUpBjIyMycFISkGMjIzIwUhKQYSMzMjBSEpBhIzMyMFISkGEjMzIQUhKQYSEzMhBSEpBhITMyUlKSkGEhMTISUpKQYTExMRJSgpRxMTMyUlKKlHMzMiQUUoKcZzc2OBBSApjx8eEkHCSknlAQMJiQ0NLWISKgIKCSJiIydvawsLCysBgRMyMBCUxOWlgZWVl72dtD86PDU1ND4IKCgoqYjoKS4NTM3s7MxOLp2NjROXhYWvhw0MDBxMQheDhoyank5CzGysHBwEDMzPT29qamJpSd8PTm9p6+vPwDIyMiAgZUZQ=="
+      },
+      "end": {
+       "a": "a1:alVtWoQUatilCzNS38J2rZNbBtUKJqTitTJUeUZow/SpzOuGqRuPTRmKXo1Zt6wbo04uNLWqqjbdq1OGNytqbdWmGbK5CS03Z14rZ6lHm1scUoixVpr2cFKluKTBUW8ZSoInRL1Nctpzkt7teuVUiKjWVWG3S1Z0LlSWqqvFYY6fZVYvTVMirFnSnrxM0rR1SdyVJstKbAYq6pdWslVUpGdN121Kp7Wmrt0/29lE1E0rQrSpUlimanSCtla8mSW2Nnol5qTt+VlBKTiVcqcqZSqO5lUtUHFa61DGtrXKy9o2TVCnarirtV7dV4c2cXKVZmpWmuVitmo8q0TWFDRurZajjVeppJEeSlqNc2pjZUq3zNQu1S8Wq14TZuV8dWXOy1Oj0qZuU0rsZtNRYZj0tWbPpuTSoXVEZLtG5RNu11urNmyShCqVVqplcqZpVWpVSKXUq4Z6mjtTjrddhDmUlTMqsKUqnNVKzxM6SZkozC2bBPG8VlKFFGrNq20A",
+       "v": "v1:09GR+fnwgsGTkZG58fCiwZORsbnx8KLBk5GxsfHwooGTkbGz8fCihZORs7Ox8OIlk5Gzs7HwYiWzsbOz8fBiJbOxs7Px8GIlcjNx4OBgcsJyM3Hg8HBywjIxaeDwcPLiMjFp4OBg+OIzOSlo4GD44jk5KGhwYdHjOTkoaHDh0eO5OSgocOjR4bm4KGRwdPDhjIyMjGRsaHCMnJSUjExYcOnp6cnZWdp26enpydla23bh4c1ZWFtTUuHhTVlYX1OS4e1NWFhfUsrh7U1YSV9SyuHtTVhJW1La5e1NWElfWpq43FQkbEjIqLjcXCQs6OiouNxMJCzo6KiYzGwkLOjoqA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 6126.501,
+     "end": 6620.661,
+     "desc": "Night in the valley: Bilbo overhears a doubt, and the council talks about the blade",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:aLmWR58efJVwZnTzJeWNJ8zOJyjsYshpy+s1iscbTV7SWlZRMZQVoFpJMrMvuqsvrHJq2idTWnVUyGyqGvV2sqVobcxNXaYdKjHS62VNjxlUydwqt3kjKQMMC/jfVCpPtiuyzNJUvwzL0DNRVNnRrytZ21MelLhmqi9asbKyx61aRVHKFVswstOaZpDxluUrZhSxNVm0qTWpmVUvmqU7rx+qUVupUJVy00cxdClinm4ydpb2IsNQLwSvLqWmDf1yO0Y9rVVKdiKqu7bHSnasxSYtC91i9IQrWq0lSxSHWKmLkqjK8sW1RsjJkVqMPajoKZVHlbaLUstbesO1RMMlcqpdtlammLq1h0zSRuut1azRqpmLI7MZTxVXtYaapVMxVVnqpS1JsViGSriqE12u0zUlZVY1a2tpTUlEhponGpkiUMq1aVackUkxRrzorHihLOtaupVRSpRKOu5zLZaquW1GlSwlIolt2VpEmadSrDpzUNaSZZIitaSWZE1A",
+       "v": "v1:spG4uKC5rfCykbiwoLmt8LKRuLigua3wQkMLa2uro4NGQwtra6Ojg0ZDq2vjo6ODRkOra+Ojo4NGQ6sr46Ojg0ZLqyujo6OTRmurI6Ojo5NGa6Mjo6Ojk0ZroyOjo6ODQmujo6Ojo4NCa6Ojo6Ojg0Jjp6ejo6PjYiOnp6Ojo+NiI6eno6Oj42Ijp6ejo6PjYyOnp6Ojo6OIzM6qsnFxcYjMzqqycXFxiMzOqrJxcXGIzM6qsHFxcYjMjqrwcXFwjM4uqnFxYXDMziqycXFxcszOKrBxcXFyzM4qsXFhcXLMTirxcWFwc84qqHFxYXJzziqhcXFhcnLOKrFxcWFycg=="
+      },
+      "start": {
+       "a": "a1:lmiPVNsrLJUpdqQUy6a3GVGpG2yOqVjTO5fbubbtR1LN4ZuXFTitXzLySuLW4adzZJa8N1XCrnJqrLzUVSqsnUw25c0CroiQpInLNFVIOsS5tW1pc5pq27ClGetSTx7XU3U9a6TLdujU6VKpRVsqpnVcNmynXrMWcVp1MpZrRMCtnNaWojak2q01ydmmk+WHKE3LKbLmjZlVzXxIU1oybcybL2s1ooJcNlprmpNXKlXKiubSWJ2Zpaa22tTy1Z2NGaVOqrVuko9pSckillVJVckuWszauUaqiabbSZqdmSqW0bSk1ly0WJk2sKm9O0uKaq2ap1bYyZbapGei1Wu4mKlsVU1hWtzVCtVepK0omZttrLqy1WdJVMVXaU0VzDZy6jMialybo8zGjOMTLBSTKbNEz2ky+MraK0lwqFFdMtVI0VNnalKzmiyq2eqzI0bKJafNvKxLVZow00jFYmlubazFmxmS2mN2ZXWSyJVZo1QZSrtjrVWrtSavitcA",
+       "v": "v1:ysbK2JSauLDKxtqYlJq4sM7mwpyWmriwxtbc2JaauLDMzNrclJK48MzM2tyUmvjwzMzc3JSa+PDU1JSb0pzJcPTUtJOSnMlw8NT245O82XC01NbjEhzRcLDU1uLidllw9NSWktLO6WCwtLyakp7p4LS0tpqSnulgtJSWktKe4eA5uZPrrLSc6Du5k9PorLzIOruS1upouOA2MpNWzmgosIQ2clbGSGjgjZQ2VsbMaHKBjRQ2xsxYcMHDhTRGjFhS4MHDiQyO2tLU8MKKCozyptT04MKKHLyk+OT4wIQcrOzQ4MTgxBQobNDRweDBlDhYuNDC6OGJGdj5kfLC4ooa0A=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 6660.488,
+     "end": 6777.897,
+     "desc": "In the morning, Galadriel offers her help",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:TMVUnVpFkzUYxqLqpUy+9XUqqXsytVqlTIorFVHzNk6VSkrFqzCqKRLbjraFZMrZaU3bNaVEdlVU1x7IqppG1oSJtWs021GcrJGsiVpULVy3VIr5XdL0L3sMpsmmXskytSDTdnS7ROzKaTNsyizKdM2e1U2JYtSJsrjJKurVUrk1Uy8Zxubt6jRUrXPjEq1k1mcmqWq3YyViaqZFbXVFMkt0ZNtaqki64jz5Mu3anfaZZK8uFyRLL7hjitVbZutF0WkoUxS2b2TSqy7UWKtrqaiedbqkljRKRdlNiOadMKlWRqiTWVjrVSUotwSqShi5rRTVaGFKi6LRGKV7ad7Sc7S0eqm3KXqllTstNDRVtFlS1WtZsS+8iSsarKtaVqtRVEipVSK6yqUW6qTdbpV5lplV2tUklW1iGelKKp3TYuxbM5rc1USipitaVkuc0GqlS1VRlorVnrp06eqqralW6qk2rnCpVuluhhcrdd5dVqRSyq+tOSKOTqjVVVdA",
+       "v": "v1:IWMrIiIyMrIhYysiIjIysiFjKyIiMjKyIWMrIiIyMrIhYysiIjIysiFjKyIiMrKyIWMrIiIyMrIhYysiIjKysiFjKyIiMrKyIWMrIiIyMrIhYysiIjIysiFjKyIiMjKyISMrIiIysrIhYysiIjIysiFjKyIiMrKyIWMrIiIyMrIhYysiIjKysiFjKyIiMjKyIWMrIiIysrIhYysqIjIysuCwwMDA0OjgsNDIwMCQ6OBQyMTAwJDo8NTExMDAkOzg5uDAwMCw7ODg0MDAwJDM4NDY4MDAkOjw2OCgwMCQyODI6KDAwJDg4ODooMDA0ODg4MjgwsDQ4ODAyODCwNDg4A=="
+      },
+      "start": {
+       "a": "a1:ZcyJVpCoo06rG3mxoyY1tKYlVroozVmNMS3KmSr1WbtWnNdmyNxZqlLaaVJmorTQqMa0kVZSXKklpUUpUEkrNtQjUqrvdUrrSzSq3bdMbT1XRlvNVs2qzqiuJlWsrFxErIZZFZ1ZSSirTKf8YiGa21tXSudoNm6YlFjjLUtS1cVYiJtJW2uaupDjVtWyqt5FE1WU8JroyynRM7E2qTGlXNO16R0hWVq2KV0Xpk5SOrDZpSosw+be1RzNiTVmbXJmtLWN7Ek7JRqqmi1Y1Fiookmic1RokUz1qWI6UjJdTMTMLF62RrXKm5GKw5WLYiAZzaOohRG5lzEnO3sbVWrbU1NrYVJWs6bG1q2ZThSm1Nqv72VN2aqhoqXUc0ZManHpmZzVZuq6SCr8eFDNqjZDhxpSrgcMyrE+dKmyMmfp2szs2jmrTZZMnLJupbOxZI1hZ+OZdOpzlm3TdnBVuqxgMQZNmZc6Iwk+NtjNtYi5qxKpD3ZkSzPGyWrzBsAA",
+       "v": "v1:wcrCyuDg5MzCysuC4ODE7IrKi+Lg4MbsiouLYmDgxq6Cy4tg4ODi9oOLCWHg4OL2g4kJYeDg4vaDiYlh4KDi1oGJiWHwkOLWgYmpYfDQ4tKBiaXh8NDy8oGJpfDQ0PL6gYGl8NDQ8OqBgaVw0IDw6oGFpHDYiPDoiYSkcNio8OiY3P//9/e+v5jc/7//976/mJz/v//3/r24nP6/v/f+vbi8/n+/9/79OLj+e7/3/vw8OP57f/f+/Tw8/vt7//79LDy++nv//3wsfL76++/vfGxsvvv768/8bGy++9vrz/xs7O7b2+vv/mzsb1vb6+/+bOxvW9vrz/7MzE/Zn+vP/g=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 1403.862,
+     "end": 1542.417,
+     "desc": "Beorn tells him what is moving, and about the tombs",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:iZKlmuOeqtsWlLEnLhxgirXLjKUzUcNUUxUjlqPyvsU2rlMquqxxbWZarVSTRRVKmnraqJualVUVVqOnmk2thKq6ilZaW5VNyIpULdmF0tqXUqJClVN4qLSVIrF2tSXCdLmtqwU5NfMYNDwhhWrxWTmTE9mNdaZ1Mr2ospY1SyntK3IGTE5SYplc2qhZ7sKQtxjehqnOGRy0qtg4LWVM7ZnZiVCuNy9330NKkTSvB9FCrCL21idqUeSK2UawHRbM1ak+phqTOay63CpTSCe2tTrPFK5TctZTZTbVIqUtratnZmksk0llVmq6StalYqQQqUlNUOmRynFrpxskitJLFVQVVSaraXLeU4KrrqrlSmNS04zUz6zFENUTWJmjM1q2ZK6opxCRY1sOJUWTLFO1MjU6ZmYl11cN0qcrNlonbkJspOVqkNlNUHVUzWbKjayawyhvuJyq1mkwnPpcqnXGlNlbNqSWrZB1TSoYdSUslWk2KpURatFHLOqTJtNA",
+       "v": "v1:TExMRlbEhhhMTFxOV5QGGERcXExThRYYTExMLlPDVhomJCweZ0VEGpOVNhdLc2JhZmHgt3cm7cvjY+OxcTPjwmBg47N1JevHYGLjt3Ql6sdiY+emZGbqp2Bn52bsYuqnQWdmZupi6q5BZeZm4mbmp2Fl5qJmZuanYWHmomZm5qdhY+aiZmZmp2Fj5qJnZ2bnYWNmpmcnZsdlY2amZ2dj5zM7O7NTCuo9Mzu7s9MLaj0ZG5szkxtbdRubOzOzG9t8MxszM5Mb+3ozMxOyMrL69DMzMzYyMvXVcjsyNjKx9dlbGzsWUtPV2VsbG1ZW2enbW1tbUlrMyrrT2tqG7s7qsg=="
+      },
+      "start": {
+       "a": "a1:9ZCQmkpboSDF2aUrbImdhlNZWX0BmpGwueLitcoDaFWqlRDRY6hr0yaladOwrW0aUrGtKlqlqUpFlmkakFRCe3xyaiZ2w9s26TomcWrZxqyVVFKUU47bVPdMq36xpKPKuVSI1NMSqXGqUmVN1Jau1Mqo7lZp1W00pM6Heq0aQKptHSSkppdZTZ0qS7MIVcyjEsmLKHsRlSnZMjKplxRx55Z4iM0hNOE6KMGmHdqiq1x5kNT4a1iFqXLPnayMHVY56V4kS6ncxeiiZypB29FdrsoOd3lMWZSqqie1fDJYz6m9NFNJKTp629KZi3wqy9sWXLi1kNVJ01HJprOWeSVJFJPQ+HGxp5rvVaWhvTa4uNGwiwn7OYs6dbQ5GVm5M40WdGU9cniJOyrKpk5Pjxid0JtWSahWjsOb0Oay5ZmypQVjJZL8J2aINVpa0xK61OWqHPTZzDSldKdpNSs2aQmjZUjSE29rtivFd0tUlz1iK2NdTLGzqVPJfVIyZpPA",
+       "v": "v1:sbOx5eTNrVmzs7PhxM1tWaS0tfHU1dXVpLS18dTV1dWktLXx1NXV1aS0tfHU1dXVpLS18dTV1dXk9PXz9NTV1WT09dN0VNXVZHT103R05NVkdHbzdnTk9WR0cnJydGR0NLQ2cnJ0ZPQcVNYyNjRktAw0dzM+NCS1DCRl1ywsJDV6JwJprm6qa3onAmmubqpreicCaaxuq2t6JwJprm6rK2onAmmubqs7aicCae5uqztqJwJ57m6rO2onAnnqbqs7aicCefpuqztqJgJ56m6rO2omAmnqaqs7aiYCaepqqztqJgJp6mqrO2omAnjqaqs7aiYCeOpqqztpJgJo6mqrOw=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 1609.051,
+     "end": 1695.387,
+     "desc": "The forest gate: a sign on the old stone, and he has to go",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:Z81SqmhGyiVSjVUqqVTOptSq9XqxJNS2Q6zQ1XajKU3oavJutaikVNVLXtR0abKrkm6y9sVqz6UUYtb1hqzZjOGL6pUsSVUNcWWJVGKqpjqNaitbDWpVUWIW1Ski0jKWjLTVxVoFYnOLLcpc2cmgaWjxkoDWSpXJQs3FTNJOCLWranFII2bUy9zFzXoD8QMSrEbOJGlx9Dj5tHPl0Ua0aOyszibxSJqNmXyZNVvzeVzpm6tlT2tVdltGXCVpaqzKisdb4MyJVlPYkZKrVjmbJpbE2XGVUm8ZUyeU7E6Noj6LFpkhqd7MyVcRm6xUqZPC1K0zucYsbfR05K5KGPpRfNomdHFqVZMXatSrZjOzGm3ChwYl1saOHNqLxOPFSaf9wahrkdZWyIZzh4uTT7oeZJUieW3ZskS2Krk0OU8cOTastx0ybVtJjzkcU1QOGptjiB45KrYuxLuqdQTNm1VKhR8ygh+4q6ryp82KtaUZ9VdFcyWHjMXmTHKSypvA",
+       "v": "v1:xubs7quamrnG5Ozu+t6asMTM6u722piwxM3K7v7amLTNy87m3tjYtM3Kzube2NC2jt7O5t7Y1Lee3t7G2NjUt+6smIi0HBzYbqyYqLQInNhurJioLAiY2G6smKgsCJjYbqyYqCgImNhuqJioKAiY2O6omKioGBiY7qiYqCgImNi8vbGys7GxMb29s7KzsTExvb2zs7OxMTG9vbOzsbExMb29s7OxkTExvb2zs7GRsTG9vLOzsZGxMby8s7OxkbExvLyzs7GRMTC8vLOzsZExMDBw5LCw4KDQMHDksLDgoNAwcOSwsOCg1DJw5PCw4KDUMHDk8LDgoNQycOSwsOCg1A=="
+      },
+      "end": {
+       "a": "a1:nDNLcXRsaqxSyY8qhsWeLjVMmlBE3kVJkcWy6dVmlUbTgpkbbTYpMiVUvJZVzkUxVJNLLaamtMRLJVGqytpt80Msk0qc1VmkzSfqe6KTVSqt2ujiVRh5izONLY8HLuvYW1yS1GnZYuZpvKNNNMpNQxJLXU2cJT0yylUTmlGF+SVqsVyj0qXicrGN2qaVdCVvTDtZjNXV4qRbNZpV0pRNJKsUqsndUamqIzKqsVc2qn9SJmsRRLrptXYzsWrarmqOnC1oMTtU5qpNWSpq2TtrtEVWVRdUyrpamSuVYqE6F2qOlalTdTlqlraq1MUcq1OKUyk0VoQi3FK1QpPrtUNtdqVqmjUsTdHyWk7aqpOq8qqVGqYmNZq1qqUtWHJVym1RiVGuSr4lGaZqqNPJbtUiqhTTrFTOjdMdZNsrqdwP12qSryzr1IVf06BUiKDFkbkZQYMzNn98bbkRztjHsLYWD2VjTEDERVV1ILFVqqqrzrtI9VmsatFKMpKxilWA",
+       "v": "v1:vDw8PHw0MDi8PDw8fDQwOLw8PDw8NDC4vDwcPDy4uLC8HBwcHJiYkDBwcmKpG3x44OBkUhMd8XLByaMmJTxjY8GJpWdrtuJjwcHl52cqsuPBwcGztyaas+HB0bOzlriz4cHRs7OWsLPhwdGzs5S6s+HB0bOztLqzwcHBs6cusqMrJjKxtJCJiGkmNjEUEImIITY2MXRYSUg5vr61tuDJyDk+PJ22sMnIOTY8NbawyYg5NjS1tqjJyDM2NDW26MnIYXZ2NfTYycg7s7Mzs5qakDuzszOzmpqQG7uzM7OampA7u7Mzs5qakBu7szOzmpqSmZuzM5OampKZm5uZkZqakg=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 1742.476,
+     "end": 1754.821,
+     "desc": "He asks the others to wait for him",
+     "j_cut": 0.15,
+     "anchors": {
+      "start": {
+       "a": "a1:qWdunesapTcbVbUqbKrTSFM1VRyFx23Ic6quLZrm1OpKvXVHZ5k+rIrJXts1x1gZVo8UUtWunFKlltabJzJrRPF1SOyopsZW2025aumWVXKJt1jJSkR2xEq0s9batW+VDb5HbqS1novxa9OHk1UWJcOTM3gryTijaIpxU2qpNeSddF2HSpLJexrVRW6Zx9S0lhObVK6p2uq5bWO1o15iGZxWsqp6YvGkVUvFNiXWhYQlZorQe0tcrc11TTleSSpSqbPqcqkmTje1U160yvPTpwuZcbsnZPKz42dLhLPTaiQF0yOvmaszCZeH7RI5KxdaadSpr0OXG1nklmzFCUk56paYa1ZsS1hbmjNuthD0xtycU4MWdnCmbNtDANuVp4YNJkVKkLyW2a1lyTUSWt3LVhm7Sv4Osz6FlpMdLoqPLzoBYeB8TJHdi1jZM/VN5ZGvyHLUn1R47OiVYLRYjaqePExGskyJ08kJMzsTJfJE3DjXxMJyc2mOKkatojxA",
+       "v": "v1:yc+isrIxOBjNx6KysjG6GM3HsLCwMboczceisrIxmhzLz6KysjE6GFicmIzEnNjoWByYjMSc2Oh4HJiIxZyY6FhcOJiNmJjIWFg4OImYmMjY2Hg4GYg4uNj4eHg5CDg4+Pj4eDkYODj4eHg4uDg4sPh4OAkIGDhYjIyUnJjIaHTLzsLCojM4GMvOgoKiMzgYy87CgqIzOBjLzsKCojM4GMvK4oqiM7AYy8riiqIxsBjLyuKiojGwGMvK4qKiM7AYy8rCoqIzMBjLysKiojMwGMvKwqKiMzAYNDQxJ1NaKCY2MjMiAjMQIo2Ji4GRkJCJJiagqIyAoiBkZGZFhYmIkA=="
+      },
+      "end": {
+       "a": "a1:dFbUppfDOxtZTyZ27GWsMd1altjm7k8vzbpKlSTWZNjbKYzXEvNNUJUy6ZtGJDVHKpzoqk0wKXSQ0lyW3Vi1LTu0s6aMpZq3Lylbi2Yti0bdZKlLbJrTSYrVpTVZHU4ms0u7NU0pirTXLjN7UyvWadcspUpaZlVStiibX6Rln1KqiIt/rUWVJkhnnUtKQd2pfRLbUdrOVzmqtk2uklcCyzMFUSUyVTWSVPae6rMadkkpZVRkyWbarPdaTqtKvJlcyFVjFKWS2Eex2z6Yt4VqWTbjmptlvGH3Nnpkg6Vc6GtNJqrWVdpdNRxbbS1FoiVRaumMWrrZWTVtt1TbbPEVmVTOTS2gmW0XEZGMqftIrWVjUoiirMyTiU5Jy6do5NVVCprZir0w2SZmqVGlWNVq4ajyZkyTcWyJkXWTX2rrLqomlS5Zktj00xUlTaPmuqqxJca7Uiv3q4Wkpsp2ilVVpk1tVYy+NFKp3VPDc9SqA4Zni4pSpyGRFRSlXzSA",
+       "v": "v1:jS01PSwMbiqNPTU9LAzsqo09NT0sDK6ijT01PSwMrqKNPTU9LAyqoo0tPT0sDGrirS09PSwMauKpLS0tLAxq4qktLS0sDGriqS9tLSwMquopb28tLAyq6ilvb28sjKrqKW1vbSyMquopLW9tLAyK6kkpa2s6GJDKWTl7e34wkNJxcXN7ejSwsnFxcXl5NDDi8TFxeXk0MOIVoYUJMxaa3hYgBgUxE5vLEihCBjQbm8kTCEkLFhiJSQkUUAkiEojMCBQUCCkTGMwIFBQEDBkZzAgYCgQEDBhJBBqKCgYEDEgEgooKhhaMTCSFjYkDgwRMJIWNhQGCBgQmBIWFRQIKBg=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 4122.004,
+     "end": 4341.098,
+     "desc": "The tombs in the mountains are open",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:OlMOVjg09FcOFlKSpps05E7jXquitUu2R2ZKh0pYtTrQSOJiVOGxzYkjupA3OgpLsDxmUvudNeS0+V4ebJxVkjRYM82nJIqKm7KmRaJRRwmZQ1MkMmlWpunZEjYPZzM3YQSU50dSpmyTNrttqmVkt3JVqqk+5ldCcm5yLNcTtHaIbucPO6Uyoss1YhZZ1UraZaS3bCmimS3EvGpTSslVcqdkqVJ1zJqSli2eDVJkaTlNVKK2J6KzdVlLJsbme2lNjosb0ys1ZmacUojK0WqvKqXVIp1aVqSXYqSxM2WyVVJtQmXbaprPF0ruUVJGLljV2YraxJSSo1SkuzZ1meUslaq8e5qnaVhpFq1nLhIdakqfibMvoVeFitLdrRqdmVKj4cbdl0uVhZqifWpm3LVkpKkdIklSREyqbeFSlTLLMmarPXg4olOmejZmphk0vXl1xY3CZuFTuZmSpmZRpqJaMZlVpU6ENMm1kaeWmSiVw01NWRuBllWStHLIfLiA",
+       "v": "v1:OHg4uLi5nZk4eDi4uL2dmXh4ODi5PZyZeHg4OLk9nJl4eDi4OT2cmXh4ODg5PZyZeDg4uDk9nLl4ODi4OT2cuXg4OLg5PZy5eDg4uDk9nLl4ODi4OT2cuXg4OLg5PZy5eDg4uDk9nLlwODi4OT2cuXA4OLg5PZy5eDg4uD29nLl4ODi4Pb2cuXA4OLg9vZy5cDg4uD29nLlqjQ8HFZeThlzrjQcFB4ODfGWPh0dHw8M0baeGB0vLy6QsoYaHT0rLpLwlhoZPSsuKtCylhgIKSoq0rvWGggpKiYK8NsWGAwPJirK+1caDA8yIkr70x4MjyImSvnbHgwPIzZKaNsXDAw=="
+      },
+      "start": {
+       "a": "a1:mdUp3FG01NGeYxyrWYOJpLYrjlqFc6oWdWonYNrdLHVTp6rGa04EUxbGbjBc48xSaJOU4me00XXut04ompVprJloOkNpttGkUU1EeZKyXSS5qmqJzTE1drM0mttKLY15UySVpdSSx0sqq6nlK2rJVuSS0pKeiLUNdaCsxaZ1pbgrVUlNZFFUPqFI0kyyxOerqix47mXKZrilWQltm1rKmvGlb5FWSipU6NWNJSqadSFan3jjRStUtpV2U6tbo6tLJbuaCqVatil6kbFLusUkuLFbBSlm2bKkSq0j1GZTJBN17NZCMIUqum8yzVSkFmeLswp7cOklR4ZnUdVGhOWTS1rmk1Oqa+1NoxKxaApXUzVoqdUsu3XSjptjaZlo1K1rm02Wc1kaiKurYlLJJFiulUtV8NUyU261VLJHiUybMotLlK0p0KrtGkWS0amzmqRrS5TTNqKzVbTJVVStLaR0LYpLisuaymlEPzUY00hes05IowpulMLOu1VJLbZA",
+       "v": "v1:4ODwsfHA2ODg4PDxscCY4uDg8PHxwJji4ODw8fHAmOLA4PDx8cCY4sDg8PHxwJji4ODwsfHAmOLM7J2ZWXtra+zsnZlZe2tr7OydmVl7a2vstJmZWXtpaey8mZlZaWlp5pyZGVlpaWnmnpkZWWlpaWaemBlZaWlpbp6ZGVlpaWmJyeLQWNjw8IjJwtDYkODwiMnCkJCw8PCMyYOQsCjw8IzJA1B4cPDwhIgBQFjw8PCEiAHQ2Pjw8ARIQ9DY8vDwhMnD0Njy8vBMiYLQ2ODw8MyJEtDY5PTwSAuW0djk4PRIC5TR2ODo4EgKlJPR6OnoSAoU09Hp6ekIAsTH0fDx6Q=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 6631.428,
+     "end": 6755.26,
+     "desc": "He goes into the old fortress alone",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:iVrF2MswtxCxnWcm6WXbqnC5VUpSzVtLxZU6mpmVpNXSc1W5tUjsuWzpqlk1mThMbWhdus3jlSl1WY9qUyr6mkkqV105URqOO3KbJaizMyaV2XdpowmZrzLlFLWtQ2LJqVuWbO2xmup8rQuAtG1JlJZJWictbKqRVMii1qWNKuWlUu7XhVsNi6mZIiJVtbiUptHrmWuGqcOq5WaTes3VaLi1JirFsW5M4yVAbPG6NUcqZrM2vlS9V2VFSVuqFIrXJVMrWdpItRD2pVZtTq1ctFm0IqrqyuxORWaJrat0yLpVqujUjZpTE6UxKUbb5mikoYHpOUrmV3ItTYyqrJjbS3NVRNlYxcypVpkqqqmTFKFVKq48VaWUuzspW3VljpLTrZKVWpcvKbE1uVq1ViVXaVqqiZDWpV0qhiVaKN28Rrai9Nq4V1aKtpV0ZCyalFLWRSWqlmTNlzKmycJpUrYtu1M1W1s8pyYsqRM2SVraU2mXVVqkbM7Ojzocm5KA",
+       "v": "v1:s9Pzg4Onp2ej0/ODo6en5yOy46Ojp6fnI6Ljo6Onp+dzouKjIyen52Mi4qcjIybmY1Lm5iYnJ+bjUkbmJibmZuNWROZmbubm45bU5m5u5ubjttTmZu7m5uO21OZm7ubm47bU5mbu5ubjtsfmZubm5s6NxcTOzszMe3NxcGxsePzVcbbc2prj8Zbezku50/PYTGyt1Njz+JyUlJbQ8fi80Njc2Pi0vpzYnJyc9vS2mMzY29Z2NJTKzvIyt7KazN7M2Bg4pM5dlsyUsravzFaMzLyT5ubSaozMdbyKy2kczszs5Mn83IbOzOzs1JRejszM5tI8TgbOzESYvPZeD8zMdA=="
+      },
+      "end": {
+       "a": "a1:ebLX2gY23a3GDxXV1dUspci45FusrJlINWnVfO6ZVUzLRW1JilNHqpqWom5K29IzxlWSzWK01JIauSUtrMq1MXUynzuigkpdRz05atCsZNbUydUq2kmlLq2lGvRJ2Sp1mWJLaUtW2NOjYal2SFKLpLixbLd7MpjMTENserwpVLU8ZFdSWplkWmY2Jm66+rNdJJSlFmdNJ0A46qmXbaLm23bLGS1UpW7NRLutRZqZTVrqmq0uClGV2cqVVYVTVhqMqJS1sutnGKPN1UZ3ZbLTqoxC7qtaMKy0k81JyWnTnDzlrTKTNU5apSauiGo1JKqkngltVck3q0ttS1eWs1kZ00qiqxMrpTmqnahWcNUyVHaTXKldJTjKvpZBt6VRm0uEnSsu0yYq0tWpSlzNRIP2jbSlzNdqXQuYNUS6+J1WZpa62mporbMSpu1JZIa3VVqVlWmNkistJrKqValZ9hGTiTLmUq1K0h26xXIobmrXxtasVOk3ksZCpO3FTadA",
+       "v": "v1:YCQwMXHw9GRgNDAxcfF0ZGA0MDAx8XRkJDQ0MDFxdWQ0NDQ0MXJxdDA4MjAwMnA2MhoaMjIyMjIaGhoamjo6EhkZCRkZGRkZDQ0MDIgpGAkEBAQEhHwMDAYGBgaGPAQEAgICAsI2BgYDAwEBa34CAgEBAQElOwMDAAEAALAtAwOAAACAkDgNAwAAAJCQHAcB4ISOgAwEAQGx0srutLS0tFjp6aHBZRD4WGxIicFhibhYjEnJSSmJXdmZicmpiVkpkZPKkpBAgaLSgZHRwYHRccTCQoPBQTFjxKLCYSGxs9PGwmERkdFr0eYjkdHZOenBo4HBSSkh6aGhwWFpuaHBgQ=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 6788.128,
+     "end": 7155.954,
+     "desc": "Somebody lost is still in there: Thorin's father",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:OxqtYsKFVVbE1iupy5WlwyzVqkvZTKt2iqMY6mUNs1ZdKlVtKVLVLwqikKRleeOkb0pVWYjeEipwFcGzGVT5hyZaWXjJUmi2UaMzFZ4WRvUJMeiJMqmHxyZLWSMdK7as9JsW64kzJzU1ZlMTpUmpx2dPU2TeuWjrNGxjSom61Nyu8ydbmxNNFrxm5zVkvaIyq+To5SVJpOVHdVtMWkxi1WQzNu3CTspeaqb9s5TQwpKWlRVlMykqK9S09ZTsrDhaU5lMhGm0bR2UFZGiWQwprUOrRrOVRt5NGaqkeOU1qPzGq1k2bZV6qtyyaxLJIU0vMmSkW1qcedlC4rRpYrGWK1rS+03cmM04V6q15rT6lQzdUqlkKcUolKK9LiNTKljKVD1l7Fbq4kZ+NbZitM5nRTXyGe0uM6HJhldnA5qypTO6qUwGo3EFvQm0NFttSWlqjdtZFnZbGlJaZYyQm6ayV2K+fijMNVBtdpRLohsu7TotOWOu1VqS12o2oyXA",
+       "v": "v1:SkpiYmKx3dBKSmJiIrHd8EpCYmIzld3ySkJiYzOR1PBKQmJiM5HU0NJCYmMzkdTk0kNjYzORtMTSQ2NzM5W0xNBDY3MzlbSE1ENjczO1pMTUQ2NzM7WkxNXDY3MztbTE1cNjczO1tMTQQ2NzM7W0xNJDY3MztbTE0sNrczO1tMQwMTAw0NKwsDAxMDCQ0rIwMDAwspCQMHAwMLCwsLCwcDAwsLCwsLCgMDAyMrAwsCAwMDJyMjAwIHBycnIyMDAicHFzczMxMCJxUVFRcXExIrCwuLi4GBA8MHB4cjJgaGhmZKSkdNSImCUlJbU1NCk4ZGZiZWhASshs5IacwMQmNg=="
+      },
+      "end": {
+       "a": "a1:ZVSWMtrqczJtZWPNZZwilUtVrOMqxitKTSrEqmmimGdWWxmqi1Dps011dZMZS1OYeULTizBTYdCZITX4+cpm4miJnyjKvRi05NbZWSndx5uaK00ksnNYGCTR3RTDXzpT1pf4+D+POqNC6jzCkjZBwRX0c2TF0XBm08uZI9Km2ro+JPHnsTiVtZIXd1aQJy4ZxeRXBgqFC0PHnS4Op8FZ6NbXgrLVj8nl0l+tccVlP06qqjZzbF5iZqRTEWPmj6yqd0w+kZLTaXh5JaLFAXKEoUoT2i5G0sl25pcVMt9kxIBJ5WOvGzDPXKp61NJ1Y00akvjHUuSsu66qiW+zZkzq7SrFTOpZcZqVFydnScbaxs2TsbNzqtJ1pNtds7FKkzm100jYrWSqZaE9+LqdUmx5emUpSYxVSZYquDdjUsRrVsqlBdUzKqpvUiYteqqpZdPLSEmUszS8lxsh1ntOrJmtjVVVYyuSqyxC16rKTrXU1hdsr3nK0s0q9lS0S0UA",
+       "v": "v1:Gnh4eDgYGFk4eHh4OBhY2Th4eHgYGFjYeHhYeBgY2drHx9PS0tLC44fD0tLS0sLjgsnSwsDCwuOJydrKwMLC44iZmsrAwsLjiJmaysjCwuOImZrKyMLCw4iZmsrI6MLDyMmJysjowsOIiZnKyOjCw4iZicrI4MLDiJmJysrAwsMqrg2MjozMZSavDIaMjETlqq0MhsyMZK2vDITGzMxlraYMhszMZG0vjETGxMRlDz9ExcTU5i0vH0XG1NYnDz8fRMbW5i8/H1/G1tanHz8fn8bWdi8fH1+/xt9/Pz8f3//XXz8fHx+/f9d3Px+fn79/xnc/n5+f/39GNo+fn75+/w=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 7762.337,
+     "end": 7965.456,
+     "desc": "Too late to get out: the enemy shows himself",
+     "anchors": {
+      "start": {
+       "a": "a1:ombcUq1FKsYnODNFDo1qrJ2qWlUYqtG2ShWLdtEqlXTVZxcrdrTbVJooKrc2lqmknSyvPtjyaTWWstouRVXQTtrrJtoadKmLWCWWUsS0jbUK7w/bpbnKpsyppa5stEkCLNc5sWoJrCqaV1zrlLrUnA5VlapaaikVZUcUqbTeoJVSri3CGZpcvW0qlEl60hE0qVVDWNpsb/aRqsqbmrK2pm9lEXTWhRUqdfQGqypnFcuOVaQrr1La7KrjL7FpZXIZsI7MZUJy2MuPGPzBxUzVMB2JXo4E2uiMWRSK2q51rsEsHlOqjhU2hkW9X0y5N8erNTbP52hNCR8M5JKWo0LK0qsDlM1UijQaoG+pmCziv5eOFU5XDZ1PMa4vKrrnNEh1Oaq+nkY3MmzWZmlRrSz1MycIrs7WmhtKtyIxF81VZYQ+5KnPi8WarI1PWfksO3oh5xy25gJLOUpxKCu8LCLza1r2Kh5XNybVGV69TT8VLXMtIhu2S8vDKVhTU49A",
+       "v": "v1:bGwcGFhYEFBsbBwYGFgQUGxsHBgYWBBQbGwcGBhYEFBsbBwYGFgQUGxsHBgYWBBQbGw8GBhYEFBsbDwYGFgwUGxsPBgYWDBQbGw8GBhYMFBsbDwYGHgwUGxsPBgYeDBQbCw8GBh4MFBsLBwYGHgwUGwsHBgYeDBQbDw8GBh4MFDExNjZgoGBgdjIyMCzoYGAkKCwsZGg4ICQkLCgoKDIiLCwoKCgqMiIsKCgoKCgyICgoKCgpKTAgBCQMrKkpIQUEBA0MjIgYEQIABAwUGBiUAwMHFx0dGRMTl5eVhRU3NyOrjw8XExMbI4uLh48NCysnJycnLQ8nJg6ODg5GRpysA=="
+      },
+      "end": {
+       "a": "a1:BmUzrzMsZkqlKlLatdpxCWlLpJagz2DXedVSs0nla0sUt1tuMTZ4iprSrbaalTJbVZUilNks5ikNNKkm0LUZg2sqyrnatUSZUrClDNUxvEpMuudtZM1tVw2TWFNeS3TYkqlFapUvRpKlHSdcajI+SkTtarpbmZKVZxasbTmjMppbvKulpElZU0W3clRYyTrMtKKY0k68jVG05i1WimtIzMjY7bOZk6rotK4k7aE1WbW7SjwlNnkpdqpNkldXebJfTi7YTVqhxRsUkU7FTNKxOThVSrJUmmGmNboooVKuqdt9jW1UXSqUxl163YzKOvC1zVSZju6qlzQtsdos2VVtqiHWzVTHTtH6UV2YpLCpYma2ppXLNG3hKjVpZcSWlSXEenNrnaiVjaU5R2Ii0StVGQmqlGZWdStWpoOatqtHrT1ooWpLmTbS25U6Fbhs0bsxpNGLKolbStUzmWiZ6jG7FTb3JZSqtkkZDyNEpaI9Um0aWsvKym03S7MtVOqA",
+       "v": "v1:4Myuqqqi9NjojCorKqr08Koqa2srK7K0Km1paWlpIbJN6czM6GhpaczMzOzo6Ojojo7MzMzMzEzMjIyMnN6GjuDw+Pzw8PDw+Ojoqqrw8PDo6Ojo6uj48Ojo6OjoaGj4zMzMzOjoyMiOjszMzMzMzGlpKiroaWlx7Mzo6Ojo6PiOjszMzMzMzHK4qKyIimj56OjoyOjIaPiWljYujg4PDzAtJWTspGwscC0lZOykbCxwLSVl7KVsLHAtJWXspGwscC0lZe2lbCxwLSVl7KVsLHAtJWXspWwscC0lZeylbCxwLSVl7KVsLHAtJWXspWwscC0lZeykbCxwLSVl7KVsLA=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 765.128,
+     "end": 796.451,
+     "desc": "In the cage",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ]
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:QjTLHSjQi1aq7Oykpk0ykNDFLkGpg7VcFLcmaqp5Uti0TeVnJGjb0qXKXVRbamXWsKTS2oqoy6xxtVlkmJpRelUrNSpaasZKVl7nZxDGik6IqVWQY6UyxRLB6lqqtmlntMOi11WOl0pkLXSsVqI1Ru4VZaq1Tq9rKpTVGrd1LcVJUsusiTeVZ2nqyrSJVXuqypIyVFwxWiqpltC2Fq6rNTVpRGLtHceuVSKqakyWd1bVTStViGbZjjKlTItSqObnqKe14kVKitdFtJVtLExu0t1IrM0otUvtHJSalci6jWqLa6nWtbC2kqm5aVYZ26mkKZs9KMqnkmlZJXE2WqU1aUq3cqia4NZrswm1kVUusmzjNTtJWazDbVLdFy9SuTdddl6qSmVU1yOS6irMUrEqkrVkuw7GZGlzSrSqIjVFW0xqctWl1QSuZquHWV4pa0nQltFTaqJGbHbJRaWbsdMv7W1mautikbTN1NErV1UilSasr0WpWsUviCo0nVaA",
+       "v": "v1:obDQzMTz4/uosNDMxPPj+6iw0MzE8+P7qLDQzMTz4/uosNDMxPPj+6iw0MzE8+P7qLDQzMTz4/ugsNDMxPPj+6Cw0MzG8+P7oLDQxofz4/ugsNDGh/Pj+6Cw0MaH8+P7oLDQxofz4/ugsNDGh/Pj+6Cw0MaH8+P7oLDQxofz4/vA2FDQwMDA4MDYUNDAwMDgwNhQ0MDAwODA2FDQwMDA4MDYUNDAwMDgwNhQ0MDAwODAmFDQwMDA4MCYUNDAwMDgQJhY0MDAwOBA2FjQwMDA4ECYWNDAwMDggEImDMyEhIyAQiYMzISEjIBCJgzMhISMgEImDMyEhIzCQiZMzISEjA=="
+      },
+      "end": {
+       "a": "a1:symY3KZpdJOKaTlLmZNVSqk51VdUonK0TFVJRUqtkjSLEaotSJMpbNTJOkm2crE1WVal1WpXpJUrYKiWq25Hg2nF1qlprUKHYMaQzyVmU1u0ZmS0zErLSbedpq5xl16ulusuSeymNbKrpbSa4ny5b2Mt1SnSVVNN0mUi2o9Zrmqqzq5oZTXqrUK1TMTbT5oZ5NJVLcqMvPDdn2y8rE5VXc00XXcrCGVyqkmqlps2WRqKVU6TVaXJSU6VEsrNiK5UlapNi7q2UcklLWGhr8wSy0mXaszRO2WqkJu5phSrUTKtNdGjYWsl4prT4UnVIjdayNxItpLSqZWjW6nD30W0dVeNO6tZiYptVVuzGTpSmtWXzCelS5WWNR4tOorqSJppm4sdO1LY3N1W0tNTEWxYhdqybMT5tyXKkcbUbxOSuWqsNUXUvVGxpxVKxWLChZWU1cc7l212NOjq6KihUuZLUtTJ1lNVirFs3rS0yyrVVZmRB6JrPONXLgXpt+VA",
+       "v": "v1:DAwmWXw8PDgMCF5dXDw4OLuWhsxMNJiIu5eGzMw0mIj7l6bMzDSYiE+3pszMNJCIT7emzMwkEIhO9qbMzCQQiM7eps7MBDCIzF8mzswEMJhNzyTGzEQwmBpPPafMTDCYFh9PJ8zMJBAMFldfz8xMMNKYHF4PzMwkZmaWHF6OzEzgbGQUnB7OzAHs7GEZPIbMAAAFY8ojPMwYHZEBJkZirRYXAwNGRCwsbHAxMHFxcXI5OXl5enjk4snMzMzPydCI62Njy8vKzNjChEVOTsaODstw5OTm52NuYWAgJCQ0vjo8bAwcPj8cHgAAAAAAAAGBDAwMjISGoqOJiIiMzOjQ3A=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 1651.128,
+     "end": 2198.466,
+     "desc": "The council comes for him; he takes a horse and rides",
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ]
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:tTXY6ZgXK5izjSsqGVW/tFkUtFrKVpspmKYyraY1Vm1TClxhYydpRiTjCtY2inNNrOcZK1eUS7Grac0sUyqHjsWtRgWaTrVUp1BdSmZspieMz0w8Lt2njmBZqcsbdlbtp9P8udtTtA7OSUQBPB2S8QrU1NTjh4yRqeeEvDjsdeRs4djj+w4K6yZnBKVdVUqampNkuNW3Tq1VuWaUKUa1rRXOSViuryrTqa8LTlqaVzFT6VsuSKrVtGu5mp1Sssxa0qZkopZprRhEpJVacXKnCkrObMW7k3W6UlbWylWpxT5JFKaUPdWL1i0NkqW0s1k5TbJrkbVpMnWLWuO2mbbVzS6iyR2KTVaurupVdNNd2JJ9FunlpU+2rTMnkkkcrWIxrckZWDpTx2p1MVmdiqs1TLJWT1q5YmSTcMrypqqjmDVEsCm1ExxlXJmqqS0lqzNcytURokklaFtYpWTtVKibSnsMoe9e1pWTWiQybT1rHt7a9BNqX1k7SpaWtMSA",
+       "v": "v1:cnFydbCyU1NycXY1sLJTU3JwdHW0slNTcnB0dbWyc1NycHQ1tLJzU3JwdjW0snNTcnB2NbSyc1NycHY0tLJTU3JwdrS0slNTcnR2tLSyU1NydHS0tLJRU3JwNPS0slFScnA09LSyUVJycjY0tLJRUjJyNrS0slFSMnI2tLSyUVJycja0tDJRUnJyNrS0MlFScnI2tLQSUVJgYDApz9/T82BgNSHP39Px4GE1Ic/f0/Hh4TVxb9/T8eHhZXFrj9PR4eHlcWvP39Fj4eFxY0+f0+Pj4+Nzb5/TJ+Pj6/NnT5sm4uPL82NPnyVm5uLD809PDU7G5sP3Z08NT8bGxsfnTw=="
+      },
+      "start": {
+       "a": "a1:LJEqVU1M+lKs0VGtJHTNilY6pN6zTyhhvVqnESzrNWVyqsvqbtXVG26LqVS1VhdSq8sJjWxWxrcxczLbE0tVVK3CraqGUzbamTnAxtU0ZqyFklPdWXamJoNNbbVai5vEo2VUwl1KkovUmYli0bSahcVurZjdsqnNEKpvZY2ayyRMCiaeS1c0iaNizaxFktaKbt1dZ0qKVrk1lHadqmpdWidZiVkjoeaSW3sSXKbXdNx1J6uT+yrFqSzqMqlSqdNMyLs7VrnZVVKoSvmubVaUs1ZR7JGUdEt5q2zOvGWUaSkSmYrGrg5lZbVYvUrUrRYGSzlovFxWoRKZzvJq6ySNtVkyfLsus1X9iUmRMrtS1XLcrSirJXUT84a0jdZdFSobMrFKZJzmCZVbijRmpq2E49mq0tUmYVVj7ojAvrfLcw0efUXNuQ284rjShtDkZUtNFcqMlbGrLTEyabDWSX8xQx0xriMbMZaq7hiKLUX7mUizzMTZyWvsqdrYx5TA",
+       "v": "v1:cHFpOrbD4fBwYH06psPh8HBkXTqmw+HxYGRZLqbD4fFgZFgupsPh8WJ0WC6mw+HxcnRYLqbD4fFyVGgupsPh8XJMaC6mw+Pxc0xpLqbD4/FzTGguptPj8VJsbS6mw+PxQmxsLqbD4/FvbGwuptPj8W9sbS6m0+HxbGxtJqfD4fFgMDDw8vDc/GAwMPDy8Nz8YDAw8PLw3PxgMDDw8vLc3GAwMPjy8tzcYDAw2PLy3N5gMDDY8vLc3mAwMNjy8tzeYDAw2PPy3J5gMDDY8/KcnmAwMNjz8pyeYDA42PPynp5gMDjY+/Ke3mAweNj78p7ecDB4mPvynt5wMHiY+/O+3g=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 3372.919,
+     "end": 3509.305,
+     "desc": "He reaches the city with his warning, and is back in the movie",
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ],
+      "fade_out": 1.2
+     },
+     "audio": {
+      "fade_out": 1.2
+     },
+     "transition": {
+      "type": "dissolve",
+      "duration": 0.8
+     },
+     "anchors": {
+      "end": {
+       "a": "a1:eGZZuhFuGOdjop2yXQbWRKwcR32Jtk/uqoVSnOgVejSh0iSospqvysXteTdVWSy32NTK2prbIxVVKZtK3YoXM2orXpCslViLaTVSdvGbSLDcQ1NK1RGlsaVIu2qiFqq6Zllk5TLMomXWlGmEyWkch05u1XlZXRs1uFK1Rq05pKuHLWitJolLFN0TWijc6rGc1SjrpJIUSXVZrStSqWsWq1lo0dpCSlDKtxMcWKlYafCw1TOjxriil3ibNWuzsCXHZZZ2tqpJG59xVOS3vUtR25G7K6kmpUrTnRS6yo9bZGalq7apVOENql0lrYn2nLFiyVnJSZdqtQsyodqbSqWnZQmTZVCtqlfpKmvP0SimRUuEmxZKkr1NpurTXW2Y0bYq7mBU7qZN17EdbUU1ZyZpuoqpKklpqldyktdVUeOLEzJ2RSV3RoxqyytSuudYWqXUR2VSkoSszrxlIbvtGLRwac0ZqXtR0zmBdlufG3HZl7Ny00MlXhmiqquWbeiA",
+       "v": "v1:dXZ29vfw+fl3dnd2d/Dx8Xd2d3d3cPHxd3d2d3Vw8fF3d3Z3dXDx8Xd3dnd1cPHxd3d2d3Xw8fFw8HJwcDY0JHDwcnBwNjQkcPBycHA2NCRw8HJwcDY0JHDwcnBwNjQkcPBycHQ2NCRw8HJwdDY0JHDwcnB0NjQkcPBycHQ2NCSGhoeTE5mZGYOCg5MTmZkYgIODmxOZmRgkhAGbk5mZGCSEBgmRmYkZIAAWBpKZiZmwBRETBpiImbAQFREJiIiJmBAQEBmHiIiZkBAQCIuIiN2dmJiIicqIzMyMiIiMyshgTMzIiIzKyHFsTExIzMrMcWQETEzMysyoJQRMTEzCRQ=="
+      },
+      "start": {
+       "a": "a1:xC5TlLUqZOTZ2l6l6bWnM3PVugLkQutxMzI8cmp6ciiys4U3XaBS1prTVp3e2mtlaaRVU+rTxLMi43lGaslRMOyqUWCMqtFwwz+nFVTBLUVKGVblu2y0mVLWkSzUaa5rTW5Gk5NqqkVi1s5Mq6m1VDbnNUroWxlTpG0notVI6xXksqhbaXLo2mKppSVSnJI0nbR5WWkrpYy3SZEqErlLNWZOIZEK1pdK0zW09lsqVaWKKpYrORp3aOlmNC5V1szdSptBZUzfqKJIXLkS0iKYynUymyuSYaSlGlUpVRLVr1clNDKpVoooYVGNaa61bqkXOlqZy2xHLUFZLxXZndtKs+iYgkuqm9hLc6NrkyYRdVOudzVydxRTkEt9QSijFLeuqsTSTZtNaam281a4mhkW7HlSpat1NhkVJk9iV2zamsOPqmbTFNqEVI7tRVdipqyULK1Ec6rqs2aMLlnK7R1uXza1r1q4HCuesKclGWC1FUs7hhrXNOMrSq7LMCWA",
+       "v": "v1:mM7JScnJ5eWYzsnJScnl5ZjOyclJyeXl2M7JyUnJ5eXZzs3JSc3l5cVNTUn06enExc1NSfTp6cTFzU1N9OjpxMVNTU307enExU1NTfTt7cTFTU1N1O3NxIWNzczUzc3EhY2NzNTJycSNjYnY1MnJxImJidjcycmFiYmJ2dzJyYU+cHElbUV9aT5wcDRsRFxtPnBwNOzEXG1+cHA07MxcbH5wcDTuzNzqfntwNG7M3Mp/enAwbs7cygzIjMxOamJyjMzMzE5qejKMTMzMTmlzO4XFxmxmZTM5hYXOZqY1MbmExMbmJzUxuZW1tbGy8PHhsxOzs7Kw9eG7O6svpbHjww=="
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

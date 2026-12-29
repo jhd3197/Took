@@ -69,14 +69,25 @@ https://github.com/jhd3197/took
 
 An agent on your computer, such as Claude Code or Codex, can do the steps with you. One in a chat window can tell you what to press. [AGENTS.md](AGENTS.md) has everything it needs to know.
 
-## A trailer and a song, if you want them
+## More than the movie, if you want it
 
-Both are made from the same three films, and Took is whole without them.
+All of these are made from the same three films, and Took is whole without them. You make only the ones you want.
 
 | | Length | |
 |---|---|---|
+| **A short** | | |
+| Where the wizard went | 56:18 | What he was doing while the others walked on. Took leaves this out, so here it is in one piece. It gives away the middle of the story, so watch Took first. |
+| **Songs** | | |
+| The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. |
+| The song of the road | 4:26 | From the front door to the first sight of the Mountain. |
+| The dragon’s song | 4:56 | From the gold to the lake. It shows how that ends. |
+| The farewell song | 4:08 | The way home, and the days before it. It shows who isn’t there anymore. |
+| **Trailers** | | |
 | Took trailer | 1:47 | How it starts, some of the way, and who is waiting at the end of it. It doesn’t say how it ends. |
-| The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. It shows the dragon’s attack, so watch Took first. |
+| Where the wizard went, trailer | 1:28 | For the short. |
+| Took trailer, Gen Z edit | 1:08 | The same journey, told by somebody with a phone. |
+
+The songs show scenes from all over the story, so they are better after Took.
 
 In FansCut they are on Took’s page, under **More from Took**, each with its own button. With Plex they go under Took, not next to it. You need a FansCut newer than 0.1.14 for this. An older one makes Took as before and doesn’t show them.
 
@@ -100,7 +111,7 @@ If a cut feels off, or a scene should be in or out, [open an issue](https://gith
 
 ## Make your own
 
-Fork this repository, change the cut in FansCut’s editor, export it over `fanscut.json` (the trailer and the song are in `cuts`) and put your name in `credits`. You can use the times, the notes and the drawings for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). The version to watch is on `main`. I work on the next one on `dev`.
+Fork this repository, change the cut in FansCut’s editor, export it over `fanscut.json` (the short, the songs and the trailers are in `cuts`) and put your name in `credits`. You can use the times, the notes and the drawings for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). The version to watch is on `main`. I work on the next one on `dev`.
 
 ## Fair play
 
