@@ -80,14 +80,14 @@ All of these are made from the same three films, and Took is whole without them.
 | **Songs** | | |
 | The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. |
 | The song of the road | 4:26 | From the front door to the first sight of the Mountain. |
-| The dragon’s song | 4:56 | From the gold to the lake. It shows how that ends. |
-| The farewell song | 4:08 | The way home, and the days before it. It shows who isn’t there anymore. |
+| The dragon’s song | 4:56 | Fire, gold and night skies. Calm enough to leave on in the background. |
+| The farewell song | 4:08 | Hills, rivers and the road back to the garden. For the background too. |
 | **Trailers** | | |
 | Took trailer | 1:47 | How it starts, some of the way, and who is waiting at the end of it. It doesn’t say how it ends. |
 | Where the wizard went, trailer | 1:28 | For the short. |
 | Took trailer, Gen Z edit | 1:08 | The same journey, told by somebody with a phone. |
 
-The songs show scenes from all over the story, so they are better after Took.
+The songs show pictures from all over the story, without telling it.
 
 In FansCut they are on Took’s page, under **More from Took**, each with its own button. With Plex they go under Took, not next to it. You need a FansCut newer than 0.1.14 for this. An older one makes Took as before and doesn’t show them.
 
