@@ -69,6 +69,17 @@ https://github.com/jhd3197/took
 
 An agent on your computer, such as Claude Code or Codex, can do the steps with you. One in a chat window can tell you what to press. [AGENTS.md](AGENTS.md) has everything it needs to know.
 
+## A trailer and a song, if you want them
+
+Both are made from the same three films, and Took is whole without them.
+
+| | Length | |
+|---|---|---|
+| Took trailer | 1:47 | How it starts, some of the way, and who is waiting at the end of it. It doesn’t say how it ends. |
+| The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. It shows the dragon’s attack, so watch Took first. |
+
+In FansCut they are on Took’s page, under **More from Took**, each with its own button. With Plex they go under Took, not next to it. You need a FansCut newer than 0.1.14 for this. An older one makes Took as before and doesn’t show them.
+
 ## Good to know
 
 Took is still a draft.
@@ -79,10 +90,9 @@ Took is still a draft.
 
 ## What I want to try next
 
-These are ideas. Neither is in Took yet.
+This is an idea, and it isn’t in Took yet.
 
 - **A better picture** for the few computer-made shots that aged badly, using an AI model on your own computer.
-- **A song video:** one of the films’ own songs, with scenes from the journey over it.
 
 ## Tell me what’s wrong
 
@@ -90,7 +100,7 @@ If a cut feels off, or a scene should be in or out, [open an issue](https://gith
 
 ## Make your own
 
-Fork this repository, change the cut in FansCut’s editor, export it over `fanscut.json` and put your name in `credits`. You can use the times, the notes and the drawings for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). The version to watch is on `main`. I work on the next one on `dev`.
+Fork this repository, change the cut in FansCut’s editor, export it over `fanscut.json` (the trailer and the song are in `cuts`) and put your name in `credits`. You can use the times, the notes and the drawings for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). The version to watch is on `main`. I work on the next one on `dev`.
 
 ## Fair play
 

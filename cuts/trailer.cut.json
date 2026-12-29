@@ -1,0 +1,636 @@
+{
+ "schema": 2,
+ "kind": "timeline",
+ "id": "jhd3197/took-trailer",
+ "type": "trailer",
+ "title": "Took trailer",
+ "series": {
+  "title": "Took"
+ },
+ "credits": {
+  "author": "jhd3197",
+  "license": "CC-BY-4.0"
+ },
+ "sources": {
+  "AUJ": {
+   "kind": "movie",
+   "tmdb": 49051,
+   "edition": "Extended",
+   "duration": 10947.811
+  },
+  "DOS": {
+   "kind": "movie",
+   "tmdb": 57158,
+   "edition": "Extended",
+   "duration": 11194.541
+  },
+  "BOTFA": {
+   "kind": "movie",
+   "tmdb": 122917,
+   "edition": "Extended",
+   "duration": 9838.245
+  }
+ },
+ "parts": [
+  {
+   "title": "Took trailer",
+   "segments": [
+    {
+     "src": "AUJ",
+     "start": 893.3,
+     "end": 902.935,
+     "desc": "The wizard at the gate",
+     "audio": {
+      "volume": 1.77
+     },
+     "video": {
+      "fade_in": 0.5
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:OSeI6bE7SpFOiHNlSp0w6tqdVLm1tRjLuinWqmVWSauU4bNaVqXMTtTty1waMqho7M0mzDNJzOS1HRzJTWY6PNv0KxCZ2ok2M0Fx1luZMMnrlyaySrZTMjhEqubl9qdW8v5GZq1l+GzpXCOOxrVIw54Kwrcn91WLnDHNXSO6Y7KrXb6G61a5VjUkrbosbNpTMGV0lVYzSc02plbbOClG2Zkscq6mqZiaWonhmjU5UQkYbrFMnTpV0pkdIss5jqpk1Kmbi2TrXscWqONioOBRQsTNcUqGDddiklY/S3xVZcbg5KrTmMDJ21lxY5TcHGb5MfA6yPHZ2uKDlzVUVFYcyrTw8TVorMRixtVPbBUs5Ti+XikKcJ3szKsRL8cS1g6eLm2TOkD5jUsW0fNQojZi1UvXtNmStWZsPTHyrLg4NxGemku9Kmw1FzJ7nbmamhYbZ5N2VsnZVEyoonizI642tWZEWVOXK1FTvY87ZrC1KMLQQ26ZMuJnS1JyZMpA",
+       "v": "v1:wWlz4eFt8brBaXPh4W3xusFpceHhbfG6lw4GhoqOFkqXDgaGio4WSpcOBoaKjhZKlw4GhoqOFkqXDgaGio4WSpcOBoaKjhZLlw4GhoqOFkuXDgaGio4WS5cORoaKjhZLl05GhoqOFkuXTkbCio4WS5dORsKLjhZLl09GwouGFkuXTkbCioYWS5dORsKKhhZLl05GwoqOFkuXTkbCio4WS5dORsKKjhZLl05GwoqOFkuXTkbCio4WS5dORsKKjhYLl05GwoqOFguXTkbCio4WC5dORsKKjhYLl05GwoqOFguXTkbCio4WC5dORsKKjhYLl05GwoqGFguXTkbCi4YWCw=="
+      },
+      "end": {
+       "a": "a1:nSla1aGqjba3INNW9abC1qnF0Tqr9IuyfZVVYOW3Ss5Rjgmco2Z5MiTGmOeSyg0ibG1MRtxkNXWvvMka5lUvCleru5ocNcsu1bjgld23DLxLSY9VXInKp8ybZtnioq3IlURVm00u9JVazAnhs7TbTzk6tquIcNUuY5k3Ml1Bsm5tGnM9DxarIRbEqU3CLIDVWtamSVratXyqNRVDkukuOS85VM6qQbTp2VXMlNmcYaUkkrSTCYwpppsnRSNtMtyPWks16UqSU2VFVbTXtasp6KpSU0nakKR2TjMttKaY5J9tbJzBSNDYm1KyRSUy0VQ0rhzaf2BMMxTuRNZuiKYorXcWSqVyxFFFcV6qlpWyedcu+z6izVWzK1cnNsNUrlpo9alUlGHzIrYul0zPLQoasbStp/JswVnV5Mk9XII0Rhq4WkzJSpzWHNE0uJ06xpQtCl0vbBAPGlURWNIq6jGLZ1Uq1npYK1U83CZOTSR2mzKrpC0yV1xKo6WNKF5A",
+       "v": "v1:yOHyNKanaqzI4fI0pqdqrMjh8jSmp2qsyOHyNKanaqzI4fI0pqdqrMjh8jSmp2qsyOHyNKanaqzI4fI0pqdqrMjh8jSmp2qsyOHyNKanaqzI4fI0pqdqrMjh8jSmp2qsyOHyNKanaqzI4fI0pqcqrMjp8nKmpyqsyOnzcqanKqzI6fJypqcqrMjp83Kmpyqs6Onjcra3Mqzo6eMytrcqpMjpYzKmpzq06OlpMrYnOLTo6WkytjO4tOjpcTa2M5is6OlpMrIzmKzo6WEwsjOYtOjpYrS2M7i8yOnitLYiuKzYSWK0tia4rJhZYrS2MrismElytLYmqKyYSXK0tiaorA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 910.6,
+     "end": 918.399,
+     "desc": "Not interested",
+     "audio": {
+      "volume": 2
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:HS0xTvp5VpBW59ZsKuWO2VqdzAimmSSi1YuWmUOaORt2FLS7FWz15ZyKy4enNapHOw1KVvticy0keguKEzdENzFWbgbFvYUS7Q9SKtzsnAtrtMhosjVs2xM0VI23DGtijDpy7K0oYcvaIRtORElLlNmy8lGIR6dVqzRZrOj9bmE52VK8pttKJefKVrZq1SSuaNdoEqMxKKtvZUioNyWKmVRvSSpVV2uSVKk8Vtat0iZZOVmRTJsya6ZlPLizbu4I1WcsTQwUDQBmzaohmsHbNUkzryp1OMSq2soYsXFlKXEmRMr6xxspwvMZNlvVHDLlTabaSY+xS7cWdqp1TjQtdMloKr2Sbluraizci+ZJUzsR1C6tVNEmLlE/CUxMsnyZeHZogd7szJOJm5OzR/rFJmaYsLqwVTHjO2YM/biVKqrqWLipUwNgyZIUItzdkrjybPl1M2y2hirG8czStQVLXKrU3um8oekrUpq1jMR7DXKfqrW1ZT1NM2uqkzUA",
+       "v": "v1:mFlytLYmqKyYWXK0tiaorJhZcrS2JqismFlytLYmqKyYWXK0tiaorJhZcrS2JqismMlytLYmqKyY2eK0tjK4rNjJ4rS2Mri0yOnytKY2qKzY87Kkpi4IrPCzpqSmLoisubPS0udszOfIy9H05uXk8elic3A0sNio6WJyc3Q4UKjNjK739vb0bM2Mrvf29vRszZyu5/bW9GyNnK7n9tb0bJ2crvf21vRsjZyu9/bW9GydnK7n5tb0bJmervfm1vRsmZ6u9+bW9GyZnq735tb0bJmcrufm1vRsmJyu9/b29HyYnK739vb0fJicrvf29vR8mJyu9/b21HyYnK739vbUfA=="
+      },
+      "end": {
+       "a": "a1:rK17ednYVVqiYYJKl4yknrWV6hzdlTOU/bNpLNuMmeq5tW7QTHVZrZLVSqZkZq6aqEiZSz1UpOVXlqhNmlcKqFk2ZmUUydqsZUHTtg7icUrWV2L5t6RsZ7OqZuB8GTFqY7EwUlTfSt6tXCY/uDbkwtd17VjnzZkssMiLIk1RUMpy3Sp8iWV6IqrutQtyR8zqBey26fVDtGFlVaNUJBOrUasi66MyzW2xX9nauFK3uNvxFYohu0Vy5CmyuuSpW1LbFes0MVNrVqyXJtqpcTZUnSMsu2SVmkpK7Y7mlJKmuayUwxtWZaSHti3LxDmTi2ruoadOlN2K1szNRVlL1brLVZSJac2tCxJQ9bn2xdD48u2KNs291raelahDJbTrIytsqqtaJiWM1alOzRWqUzWoqmi1zVGZlbES0xaRqiSuLkuTlQ19mTdrx2ViYtPiasZFpu5a3JlScyrXNuhOlI15kylXMac+Vr9jRZarCmyrCg1Sq16VaotJgTbqtRqA",
+       "v": "v1:mJyu9/f21HyYnK739/bWdJicrvf39tZ0mJyu9/f21nSYnKb39/bWdJicpvfn9tZ0mJy29+f21nSYnLb35/bWdJictvfn9tZ0mJy25+f21nSYnLbn5/bWdJictufn9tZ0mJy29+f21nSYnLb35/bWdJictvfn9tZ0mJy29+f21nSYnLb35/bWdJictvfn9tZ00NLkYGJCBkTQ0tRgYwIGQNDS0mBjIgZC0NLSYCMiBkLQ0tJgIyIGQtjS0mAjIgZC2NLSYCMiBmLY8vJgIyJGYtjy0mAjIkZi2PLyYCMiRmLY8vJgIyJGYtjy8mAjIkZi2PLyYCMiRmLY8tJgIyIGYg=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 2256.3,
+     "end": 2269.605,
+     "desc": "A question by the fire",
+     "audio": {
+      "volume": 2
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:YsSpWdzlrSw8XDJlEviMfE0rkMubVneNjhyszDl4M20oW+HNqtE4LmbTlrZozbQ7FkbsYexo8ZRinKDxLFWNWHMptQxcsgo9Kpp850jGltnMU93dvVqvsjNXVSkoaqyq0TRWY5GKbn1NZTsostmpVhEE1XKIUia65RUms0cmmEtELKsW0prbFh23qSpftWk9VKrJSVytUorQqlLF9KpyrJPLJK29W3bpy1WnKXlHSxdWYPqdTLVVUosrCnalmuWUr1Oab5ZqabZZpkSbJqVEnV0nmz21s1VUY6tbSmzLl2aauHGYuy042TKWNmo6u6qi1Mq0xzValmVBOyrKuJJ9hUWrUXtY02q6ayJmc7BajDzllmWgZZSu2UhLJYzxVZzOq5qs2yytmpm1gVs2qUuDgxVT4LFXJRvj46oKclWaNWeDASNM5h1sxqpl+9tS3GOK1uVUrDyOLKtx3LlramVd06ZCS6feSrToiNWV6dM4rKtU5pzJ6plJSzVVanMA",
+       "v": "v1:SDl5aXnIys9IOWlpacjKz0g5aWlpyMrPSGlpaWnIys9IaWlpacjKz0hpaWlpyMrPSGlpaWnIys9IaWlpaejKz0hpaWlp6MrOSGl5aWnIys/IyHBw8WFXTcjIcHDxYUdNyMhoaPlhR03IyOho6WFHTcjI8ODhYUdN2Njw8LFhR03Y2PDwsWFHTdjY8PCh4UdN2Njw8KHhZ03Y2PDwoeFnTdjY8PCh4WdN2Njw8KHhZ03Y2PDwoeFnTdjY8PCh4WdN2Njw8KHhZ03Y2PDwoeFnTdjY8PCh4Wdt2Njw8KHhZ03Y2PDwoeFnTdjY8PCh4WdM2Njw8KHhZ0zY2PDwoeFnTA=="
+      },
+      "end": {
+       "a": "a1:l5Kp7uMFNWXUxpmsSsSbMiqljTWxNtMlOy5Zak72cTaTKSSySVZSLSymteRtV0qyMEolVsysZqOtMxZtU+rNlmXSW7OkiW6VTyVStjeGMrdF50rGbouvh7VquM9nIsXUDkRtNSWKNySpq1OlidN696N1UurLaMj3FJa6oWaYyjVKm1KpXti1m2qZNNKkXKidpUpdWSSunqldjZ602lsbTMNlqqlH9oySMp7tW0dWZalspmWkWtSparpKSiLJZLzkU1lUYr51WqzXasnbbVmUiplMs9SWUilViWmOzaMmxKVastrLQylrNWqqa6Xsd7dbS5pbaoqthSQ2ktWSl1FlUda9p4yEuHKYqy21IjnKnXpxt0WI5zcRWZSUezih1OE2M5WpqjyRCixKLTFRyxcZZNeXakikiyT1Ge21tlRYSclqqhlTp61MEqlL1pXZkeIdKxVTaJeY6tolj1GyutuVLHJzZsvN1V91p9Y0VGFU7GrjAzyZrcoivSJTklZA",
+       "v": "v1:cHDw8Nrb2gJwcPDw2tvaAnBw8PDa29oCcHD48Njb2kJwcHjw2NvaQnBwePDY29pScHB48Njb2lJwcHj42dvaUnBwePjY29pScHB4+Njb2lJwcHj42NvaWnBwePjY29pacHB4+Nrb2lpwcHj42tvaWnBwePja29pacHB4+Nrb2lrY4PCwseFlTNjw8LCx4WVM2ODwsLHhZUzY4PCwseFlTdjg8LCx4WVNyODwsLHhZUzI8PCwsfFnTMjg8LCx4WdMyODwsLHxZ0zI8PCwsfFXTPjw8LCR0VdM2Njw0JnZR0zIwPDQmclHTMjQ8NCZyUdMyNDw0JnJR0zI2PDQmclHTA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 2603.3,
+     "end": 2612.392,
+     "desc": "Late, and running",
+     "audio": {
+      "volume": 1.48
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:s4nVqyfNcxNlN3H6oUshS1Gzp2alqXNGKqiTVW5k0WMizadIwkaLbplVpVcapaNa2ndZVMm1rXJzlUczU5Rqr2uk6Lb6dZnRJeNVyUboDEeTiZyyqBqVOEzctTohHVK0qW5cjWlS2imM6iVnOo1Us0Y9zTF3Ml1aYu7VaPDNlRa9qZsurUycmp2rEbs3e1bM0abimbt0bPEaVKnTZzWtJuxaylTVKnMpW0s6pli1qsI7G2pJtWTcqOtzVsRI1CqFvT2i42tGnW1KJJs50naU75Ej3SqVLUaxlQWLk45VKVLn5oqQlb2tNzcUMk3FnSlUm6sy7GNeOodDtbXzcojjjyuyKXw8OlNZa4FzVsq6t05TFnbpVqbXFSlelacmXMMWy6fKkoka7ozVpNlHXb1ZpcmOaO2ZtrmazEkVViVdkwStkM9VadoqiXOtKckhZlhVjcIdFRjaXGJaaSlmasWtXSTVilom7FTNZmrcoZrOtWbtWSlFjTOUxMocyKmA",
+       "v": "v1:4MDQiNCYyOjowNCIkJjI7OjA0IiQmMjswMDQiJCYyOzAwNCIkJjI5MDgwOiQmMjkyMDAqJCYyOTIwMiokIjI5MDAyOiQyMjkkMDYqJCIyOSAwNDokIrI5KCQ2OiIisjkoKDYyIiKyMSgqNjMiIrIxGzo2MyoisjE7OTYzKiIyMSC7Lx6cHDR8ILsvCoycsnwwszcozI66HDC4N6XlrFkmKGwTtbV1LCI8PCKZmZmmszY2JIkJiRd5uTY2gwuDmyi8qzMmpOSrPLw9KQ6OzKmWfiWyElJ0FI4+BLozYnSyKz4kuTNjcKIvPiS5IyMyqg8+JrkpIzKqBz4muSkhMqoHA=="
+      },
+      "end": {
+       "a": "a1:ySoFUrLbnZqspJ9V+rTgpKW1S11MSGUlZdqsqtOMqJtVJxtTNKpTUqXLXqiVSUZWqrYMmoxdFNh5lGorSLXqk5SSypVVKq3RGvGtrpJqGtsLk5SNttSXKyxFkvRs2bKly5PVpaqWRrlqVWyjFOVonaYYqtKj83ljFSsmrEYpFCb0y4gRHUrMkrNyLNGMaKhU1VkztWy44mdsyi1Mj4pZWJo7TNK5MfaWsVLkrjFSJcWUpqVZSa0tKOyFaihMWUxShZqtS6WarBrKZSpaq5rpqsW0k1tWm1PNScxla3cC6zR3dJTKY9LK8dNa461rGjDWWZs2ZXVCcU6sqtSSqmc9HClVTJi67cUKk6Zaqu0JWo1d1TdkpxLU40nOqY16malXo3VWJ1UiUYlMw1YrFWlOrsTWSvJ3ba2Y7WhVEq36sElp9FtNmxvY0rYlRSspGMs0RVcxSqvyS+jWJsDnGoVKpUVZJlUbRrWUNUyNtfTCkS0tCahJGSypjLosVV0A",
+       "v": "v1:8PDgaGjg1Mzx8GFoaODUzPDxYGhs8NSM8PFiaGjw0Izw8uJobODRyfDy4mjo4dDY8PLg7Ojo0Njx8Ojs6OjQ2PDwqeho6NDI8vKoaEjI0cj28ijISNjQyHTo2cja2NCI9ZqY2MjQkYDSmJjY0NiQgJiYuNDQmJSEmZHg6NCclITwsKjolJSUhGBw6KyUkpSEYPDMtNKQlIZw+My20JaUhnj8hDTQlJSH+LxGNNCUlIb4tAY00YSUhrzkBLTQlJSGvGQGsNDUlIa0bCaw0NSUhrRsBrDQ1JSGtU0msdDUlIa1TCaw0NSUhsrJyd/Jqdv7ysjJ38mp2/vKyMnbyanL+w=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 6797.0,
+     "end": 6800.42,
+     "desc": "Along the mountains",
+     "audio": {
+      "src": "AUJ",
+      "start": 6797.0,
+      "volume": 0.99
+     },
+     "xfade_ms": 250,
+     "anchors": {
+      "start": {
+       "a": "a1:VKla1SnqVLapd9ilSlaaVMlUTXKW271qtt2qLlJdq1kaqq1cbLrVmbqTlRVKZMypKJiVubSUtikzE1utJRasqUrbqV1STWcstRKZnVmbJy4rmzsS3M6tLT2NSVWzMqjbY2VKTXypMquy2ntqxm0qknVNVBURtdUpMmYjolaWzGUu8kTUa1bErKsu5clZ1FErlzmSLFEu+uxak5o1qJa7R3ptVGaVzk21DVcyyJ5WqmHVqFzWRUqZtStbGrNaVp69UlalHWUgrNOkzZElq01Sc02lKrSzT0lQvybqcbU9NUbr1aJMVzktCaVqeusnUxQ1UtGmWnZc0ynXqrS6Yo82eazVraUtSpXhqlZEu0lcaNa1W3RVLLciyFtZjmuo8qly0lulmOVSUmtSu7Voyd1pJOc0ixPtXMy5iqo5bVUTUuorqWYomreCpqzUsYJNXTVrJNs6anjm0qaUlyaTZZJmLazlrO1tqUiFVG1OkY6qytUXap6daE9RSk7AlWWA",
+       "v": "v1:4pjNwNTe9eTi2M3QnJ/v7KLY2rG9v+vIotjaoan/39ig2Nqju+/f2KDY3qO7/teQpNDeo7/evrCk2J5nfv6+sKTYnmZ+/r4w1NieZn78bmDU2L5mfvxuYNTYvGZ+/HRg0Nh8Zv78dODU+Lxu/vjU4tD4vGz++NTC0Pj8bPz4zMbU+Pxs/Pjoxtnw/Gz8+KjG2fDcbPzwiM7Z8Nz4/PCIjtjw2Pjw8IiM2vDY+PDw0Jza8Jj4+PDQnNrwuNj44FCc2vC42Pjg0Jz68LjY+eHQnPrwuNDx4aAc/vC48PHhoBj28LDw8eGgOPbwsPDxw6A49PCw8PPDoDj08LDw88PgOA=="
+      },
+      "end": {
+       "a": "a1:k2VDNUyyJ52qyHVqtym9cqNtQtbGrNaXpy8UlalG2UgrNWmzRUjq11SM0WtKrarR1lYpybqcbd1JUaalSZYUzkpyyGtWutq0xU1UtGmShZQk6vXqqS6YsYme6zVjaUtSpXl6tZEu0l8aNa1CXRFrJMySl5Zimmp8qly8lulmNVSVmtaubRojd0pZKckqRGtXOSpyqp5ZVczUmqrsUYo27cCJqjUsYZtXTVvJFs6SmlqUqKVlzaTWZJmLaykqO1sqUilVm1siYyqStQVaqwVaktZSkbFnWWNkbaTUJCKaSzpTrVHcbm99olaajV0RyRJWsmJZNW1MqLs2qSl2mWNSWZ8SppqxOZTcsNNqtLxEq6WriqlT1asN0qMtS5Mk5VqStG1hslWbcuiuyLZE01SVKiZvpIjMrNGshlk01zFcJ2i5SqjTnKJ7mSN6dsWTJpdq271atq15CtHlVKYSpSSqsq1SqExjsWmsSLdqlRsQc6drEkPHSqa2xiLSTWqA",
+       "v": "v1:0Pi8bP741OLQ+Lxs/PjEwtD4/Gz8+MjG2fj8bPz46MbZ8Nxs/PCoztnw3Pj88IiO2fDY+PTwiI7a8Nj48PDYnNrwmPj48NCc2vC42PjwUJza8LjY+ODQnPrwuNj44dCc+vC40PHhoBz+8Ljw8eGgGPbwsPDx4aA49vCw8PHDoDj08LDw88OgOPTwsPDzw6A49PCw8PPDwDj88PDw48PAePzw8PDjw8Bw/NDw8OPDwHD8wPDg4ofAcPzA8ODmhsjw/Mjw4OaGyPD8yPDg5oaI8PzI8ODGhojw+Mjg4MaGivD4yODgxoaK4PjY4ODGhorB+Lp4+FpQMPz4uHj4elgwfA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 5162.25,
+     "end": 5166.88,
+     "desc": "The hidden valley",
+     "audio": {
+      "src": "AUJ",
+      "start": 6800.42,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:SUuZW1mqtS3Sr9Syi7VRES3JpYTVG0kq1rqeY3WrNJrTlRKlptar1w0NqaiXWaUUyW6mWclMs0TTxZ5EZ7KbUriu1GpJqVU+yoZXRW5V2RKqytOs9lKaaZamLlSSOLWy5WttV2XacRkpbFl2SupKvN2SOozZKNdZWwvZhlXsttvCGrMqsVG5rUty85UysiriUy7kVKGrSsTsZmpV7qrW4pGVTnZEqKtVxGnNqsi1rEt1VWZcotLraNy1ZraLnaq1GZerCqtxRYlVVortVzRlnJuhjK3XK1tKfW0kmhppm638mwspaovntYlvldXLllVw7KMqY6m47lS2NGlB6oda2YZZWSyWXDWyXSsmqptYZ01ZuttXTad1Yjrq2aShbN0hb1Jk6otWrNnZVtHZnJGKrFpRqrWR2elRlway03IkjFzK0ySYuLs2dUqVVtNuaKyIdvkZHNiJ1lWI2Ls2mq278p67G3UxpIYmyTU40rbaKi2rbdwbSKaKuVUNVFxA",
+       "v": "v1:NjWM1PSwsLA2PMzU9LCwsXY0zNT0MLAxdnbM1PRyMDJ0VN3UdHJzctTUkZLQ8VNnuLi4uLmopsZhbW1tbEzMzfDs7MzMzJyaxOBc3JyNTDzhrY0tfDyc6aqonK29fHi8antbWNrY2PhSdTVSUnLweHR1VVJScPBwDTwMTGDo6KgMPExMYOjoqAwcTExg6OioBBxERGDo6KgEFEREZOjoqAYURETk6OmoBhRGxuTo6agGHkrC5OjoqDIaSsrk6OioOwpLyeToqKg5Cc3N5OioqD1NxczkyKioNEbEzOTIqAgmRsTE5MiICCbGxMTkyIgIZsLFxOTIiAhmw8XF5MgIDA=="
+      },
+      "end": {
+       "a": "a1:cm4spqqvntY1qndWLjVV4zKcuY8s8zFW2bGnDLIXa2YbZSayUXRXrXTsmqMlNI6zZntNXdS/ZarpsnbKpdl1hblJk6ok0vNrKUVXJrNGKrtrRqrWbWWhRVIY8kTIk2tjOmyylmLsydUrVVlNqaLdM9ls7HMzK1FUo2LuW2q2a1p/jEyUprItuSTUoV7TKaiybbVoyTKYqtFVNVM40lMsVkVPtTmamrFLYrUorDOW3pEY+zktUW7Q4us7ajLZVz1MotLtE1GmrScjW2WWb0ykUyrbbYqtFTQOZZdaMpvma2ulFsrm11YpdVMmOkSo4uokn1CFRzdkrSrarIl8laSraNkqVUTRs7arVSDnWRi0Uc4lEWEycmpVJubM2zpvTJ2ycnbsW1VmbdirfaaLvFJZb4uo7bN01R2XRtXbW6praqqSS9OZGaJTlW1VhZoZmZlbqZkbKrlNSVhVWtaTEkaV6rdXrtxnKqZXGGsmaaaockVypI5Wqk7FaPyzBcqA",
+       "v": "v1:BBxERGDo6KgEFEREZOjoqAYURsTk6OmoBhZGxuTo6Kg2GkrK5OjoqDoaSsrk6KioOwvJzeToqKg5DcXN5OioqDRExMzkyKioNkbExOTIqAgmRsTE5MiICCbCxMTkyIgIZsLFxOTIiAhmw4XF5MhIDEPDhcXkyEgMQ8eFxeTISAzTh4HJ5EhIDFeBgcnkSEgMR4GJyeXISAxDgYnJxchIDMmJgcnlyEgc2YmByeXISBxZgYHJ5chIHFmBgcnlyEgcWYGByeXISBxZgYHJ5chIHFmBgcnlyEhcWYGBycXISBxZgYHJxchIHFmBgcnlyEhcWYGByeXISFxZgYHJ5chIXA=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 2359.2,
+     "end": 2362.995,
+     "desc": "Above the forest",
+     "audio": {
+      "src": "AUJ",
+      "start": 6805.05,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:azszTNKlawittvrfdcItSNIbL2Za1daqwrpPl0tE1MklUpJ1pa6E9K6aaSXrlyVFr01Zsusu8600xKoNVTWpbTRqaqyasHMxHUsnRlXLV0asixbMZ+ZrlcbyzNqtT9Wq0Yo040SVYsGFSCrVaNCNqGbRqdtV0t086K1hS7qxaLSypUySUtE9fS4lZOrVsV0KjSlubFgUO3rZmTqmkapYuVSZUnUo6rLGa1cqnpFVylUM0yiVdKWalXLtmPNVbIVZpKY2QbSSePRprUTF6zl6rqKqcnYYzLl2ydGRNKlXutdp1KVlrrGtptuVdVtFnmsxua2tViLqyqypaRkVXYwqOpSqqutSzeVLRzSp9VZGJc0sKtotE2jG0mqmSWW0ozIU6S0lVV5NjSqU9pNReKqk7rVWrKWxuVlTzHZqpVNaYRmapIpzG3pqkmzZnEUmUV49LVq1uSqgqVtZ1UqaoVMq7RqwyVqKlWlUzVEqfMmc2pTZjRm54yamVJXKTMmA",
+       "v": "v1:RnDyeOz8/PZEcPJ47Pz89kRw8njs/Pz2RnDyaOz8/PZCePJ47Pz89kJw8njs/Pz2QnDyeOz8/PZEcfJo7Pz89kRw8njs/Pz2RnDyeOz8/PZCcPJ47Pz89kJw8nzs/Pz2RHDybOz8/NZAcPJ87Pz81kJw8mzs/Pz2URESFvbUzMhRExIS1tbMzFETEhb2lMzI0REmJ86cmORRJScnzpyY5FERJyfOnNjkURUlJ+acmORRESUnZpyY4FMRJSfmmJjgUREVJ+aYmOBREwUn5pzY4FERBSfmnNjgUhMFJ+aMmNBQcyUn5IyY2FJSIScOnJjg0mIpB56cyODaYiUHnJzIYA=="
+      },
+      "end": {
+       "a": "a1:t3PNR7IVZpqI0SbTSeLTprWTl6xlarGKqMlYYTLlyidSRdq1TqpNp1KdlrLOtrtsRdVtFjms5ta2tViDqyuypaTkVXcwqerSqqutSjeVLZzSp3VZGZc0kulotEyjG0mqmSWWkozIU6S0lVV5NjSqUtJNReqos7rEWrKmzuVlTzHZqtVNKYRmapIojGzNzmmjR9FWmUV49TVq1qWqiKVtZ1U6aIdMq7Rqw6VqG1UlUzVWqNNmcmtTdizkxoyamVJXKTM2bCdrJUM2tpazSTJFSVIjXbWlspqlarKjMNk1aVPVavdqZyrlUhjIzFdS9WDYa1qo1JOmtE62ZUWbXmHZZusaMmpoxq5okktTVhqW1eU2FebTsjOw6ahpJaljijajXHoplJHoUlUq15a2iRGyrS3SqzVqoatULVJGUZwpdVtS0ZK2qNMmMirSpQ2mNRpqyU1WNFGOcWaW1VrOomwb2hqlNWvU6UWq0J6dUkczqkPj3NsW2rLJM04yZI0A",
+       "v": "v1:URESFvbUzMxRExIS1tbMzFETFhb2jMjIUREmp86cmORRJSUnzpyY5FERJyfOnNjkURUlJ2acmORRESUn5pyY4FMRJSfmmJjgUTEVJ+acmOBREwUnZpzY4FMTBSdmnJjQUlMFJ+aMmNBSMiUn5MyY0FJSIQeenIjgWmIhB5ycyODaYiEHnZzIYFJiJwednMhgUmIjB52cyGDQUiMHnZzIYNBSKwednMhgUlIjJ22cmGBQUiMHZcjYWFBSMwelzNhYUFIzB2XMyFhQUiMHZczIWNBSIwdkyNhZwVIjB+zI2BnRUiMH7MjYGcFWIgcsyNgZwVYiBizI2BlUxkx4s/n/3g=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 3837.25,
+     "end": 3840.462,
+     "desc": "Trolls at the fire",
+     "audio": {
+      "src": "AUJ",
+      "start": 6808.845,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:MFac9idRRrH6djrkwHTmOEmZeOceESLsdxYUqpjzkZlUuyckbcF1T1fYmVlnrtj5kj4guZLbYcymeNePm0x1nH12UO5FoPSIXOhaqTiW0ztndSiqLUpKIUpasaqc3WpUU1ibxtmoocyUi1VskdOVEbR19KyyZOmTM1jLc7VqoDhj4iXYmvGjEqkeY2ZLVeqcWbVLJVKxYo5q6M2l2uGRm2MddxpkgtTsLNoRq1uzKpVSa2ZNI3DFSVTna1gqyyb4gs2jYtnTk9PEkYUvGQn4ORT2JmRtwP4vm9OYdmbPKD5sSYWpmTWGq1tEbtph3RlppREaLETGNLo6pyYeYk2I8a1WObHDkjTt62SOqSjMGLEXTVPnZI8YLly5VKpUq6tOyqZVcY2LKVslLEVKvYtNWtJXRtxV1i0acsuqKuQmaBVnynlQMdWPLluJa25ZpVro1ErF1NYYkU7VDqTUyrqmShzWq9bx5dUmr5WOq0wkqT1EaMGJyFTKbKsarJVA",
+       "v": "v1:MPCwsLAocm/w8ODQ0FBwMNDQ0NDQcHAQkNDQ2Nh4cBCwuNDQ2NhwMOCwjMRkzOhgsIiExGzI4GCIhIRkbMxgYISWlGTk5GDg2ERQxGR0MCDYVNDEZDQwcNhExMR0NDRw2FTExHQ0ZDDYVMTEdCRkMNhExMRkJGQw3FTExGQsVDDT4dTQpLS8pMPh0NKwtLy00eHQ0rK0nKzT49DQsrCYrNPj0NCQuJiow+PQ0JKYmLjD49DAkpiYqMPj0OiQmJio8+PQwKiQmLDT49DQoLCasMPj0dCwqJKy0+PR0MCokrLR49HI4LiUktHj0cDguJSS1ePRwMSYtJLV8+HAhJiUkg=="
+      },
+      "end": {
+       "a": "a1:2uGRm2MddxZlgtTsLNoxi3GzKpWxasbNI3SF2VSna0gqy2bQgssj4tnTk9fEsYUvGQv4OwW2JiTswG4vn9OYdmbPCD5uSYWpnDWGq3tEbtph3Rtp4RMSJGaGNLs6oyYeIk348alWMfDLkzbt6kSKqSjMPLE3TVPnRo8YLly5EKBUq6tOyqY1cbyLKRslrFUKOQtJStNXTl1V1i0bUuq6KuQnSBVjynlTNNWPLluJa25ZpVrr1ErF1NYYmU7VQiTUypanihzWq9bh5dSmrxWOq0hk6TVEaMGJyFTKbKsKrLU9GlaUzsxWpGtjDTqjroRexaFXYUnVTk5Ew9o7Hl7Kq0HA8cqXG4V6daoxuuzEtOO6R5TLK3RsySZ0hHG1VLcj69lDRep4o6dtjKhbhuKzZKbhzEZclcJJuztsZNrkbKmS2ccTW2exwjdTJq4clprFOLcmRoJDjTyNi65m0uWX1NFItW+u8q8AurmsGP1BxWVqZNSZq5bZ+W5uXmKA",
+       "v": "v1:2FTExHQkZDDYRMTEZCRkMNxUxMRkLFQw0+HU0KS0vKTD4dDSsLS8tNHh0NKytJys0+PQ0LKwmKzT49DQkLiYqMPj0NCSmJi4w+PQwJKYmKjD49DokJiYqPPj0MCokJiw0+PQ0KCwmrDD49HQsKiSstPj0dDAqJKy0ePRyOC4lJLR49HAyJiUktXj0cDEmLSS1fPRwISYlJLV49HAlJCQktXj0cCEtLCS1ePhwISksJLR89HAxKSkstHj0cDEoKSS1ePRwMSgsJLV49HAxKCYktXj8cDkqJiS1ePhwOSomJLV4+HA5OCsktXjwcDk5KiS1ePh0OTk6JLV49HQ5OTIkg=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 8649.0,
+     "end": 8651.961,
+     "desc": "Gandalf in the dark",
+     "audio": {
+      "src": "AUJ",
+      "start": 6812.057,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:zNctUpFOEgzwpsnGWJXRiJOFuz0Zp5lKvZ2KqZ1LKWVK1pjJ51V/NlbMwqat2xmKay4o3eXhSaXa5M7F1orSukVKtmjU7YzYdnbC1SJ5Fq3IUmdCd5NeUtdc3qZC1iilnSqYlEy2tK7J0U0JlaqNXS1tVDvJXVVYwmqCyyaW2VMyqbJxtVI4p7ipdRFPdbI0kvhPKqk48CJNap5L4zZbrjfVRtTVUGrMidNi6c25quZEmPNUVMuZdOUq17Nibt3Su55rVKFzVMuVROWklW04mpzpqeo1KVppHMmVXQphqVa3TKZyqzNIcwlkZdVyFUoslWKa6m6qIrVXLSblWtidSUjVMUubGaLq1FrWitbRWqlV0a7NEqzlylSp2VNknUqq1rU5m1KWbJKqlCVrJKsu6s2tVTMkmxLq2rWSZKuRKhSVdbFplUqpqVOqtVMzYKVKq8WmSpNrU0jNptNmjTKZUaieXWeyRJmVVq2ULqpKRZSVXqcJXUqgx5Arm4zA",
+       "v": "v1:qIkpSOy8vLyoialo+PisuKip6Uh4aK24Dy84uLn4+PhPDz67mzowsE6enrKzkgqsbw8OipKykLBHHx+TkzOxsE0fH5OTk7CxTR0bk5MTsLANHRsTkzMwsA0fHxMTEzCwTR8fE5MTMLBPHx8TkxOwsMzM7Ozs7Pz8zMzs7Ozs/PzMzMzs7Oz6+MzMzMzs7Pr4zMzMzOzs+vjMzMzM7Oz6+MzMzMzs7P64zMzMzOzs/vzMzMzM7Oz2/MzMzMzs7Pb0zMzMzOzstvTMzMzM7Oy29MzMzMzs7rb0zMzMzOzu/vTMzMzM7O7+9MzMzMzs7v70zMzMzOzu/vTMzMzM7O7u9A=="
+      },
+      "end": {
+       "a": "a1:qLykxcgpVVh1J5RZdKrfWavWVQOrNqZryyY0xquZ2m2NV1ElbZOWjFzLXrpW8mpTJlLVTXM+ZR2SpnymsmpRp6+JVLVJJbOlVWspii3KeTmZyrTsYRqVEZNJmNUrKtHaOzG2ipSVWXWZFaoydaUi1MVmTmWZq1X5SrNKZ2q0V6abFGqy1U9Yt2VGkrVmq1qo5nlSdbMqulCzJJWtOqtcpVVsVmVqqV3WyJdO1KzTUV7FJpWqpKtMq1UMzZ5Vqq0ajSpF7E0GrpFKmhvV5SugaVWO2dZma1m2cNquFRbWZBJYJmUqpzhSrmVylLZpVVZI9E6rsU9lzNRg0tpZKr60zNWuDnpRp1TVOrytVtdS8uUqrlE3aaOzUnEKaWZTclmVMoY7Nl52qSOoq3TnUiojn3ZpVHZVKVN1UeUmHcTYw5ISKiqpa5pe3asqmqcVORS0wgtHUS5Wao2ms9xHYVNlZKeHJSTO0zN1IbFlcmtlVKdky2kG7KRnWrVaLUtA",
+       "v": "v1:TR8fE5MTMLBPHx8TkxOwsMzM7Ozs6Pz8zMzs7Ozo/PzMzOzs7Oz6+MzMzMzs7Pr4zMzMzOzs+vjMzMzM7Oz6+MzMzMzs7P64zMzMzOzs/vzMzMzM7Oz2/MzMzMzs7Pb8zMzMzOzs9vTMzMzM7Oz29MzMzMzs7rb0zMzMzOzu9vTMzMzM7O6+9MzMzMzs7v70zMzMzOzu/vTMzMzM7O7u9MzM3MzM7u70AgICAADCSGgCAgICAsJoaAAGBgYCxmjoBAQEBATOaKgIDAwEBMhoqBgYGAgIyGioEhgcCAjgKLgwOBAQWOAouHAyMDBQ4Ciy9HByMHBgMLL0cHJwYGBwsA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 8749.3,
+     "end": 8751.802,
+     "desc": "Gollum",
+     "audio": {
+      "src": "AUJ",
+      "start": 6815.018,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:SnM2ss2tVK0ljtYZ1fVpdmMrdcatylYxjVZV7CNpXLLVLkuq7VTXRslMqW6ZREz46/YcajHKmsLctXKXChNahJ2yvXHdS1VOZcyUUy64ypi8X3DVqncF4ayWjIvYPVVdLrvUpXmlOapY+2QppDgxSBl2vmsWU2m6cmU2CVWTiE5VbS82hiqZkprJRpDT/pNLkbc3cJUpKKTRaV1xbk6XvOVqUivPmsTNgwDZOeFj4d7k29K4v1OmqlCFrN7QlyrdZUau7Y2uVqzWCkSlVumraqTNY2ZtarXYzlqVSmaa3zSomaYeoNVqlINbKZSlyjmObSlatyylqpOZ1csL10NQqzfWGinKwqzSvRGw1atI1nUNPMuZGSlVklYJ2xrVOpLGKzPmzdqUqxFq0SLVctW5HVJLUblHCpWpUs400tAbZkzWMTTOmbSnU5cqbQusRLKDk0CJdoMOYxa8zWKkqWNeRmislW5lUTmqnNDCVLsau4tJ0x0kNaW2AqLrVJOA",
+       "v": "v1:JKiY2GiISAgkqJjYaIhICCSomJhoiEgIIKiYmGiISAigqJjQaIhYCKiomNBoiFgIuKgoKCxAGJh4OLg4LGR0sDhwMBhcTGAwMDCw0MzMaGBwMJDoTNzAYHCQkOhszMRg0JjYpOxsRGCYSNjkpG5GYCKigIHAQkBAgoKAwcBiQECCgoDAQGJAQIKCwMBAYkBAgoLAwEFiYMASgoDAQWBgwCKCgsBB4GDAIoKCwMDAYMACAoKAwMBAwEJCgoDAwMDAQkKCiMDAwMACQkKKwMDAwAICwoLAwMDAooLCwsDAwOCiwMLCwMDg4MkNyEjIyBgYjY2YWErKHhzJjYhISMrIHg=="
+      },
+      "end": {
+       "a": "a1:mwSqycQnCra3m0MVTMlNZKlIaf9Jpcjbm7hKlJRSaJSuuLcnS95ytSsV4c1iZsGAbJ3wsfDvcm3pnB2p01EqQtZvaUuVbrKrV3bG1ytWa0UiUqs01TdSZrG3NrVa7GctSqUzTW+aVEzTD1BqtUpBrZTKUuUcxza0rVuWUtVJzOrlheulqFWb6w0U5WFUaV6J2GvVpGM6pp5lzIiUqsurBO2Nap1ZYxWZ82btSlWItWiRajlq3I6pJajcowVL1IlnGmloDbMmaxjaZ0zaU6nLlTaF1iJZQcmgRKtBh7GLXmaxUlSxryM0Vkq3MqicxU5oYSpdjV3FpOiOkhqT2wFQdapJwSujEEeqoilStTtVcqNrVWTdQ61aaTRaUqtuztVqZjsoKlVVcXSVJmjNM0oiabomw5WZqyPTRkkzZTW1GnCOocRy4qlkOZXR1drnZuVbNpZakrcMbLVvCjc2tt2k7GtpWk2hqjRVS1tSa8jOcFMLWZqyrrIHazWxSlaA",
+       "v": "v1:cDCQ6EzcwGBwkJDobMzEYNCY2KTsbERgmEjY5KRuRmAiooCBwEJAQIKCgMHAYkBAgoKAwEBiQECCgsDAQGJAQIKCwMBBYmDAEoKAwEFgYMAigoLAQeBgwCKCgsDAwGDAAgKCgMDAQMBCQoKAwMDAwEJCgojAwMDAAkJCisDAwMACAsKCwMDAwKKCwsLAwMDgosDCwsDA4ODJDchIyMgYGI2NmFhKyh4cyY2ISEjKyB7IjESEDExMyBjIoKTEJiLCGJhICIjIVOSYKJjYSIjIcJgomNhICIhwMIHDN7Bw0uAAgYM26XHA4BCJygzMbcTkGInLDMxt5OQYicoMzG3E5A=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 2633.2,
+     "end": 2635.119,
+     "desc": "Spiders",
+     "audio": {
+      "src": "AUJ",
+      "start": 6817.52,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:oQzJYbRtm1TJy3Plm9kuWYrw2dYiabGb7tXXkxTlY2xokkKw2PIs7dHtcxp3NFYnNMnsVRycMSqhZtzk1CrIi5kZG+TVVLoSXNSrJYbtmS1NloqUJiy3DKta0mURjuWNiyVKHJuJRsQpFjEtq7q2cmLnU6Use1GdWl1prrW1gVK82GvLpUU9HYu47L9y0yqqDo37TQ6aVLVTTHLqqnlMZAU4onxMJXSVxUXKkrxai0c1aDg8tLWM2lHnYzuaZYyMw9QyYvMTlPzFrXavNGJxM7ysVVotd1rTMfGWSq1LSie006oVLhro0LBpzLOk4FLd1pYLbK1jLvq10aTLVmsS40y90rjsUTtStWDtPK1OSpsjnPNHV0yq0pyLWV00w6zhUWOzMYuncmDJwoo9MzmbOrIcedXTU35ydwpbrOTteqSqIwpVJNxrytSt3JzSKUpdUNTglK2Oq2kyyjVi9CEOxpZ5YhtqcGLRpKU0rnmbBdJac0xrtWK1nQU3VmRA",
+       "v": "v1:ZMTG5kbOxsrA0BgMrLbU8NiIjISS1sDoqIiMhJDSyOGIiISEsMTQ9YiIgITAwNThiMiAxMDQ1OHIyMDEwMD0ycjIwMTEwODIyMzAxMTA4MjIzMHAxMDgyMnMycDEwODIyczIwMTI4Mjc7JaAc7W8uTi8lafktLi6OKwlZnImprImZubo4GT2uGskZOD44HLys/FxZGzs6fDkYWMsbOjp8Onn4m5saOjxYeVqbmxo6PBm5mJubGjp8Obiqg5saOngCJqcXFlbpqYZmJwcXWumthGwlFxdMrZ2HZycLU2qpkwNDCwtaeI2bAWElBzt8r5sa65MTO36viZmjZzM/dq2Ng=="
+      },
+      "end": {
+       "a": "a1:MdyhsGStR5dhKsjFKsYkpVV2zkzM6nSlj2ozq0utMdamuCpXmw15dKunozF2nZPsWmVVRdG7abHXSpAq6QZNXUsljYWrVU8EBM7TsKi5UleLUWrmryMlFpaxm0p+6EVxSDmBmVqHTF7qcpuRta5V5opEInbVratFrufYRjwyyV2pa1TkmnUKpZDdGhaNOJVknA5LqpLJbZWqYNtWumaYas1izOmTu1NViidKVOwdp5WpyXN09owoquGVUtMyayiGvHXYqi82ZjElKk4dGFFjpmc7YxZDizqyaqrOTuXLVZyVp1TVRMhuppuNeUqUq5OazSlKqjqckrWh1G12WUStV4Qh2N5PLEJsVghaNJTnFUsySrpLX2mldmlWk7C24siYYzdas6GtXdwZs1o6vDNFWvkVmRtBlS0RSiYtiyuWGSMrkpRqTdFj6Lmzc2avJWKmVXs81wt1bhr/KsM2VvlEisW4g5CpSjSHIdzIYUK7WJJM5z2ShnXOUtU0bXYA",
+       "v": "v1:yMjAxMTA4MjIzMDExMDgyMjMwMTEwODIyMzIwMTA4MjJzMnAxMDgyMnIyMHEyODIPJyEgXe0uLs4rKSm5yS6sqZm5uLidOa4Ymjg5OTwcvL18SUkZOjx4HF2Lmxs6ejw6ubibmxo6PHh4WpubGjo8GbmYm5saOnwZubqDmxo6fDi4loObGj55BgYnBxda7amKbCcXH1rtrYZHJxMTbqmTB0ULC1J4jZMDQyUHe3yNmxHhExM/fq+Jm+MnNz92rY2Jg2czP17tjYmb6zMzX26NiQmhYzMfTI2AgIaGg4kpDQCBhIWXCQkNAQGNhRcZGxkBAQkFNxsbGQEBAQc3GxsZA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 9447.4,
+     "end": 9449.152,
+     "desc": "Wolves under the trees",
+     "audio": {
+      "src": "AUJ",
+      "start": 6819.439,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:Ll5dc0tZHUlUqk4Vsy2RlJhWhqVNuVfptMy278dg3Nq22qnptd7nTiVLJS6U1lTIVMlQm2sLjaUmViqbEVJZVNMtJoe12LqtVaSVSZqpWZjTsdtqubM1Wtoq1Wq7HR0qldWcVKyZGcqZ2arDjb0rUK9ZGLxUyEsyZqlzHGTNUJbtbV6qLb5q7N0ySm9Sc8sa26yGNVKmUyM2tFytprNdJNX5Rq0PazSamoijMdWZoZMlxaK6cQm6y1Ry+qVlVhnVZUqtMJfJM1VQrTt0Cx1mXOmarM1bWpcCVoyTswzupNTjcrXOsdTtI2orkuZq1UosS1FZEq1edHDWSpUaGqdqm3KqZuJil3aqVNqxditFJEq0fLZdWKO1WVy3D222aeUJahqNF8pNGRhqUiSSNYz2HJqNGibJs3LI2p0hixdnONIU2IbrVEcyaVq1o6VXaaZBp0uWS2dSlk03O1Llau5WJ6DSpibVJTVupioatNZCy1VJFkeFpCSmlJG6aZFA",
+       "v": "v1:Boampva2tTADiqqi9ra1IAOCoqL2srMwA7Ojovq6snCw8JI4sjJw4LDwkjCyMnDgsPCSMLIycOCw8JIwMjJ44LDwkhAyMlJghMTEpCS0srLGxMQktLSyMMbGhiS1tbIw1samtLW1oTjW1ra0tLWhKMaiurIwsLKz1qaqurIwsLKW1qaqsjAwMpikJNa0NnEwMHxsxFRiZGLEbNC2ICXY3AICAgYMDJjxxsbWzIqajOh5GTUdObHT0Gk6s6ORkLIwYrOhMnF2drJkYmBkZqR0ZkPk5GRkJW1lyMzMzk5hbWjozM7KDGFASebMioiM6OlJyszMyIDN6OnI4MCIWG1tyQ=="
+      },
+      "end": {
+       "a": "a1:tVrdWixEVUq1Za+Usypmzi1XSqTrbU7WKcaKLLFWUsyYrlTFGzNUortbVorKZLK7VwySFYTO8002q6WFjW3WVCitEysprtprFbVZipNqzaUmq62KRU3oTdlqSNqKlmrTVTyUbUVKlnVQ0qssLvJF1xYr7N0Ka1SUmu6PMy5S5dL3rK1ZwztMFZnSpzIqVTFK2Fr6tpu1UqtS1V71lmWYjLVWrWKKqU6qjIsbnEyh1RJ1NeVaWpxNUKsXM5JlZt5LNK1T2wymeaJeg6RisrdOzAniLWjMNT2nKKNGW7pd3o0TrVgj5ZkONMVJsxjdSu0TcqxqyzadapFRsnXTGNSl0y2Suamom7WpyrbRqzHZWVOpipStMVM0V1pomeVprImlRtqSRttS2VSM5KWrkpSJ4UcmzPGyVu2U2murRti5tabZPlZhXoeV2YGmh5rESu3jtrGspeA5FVVtU22taZyKGUqbNpScol1Nq0rEcKUVrNXqk1NUbgwrrUS5ObVA",
+       "v": "v1:sPCSMDIyeOCw8JIQMjJSYITExKQktLKyxsTEJLS0sjDGxoYktbWyMNbGprS1taE41ta2tLS1oSjGorqyMLCys9amqrqyMLCyltamqrIwMDKYpCTWtDZxMDB8bMRUYmRixGzQtiAl2NwCAgIGDAyY8cbG1syKmozoeRk1HTmx09BpOrOjkZCyMGKzoTJxdnayZGJgZGakdGZD5ORkZCVtZcjMzM5OYW1o6MzOygxhQEnmzIqIjOjpScrMzMjIzOjJyODAiFhZbcjgxMnMSEhZ2MDKy0lc2NnJiYnNSczImZnL201NTcnZ2cjIT3nJycnTMDAQka1v58ZQMbGtZ+fG5g=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 3729.75,
+     "end": 3732.67,
+     "desc": "Down the river",
+     "audio": {
+      "src": "AUJ",
+      "start": 6821.191,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:k1ljVu0WhMqozXJaGmTozTPVeco5t5pmvptWdowZSiS0MSTU7u3mHDKEyymURTJGbo8kZoZKqqukytbFKiWVt6tVU3Wu6ZpkqyVSerFTZOkPajVjPT1smOZKWpGgkzpaZkniRJSJQx22UiZTdk0sFKaZnzdMTElTj2gtN45yS2lUsdJeWyXmMvtaqTUWrtJcTQxJhVsnCJulbMzR3UalWbuZaGmUmYctUptxckoTJuJUTbLbGitbM+Z0+rDTzpZU07TRlK2XaV2qakykmrJGhmqWE6rNSaknaJSShtHV4lFVccmkte6RzXZ7wpdWLVrJOKwnVNGi7Zqt0atXZizbVUiYWrzOkSr6WTkplcctVJtV4p67VkiXWqddumanbipVKiUxpqLG0kN0K1tOyiz2sjzwaflURFndNdNIqloqrkoWkLY0nTVRUxFbpqamLbWZKOKbMrW5R3llqVpGlrVbVqccalaO0sQqVk312lQszJKsOm5ZJYi+S9yVNtaA",
+       "v": "v1:jM30svKz8fmc2Nzw8vPx+eDQWXjw8vL5sMDgQmho8PIIgKCQOGjp8egYjIj48vLy4MiIrNHw8vHA5MTgYXDy8/DYmJj5eXBw+JiY2AHg4PPQwODM4LDy88Dc+uTg8PDx8ODoePDY2PnszODwyOD48uDAUPLS7PDW4MDAhIwMtOT5+fh4ODgi+vn5+Hg4MCLa+Xj4OTgwIlr5ePg5ODBiWvl4+Dk4MGJaeXj4uTkwalp5ePi5OTJqWnl4uLk5MmpaeXi4uTkyelp5eLm5OSJ6Wnl4ubk5InpaeHi5uTkiWlp4eLm5OSJaWjh4ubmxIlpaOHi5ubEiWlo4eLm5sSJaeg=="
+      },
+      "end": {
+       "a": "a1:Fpdo6GJMros4RRUrZGbOar0qzF1LQ1ykzTlplJuLk3GZNhKybdaZ0UrZnzO1146SdLKmvaaKremzSmlRUmUk1RY2M1SwnVZqaUsqRKScHorGUgqrT1Utr26MabPeVPqx6tVV32M6pk0VbNQurFqzO2baqkSKlOZ0i1fS7ctsrilqpNquFezZMkWa1Trt1jk6adKrFyGNtQc0lhulWtryUSe1EeeDT8KqIsZpqppFUtVcUlSkxZCkyqqKmY7VNTU5bWzJYRTZl61qOsqtSlI0tarasTHzUzx2kilSs2Kq8KEgdJVz0zbVJE3SXmGptrQw5UtclqK6V6yvSWkmjKZjW4lZNtLKvRsNJJqak02jdT5ytOyFZfbY+yLMpSSbSllyHNaU9i2ZqRKtLp1jJxVZidKMq2Wyo9MmbU2MzUk2LWiRLmqc3VxZpdK2rGlVI0lIsqCVrWQaqnZe6Vmttas8lVhGRNjpTaKp1LqV6FWsUVrQqVyzsbtatHVXUm1A",
+       "v": "v1:8PDw8HFw2HHYiMzg+OD4+sBgqPLS6PjS4MCAhsiMFET5+fh4ODgi+vn5+Hg4MCLa+fj4OTgwItr5ePg5ODBiWvl4+Dk4MGJaeXj4uTgwYlp5ePi5OTBqWnl4+Lk5MmpaeXi4uTkyelp5eLm5OTJ6Wnl4ubk5InpaeXi5uTkielp4eLm5OSJaWjh4ubmxIlpaOHi5ubEiWlo4eLm5sSJaerh4ubmxIlp6uHi5ubEiWnq4OLm5sSJaenhYMDDg6fF5uLBweGj86ttsXFg4OjDY2WxsXBw4OzPrLHxcGDo2Psw8GBg8OrzC2zg4NPxzxI5zlJyUnp6eloacnJSelp6Wpg=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 3747.87,
+     "end": 3749.08,
+     "desc": "Hold on",
+     "audio": {
+      "src": "AUJ",
+      "start": 6824.11,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:jVxEdWqVvSpRiYrG6OixrUp0tKtUpJXQvdJ+KSlzqdSqkc2pqVJzvFJK3bbS0oVHYwimlJzkVawpsVsvSHGqiq1fG2U7at50GNdNUrpkiptlctjSpty1MUXSarbK1WGNr6pymlFJdOpRaLLWtaBI0w0qrPWmDXN6zFc4xoxZrNUtZMObSG5NOVSKyFpxulI2iYuw2ZyWmMMWs0TVNNmZzLjoqyplWaTfXcm1JbN3mmq0omjZyUVjLKpVq1s7NmoyLTVUmxZqOqcXuUtKpyT2y1VjqpqTN0pMPVJWgVrVqylaiwHzExjU6y6ZMRN4cSoqqtLVmymyY6q2ZZW0ppadmWjVLGsbVKphcrZK291DlqWmKTYllDmSoaUy5ldvWWq0lPLklW0raojcTVTF5ZNqq5jMtOcSqamrNfVWaWQlmu1VS2ujj1K11aZSpmK1WeetIpdVp2ppSjSzWrGiVY5rVVUts5FPVKmSOqWZUa1RatVFHqas2qhGslKlqZmA",
+       "v": "v1:mLiczszAYHgYLJzOzshgcBisnN7O4GBwmJidllZMTHzWxsrrz+Ln3mUlNDYzMzE/NDQyOho7ODf9bB5eTgzMzDl48Pb23Px8cDAwNjY0tPXgYHD/5/Tk9eDA8vfjdOT0wML2t6L05PSQkvb3s3T29DKy8+Kzdvb0MzKzqzJ28vQ2MCQACpDA5DwkAAAAkODADiIiAAAE8OAjMTAQEBDQ4CFxcDAwYmDgWVxtZGXt2c311VlZSWFhefS03Nwa2s7seNamtJazo/ac3LbezWpKTMzMbOoap/MzYsfE5rYkjvI2Y8bm87KmywojY8Ly0pKmijMjwtLakobAwODEnPnY8A=="
+      },
+      "end": {
+       "a": "a1:svSXGiiq1fG0Urav50GtdNUrpkWptlctjapl23cUXSejbK1WHMp6pymlFJfGpRbLvWtYAo2w2qrOWmjXJyzFY4xwxJ7NU9ZMGbTG5NOVSKyFphmlY2y8uw25yWmNMWs1TddNGZTLjoqyplWabtXcm1LXN2m2q0onrZiVVnLKpVq1s7NmoyLTVUm5brOqcXuVlKpSX0y1VjopqbNQpMPVJWkVrVuykaixHzElDV6y6ZFRNpcS6qqlPVmymyYqq3ZZ20rpbdmWjVLGtbVKplUrZK251HlqOmKTZllBkyoYUy5lMnWWq0lPLklWUqaorczVRF5ZdqqtDMtOYyqamrpdVW6WQlmu1VW2mrrVK11aZSpuO1WeatIodVpyppSjS7GrOiVY5bVVUts5VHVKmSOLWZka1ZatVRFras2KpGklKkqZmsratStzC7TMGpGVZo1S0a1Va1FxaWtbNllZMFrUqlWWHKqaq5yqZ1apnI2VB1pHdmJUl42lo2SGs1VA",
+       "v": "v1:ZWV0dDcxcW80NDIyMjs5N308D46OjOzMGRiwdp68/HyxMLC2trQ0tWBgcHfmdGT14MDy92N0ZGTCwPa3ovTk9JCS9vezdPb0MLLz4rN29vQyMrOrMnby9DYwNAgKgMDkPCwEAACQ4MAMIiIAAITw4CMxMBAQENDwIXFwMDEgIODYXFldVdnZzbeV2VlRQWlx9DSc3FrS3Nx11qyklCMn9pycft/PSlnMyM3MyhtH86fGhsTmJWyW8jZDxubzsqbKHiNjwvLSkq6KMyPC0tqShsDAoMSc+djw0NCkhJLw8PCw8E6GMvCwsPj4joYy8LCg+ImGM/Cw6KDIiQbzsHhg4A=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 3772.2,
+     "end": 3773.576,
+     "desc": "Over the falls",
+     "audio": {
+      "src": "AUJ",
+      "start": 6825.32,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:pOc0bBNY0pTdKbSpKew8GONkyFklWlm18UpQ8Wxa5rboytlM7FqVLHy6lKy4xVxFq0UdGOtztamqZOGzUsTIRQ6piVjhNjZWKpyluUDZfFKk4XrValq8mzZUxrsssM5NGMEwjOFz2zlawu5sGN2aFbGa8Dxazp6tu6Sp3hWmGyN9S2qtSNSkm0tSMa53BpUvceYdk1thrKGjLLXlgto6WXdZcS0uuTVymJ0yfFFIYjdqtFnIZ42lRzFkWWqlY0lZaUtO2Fbs6VTWbdnSqI7tWzqnvtSxsWR02XMleKW6ItJiKq9EpRlpVs3Ls2ZKwjtY3FTMk7KrtaaClNyq1aE9dkiUtSiPEaXq21SNa6ZNuzSizJqc2tfMzRylJtGxFLTg7EhI6VcYeqlutJTU3Jq15E1aVSiYWqkdKStOVmpVuqdipUtU7MxKwYlQnKzWyQzKxHpaFbUGwrITGP8U1qE5QuUrkWura+0korrZUKllQNJrbnUV7R9aRkx1ztWA",
+       "v": "v1:0tbW1taMDCTS0tbW1owMJNbW1tbGhEQk1tbWxoaWBgTG1tbGhoYGhM7GxsaOjAYs1M7Mj5+YDAwQMLKzu1R0YKOZubOTkBAUs7OTk5OSkJS2tqeDk5aWlOampqOTt7a01dw8pKzs7r5dGYzkbGzsvpyI7HB2Zix4zt5uaWBsbHzoGEjj8ODw0LCYSOPw8PDQsJkYw+L48PCwsLTw9PTy8rKysvr4+Pjw8rKwmPz8+PjwsJGZzOby+BuN1hWYISmQBZeX15CyIyEXHhygpCNjIT89KCClZ8NFaWhwaGHl5GZMZMLmZu3sZkRE5shZ3WZ2SEhblY3Nt7OSm5mZivKzWw=="
+      },
+      "end": {
+       "a": "a1:ANnJWqJitqWDZfEamofpVblq6mLbU9jussM4dWJFwrLNz2TlSwu5sON0YnJGa8DRa5hSp+aSp3lNmmzMtS2o9TNSk11sSJY43BpUrcOYdq1pnjOmjPqFlwtMaeZJdMK0qqnHimN0ySXUYYlRotVnMdpSldzFO2Wqeakk5aUtO2PbsqdTWrdnSqI7tczqvttSxoWZ12XMleKWqYsJyKmVEpR1pVo1KM2Zawzs42FTM07GrtaYDEN4qxaEpckzUkyiNEa3qW1SpS5dcqTayzJus6leE3T2lptmxFORgrEpI6VMYe6lmtHTU3Nqi9Vl6dSqYWqkdfTIGUu5VkqUqrUtkbs1OlYlRnPzWyiTKxGtaFbWjdrITGL8Q9rEpUkUr0yujy0slpprzUqlFZNJrRmWV7Z5aTkxwXpWpSGOV6+ZsJq6R+tJFMShGD2xiURTlc7FfqnHGtqkq8y1kUWOMpOnTzNOrlqp55cX6ZNS1GexVVmFBMSyRalJmyqPURIA",
+       "v": "v1:zs7Ol4yMDAysitqbmpqcmPHRkZOTkJScs4OTk5OQEBSytpODk5aWlKampqOTt7S0lJm8JKxs75/dXTyk7GzuPnmajORkZiw+jM5scWRsbHioGEzn8fDw0KAYS+fw8PDQsJlY0+Do8NCwsbDx8vBw8LKysvD48Pry8rKy2Pz4+PDysrCYzPL4+OKwsJjOwvL4FY2XV5CzITAXF5bUsCJjIS89KKQlY0MlamZjaWHl5WdKQmZmYuLsZnRRxuZJ2cRmzMyKmZ3N5reYmpmZicSzc5KTE5rK9puZTg+YDs5uyYmpPVwZ5vO8zNjY3NicjqKo5efv7e7j5FTi9Lf+7/rcvQ=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 6591.9,
+     "end": 6595.862,
+     "desc": "The ruined city",
+     "audio": {
+      "src": "AUJ",
+      "start": 6826.696,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:KY8tjtTzvNNUq1lCJpEmM6a5ZpMe41KpdKwlpYrzTOrSba1YNK8WOtxZHmujmyrNp5820albN1iCmrOSpVdJEaKdTZUinSqSq4qzOm9WFw1KnV3VoWzlRbNC3XqqSP7uaqkd8lpV1q2OxVUZSjaHzaN41varwu3FZKlatnTlU+Tb2m1qlKOsStJ5c5qa1GbxUjUWs+Kma6hyBrIqtjxqJylfMk07WZYmV3Noq2brUpGXSlb1XRbNMHmZ49WstJmsZzrbulTIdxWmK2E2dMm0xcLpZVNcpuVbvUzFbJlwqX6qE+jW5ReJPVZF1DJaNKsz3SOkaudCyo2Wmb5RpUazdKdKi5aqqnFH1htXVVykV1aq6qGilqDFtqanLtcRdq1c1a0WSpYTrKdaSK5dNud3t5ilSrdEqzq2IbWQo42WZWkXi2mtqmyxtuNVk9JImVsFIqWytMutjbPJViaZIrav6So1aJdZjW6bHFtUpZlBmRVYlpnTTrGremu1I1TA",
+       "v": "v1:WVgaDU7HJ2aamBwYno5OTV1dWRk9HYzKy8vbS1o/mJzezofOzW84MczMzszu73Ri3dmJnU3s+sBaS0Nravj5gd2OnNyI6eNDnpwYmJPSzAx8cHIwF02ZGbmxtbGvmjMys7O1MS6WJmezu6ujvrYmZ7KrK6OetKZlpisrIxw05uWjKykjHjYmZ6utoaUeEjdym52xtQ4aMzKdlZCWjxkzO5XE0JYNCZsdtsTSlx0JGR3kxNNXFIkZnMzAk1cUjQyWzIFTFpTMDJaIo5MSlMyOgpijgpKWjI6CuLGAksaGx4OZuZGR04ZFQZnp0dHT02KAmcnR0dFDIoCz0lJSUWOhoA=="
+      },
+      "end": {
+       "a": "a1:GljKd5W2KTW2r1aQxMxpZQUJhONRtOzEHFFoqUraE6lQ5QytWVbVVhLa3KstyTO0amOqVk3Wip1RtzYxdKNKrdKqi3UblppVR0ykV0aqna0itOTFtkQlR8tAVq1cvaLmWrKiPCdebC9VqrU3NYokxo9lqRq1Y2HVZS0TZQsPC21Mim4TtstV21NsnUk1prWStJppCTPJ1zYrI7as6SqlbNeZzWqTHjNT7bthmV1ctJNTbrWNOiqxJ1TQtm9GqbZ1q41ZrbdZirVaqWrVrEUsmzWbDENGa2wvbU7ex1zamVO7CmrWSMWWtxLRWlVqLKjO1qKyNMVbW21U5LdR1U7uktstrU802ir0zdQ5WcrXLlJTpJ4l2l0NXlqmzSfFaYyI2pSWPoskijlVbimkVnVPfSVoqlNqXsK+q6VqmyUyVoE1Wxb7UzYmJDqWakctsjN2w6pcpKry2WrMleO41ZmtJTObZNLQcxTVbWD0lWrUouEiVGsOTbotKHijt1pA",
+       "v": "v1:oysrIx42JmWjr6GlXhI2dru9sbUOGjMyiZWQl48ZMzudxNCWjQmbGbbE0pcdCZkd5sTTVxSJGZzMwNNXFI0MlsyBUxaUzAyWiKOTFpTMDpKYopISloyOgrihoJLWpMeDmKiRkdKGRQGZydHR09NigbnJ0dHRQyKAs9pSUlFjoYDyksJSUSmxwPbGxFRQKZHAZMRMRFghEUBsTMxIOCEQUGxMyEi4IRBA/NwYULghEEDY3BBQOCERQPjcMHA4IRFA+HwoIHApkcD4fCggcSmRwPh8aGBxY7HA8HhoQHFjI6DweGhA8WMjgPJ4SMHxYyKg8nlQwfFDIoBSeVDBo1MigA=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 6100.35,
+     "end": 6101.685,
+     "desc": "Torches on the lake",
+     "audio": {
+      "src": "AUJ",
+      "start": 6830.659,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:SpWqXMLFWtTZh1ayVBr5w1MuOX4srBo62HhrVkylacxcuJqUMyrJTxy2jTU0q2tTIOOJrVdDGzJUo1xZ0jOAsLGztWMR0mUj7L05UTpz6qZiYGhti1uFiVM2pVUeLfKr8bDxjEKpI0YlcXkunNqlUhHmT2pFX5ivYpvizpIO6ImbUK2zNnSlWGjTNokhsjZbLWZ0pZ1beZlGewrbOEmKktzU/JGzOY4d3KZ8qm9LMwhUzaxmBtbK0YNipW1fTdxckrzT6qpauMXI1LUMiXXAkozIw6U1jdMMWJSN1TTlKNjq0aW5wK1ciVeFULlaLCuyjUqwzQ0ZtWqhMSNadMsLkUxVWx8zVKsamnbZGh0rMqsXjbRmxo/LdMSZVdjjVlKI2sTtphTkSaalWkCkaWq1bkpmVRalZUnsI0pUoNG1KRNUTcSWJSTTrzGqK7alo0r3a0tnF9lzrlTksqja6aFT3CxSWbUYlsnSrNVokp9hLZbsss5caJrGKNjRFcKA",
+       "v": "v1:UFCwNZWSjtZQULI1lZKO1lAQsLWVko7WUBCwtZWSjtbQkLCwcnJmLtCQsLBycmYu0JCwsXJyZi7QkLCwcnJmLtCQsLByMiYu0JCwsHIzJi7QkLCxcnJmLhqankwsLG1pFpKWTCwsbWkWkpbMrCxtaRKSlkwsLGxpEpKeTCwsLWkFQsDc1IzsZAVCwNzUjKxkBULAzNaMrGQFQsTM1IzgZAVCxMzUjORkBULE3NSM5GQFQsTM1ozsbAVCxMzWjKxsBULEzNaMrGQFQsTM1ozobAVCxMzWjKxkBULEzNaM7GQFQsTM1szsZEZGBqbW1rmpZkaGpsbXuakmRqaiQ8eRrQ=="
+      },
+      "end": {
+       "a": "a1:hczcpxi2uylZ6+jIicO+JRMfGVNMXt59TRG3I6jTxyUfjY+YxlVBGjNrgs10zMko1Rtyf0LuqEx6HasmZVH2TEjatWmBcsGiw2TZpFUJ0bLZZzalWc6bzOtinlO5S1RWlOYnZMKZiCGmpXOlUzpYmAImfWMwlpQWnRNVK0r6bOLm6eOXNVbU1i5Hpuo0Si4MlmZK8WJUNhjCxKZurYcTZcdXFS1eFULkSriqpcrRYxw0YtWGSOzNq1cVqZbTZlx8ylKq2vmaoVjU3MLoXuFZl1i1baM2dV5LJlXKo08aNpRaUiZtteUiTTWqmoVjS1VaV1M2qJUrMsNgltKllh+rSJTSTryzKaadVI1T3OUtGl8tWkkYvMtDa6aFV2bXS46a42LmzbJEpk4dJq9EkrsqbXJnEjLiRdYzTtMI6hw2YrKkWuyX9NWtJjCdrNtDqTdZOvUDa1yRrV1WuzarU7mJYUrk+hMmtOmVMmhc5LUyLqlNJiLenukuN0UowqdA",
+       "v": "v1:0JCwsXJyZi7QkLCwcnJmLtCQsLByMmYu0JCwsHIzJi7QkLCxcnNmLtCQsLFycmYuEpKWDCwsLWkWkpbMLCxtaRKSnswsLGxpEpqWTCwsbGkFQsDc1Iys5AVCwNzUjOhkBULA3NSM7GQFQsDM1IzoZAVCwMzUjOBkBULE3NSM5GQFQsTM1IzkZAVCxMzUzOxkBULEzNaMrGQFQsTM1sjsZAVCxMzWjKhkBULEzNaI7GQFQsTM1oysZAVCxNzWjKxkRkYGptbWualmRoamx9exqQZGprJDw5WtBgeCk2NH1fQGF5KTY2fU9AYXg9FjZ9TUBgOD0WFn1NQHA5PBYWfU0g=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 2652.0,
+     "end": 2654.294,
+     "desc": "The golden army",
+     "audio": {
+      "src": "AUJ",
+      "start": 6831.993,
+      "volume": 0.99
+     },
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ]
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:VnWTJVJEasqjRNm1k2qnp1U29rsayolMc9RbtreVamWFb6qnXWpX91pNdptFatrNoqrWsy2Wt6xWWjXnTKpkpyp6Vax5cujKVGNPW6KeaqR0U6Vqitu03kU0I2k0kWrURYTJRRrbqRZarrXpHJUUpBWulVloq4kzLpepVSKZNVmqdGpraTy00cZVSw1S1mosqTvEilGahWllFlWqO9Kq60pzqtSW1zM1bSU8TLa5VqHzbU1rLMwpsqd6u1toMiqVGRVjsxIKra5CbtWsaHLWpWk69NzLV9nNM2TXVXWesyjqyxNuurKTN1baVWKiRrWk52aOVSosYkVqajNU0sVGFqvHhFI6dLSK1sRJdQ6z1eYq3KauaM00ZUqWXFt5FSSdPIam5RrC4sUkiY2lLCuEcSp2x4yqJCtJTWRKl5KFG1cvSLr1bOqV0tqtUpGVkZLNrr0zarS5uKUnIyVZanNtyopqbxvVVWRqNtWmjWKXqdty2ZIzEftThbxqtOSA",
+       "v": "v1:ZG1td6aGlhdsbW13poaWF2xtbW+mhpYXbG1tb6aGlhdsbW17poaWF2xtbXumhgYXbG1te6aGBhdsbW17p4YGF0xtbXunpgYXTO1teSemhhfMzW15L6aGF8zNTXsvpgYXzO3NeyumxpfQ5e15K6bGl/B19XkvpoaXoKioLS3MicGoqKgtDciJwbCoqC2tyNnhsLi4La3I0eCwuKgtjcjR4bC4qC2IyNHgsLgtLInI0eCwuC0sycjQ4ZCwLazJyNDhkLAvrMjI0OGQMCyNyMjQ4ZAxLIxIwNDhkDGOzEjA0OCQNI7IyMTQ4DAWhsjIxNDgEBam6MjE0eAQFqJISERR4A=="
+      },
+      "end": {
+       "a": "a1:q90qstFXM2ZdL1qqRTJqs1TpxNbSeWurjKqWEqWs1FlSd4k0ozVqUsosr2R3pVXWlOdUiS2uZmpaaniZfWPtQebamtZZmJN1TvU2tpJEVSq2Kt9iJR1UVoRdq1jQ5a1K1mXpmZavM5pmya6qu71nU1XWJtx1baZsqLSqzVSNb0mqzJyqVFDFm9TVZqmFiowtV48IplTJaRXtSJLqHUa7xFW5TV3RmmnKlSyydrIqST55DU3TNYXRm0lTG0pwVwjmVO2OGVRIVpKayJUvJQo2rk6dderZ1SultVqlYysjJLtdembVaXNxSm5GSvLUptuVFNTWN6qq2NQtq00axS9TtuW/NDcj8qcLWtVpSS5vZNZzXjaomV0xKmykmzkmbdpKc0pRicWxbiszlG7LaYZpV2tSmaSLUiUmGpZk4jQtAqV6KqzKWTV/S7XrVWTJctartrJ06TJoYKnSVsllKLKltnnUtW7LaaFq3YayIirwqWVE1amGY7TFfmLZKqpA",
+       "v": "v1:TO1teSemBhfMzU15L6aGF8zNTXsvpgYXzO3teyumxpfQ5e15K6bGl/B19XMvpoaXoKioLS3MieGoqKgtjciJwLCoqC2tyJHAsLi4LY3I0eCwuKgtjcjR4bC4qC2IyNHhsLgtKonI0eCwuC0sycjQ4ZCwLazJyNDhkLAtrMjI0OGQMCyNyMjQ4ZAxDMxIwNDhkDGOzEjA0OGQNA7IyMTQ4DAWhsjIxNHgEBbmaMjE0eAQFqJYyERQ4BI2YljIRFDgEnJCWMhEUOCSshZYyERQ4LJyFhjIRFDg8jIWOEhAQODyEhY4SUBA4LICtnhJUEDgcga2eElQSOByBrBYSUDA4A=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 2673.3,
+     "end": 2675.093,
+     "desc": "The elvenking",
+     "audio": {
+      "src": "AUJ",
+      "start": 6834.287,
+      "volume": 0.99
+     },
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ]
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:jJHOOqQaqLileY1dRvNksxGc421KrpQiczQU9OliuWmXfDktsy5bd1tUpx0PKtNGOliUrWOuwSk2jdquTkmEcaqJK8jW1lVZ7r1ky1WVZKmS2V1JNraj6ljIlla2rVNapV9VqiZXJWp2leZi1Uyqqccq1SWmRIqMqVi9FK1hJmm1SXIQCu52yWdtHFx2tqxWjsqJdeo5IrGrJkJBmy1cXLOsVGq1sbhpps1VKMmSazlaHSXlqhxSlPJ+MzUrz4euMlQWMbcjVGbVOnaUpxhqZq31rxZkrUDZGKVKqfOsT0jautz4Wcyx2eqznQyI3ZitWqlJtqrV2roxyKWUTUFVSxrMtq2VLYv5W9tZnWN3JskZ5sLtmkpTpmrImW4MhL6NsyZUeJt0xWVBzbO2zBkbLuS+OFx4zXEa0NHe5TwOXMpislyxpsMvcqpmRiSJWmapWzVUSOZN2pTlXlLhml2RwcGamwKsOZR1N0iVpWKakysLYyDUrW5N1aMaWLtA",
+       "v": "v1:k5XZ2FhsurjB2sxYWnW1GUJJblgKRi6ME5Q/HE4GFkaprU0hY2W3Z62tSSFnbbVnra1NYWdltWetLU11Q00lZi8vj1FDSWdmX1+fx8vPa08ZHTMzNjg5XBk+MzI+uJTWODczKiq5in86MyOjLWlJmzoxc3dlKGXdMaejg4GgkLHnGzNyYmZ0/BlnR0x4aPj5MBhaWNjo8NFhXDw01dTx0sUtNCylxeGl92xkdGfD4yR2bmRk5sfnTXZeZGRsxkdL51ZOdGzu50kxM6fqsqSkmzUjp+vypITZNCOj8/K01Mo2J2PX8rTUyjYna872tNbKNCZuzvy09Mw0JCzs/Ly00A=="
+      },
+      "end": {
+       "a": "a1:njIlla2rVNapV9VqqZXJWp2leZi1UyqqcMq1SUmRMqMqVi9FKtzJmm1SXIQSm5WyWdtHFx2tq1WjsqJdep5IrGrJkJFmyxcHPasVEK1qbwpps9VKMmSKjlaFaXlqxxSlNZ+MjUrzo8uNlQWM7ZjfUbVPnaUpxhqZqn1rxZkrUHZHaVaqfOsT0iauty4Wcy12eqznYyJ3ZitWqtJtqjV2roxyK2UTUEXwxrIvqmVLYv5WNtZnWN3JskZ5sbsmmpTpkrAmW5MhL6NsyZVeJ90xWVBzbu2yBkbLuS2OFx4zXka0NGe5zwOXMpisFy5psMvcqJrRiaJWkapWzV0SOZNypTlTlLhml2RwcGamyKsOZVVN0gVpeKakysL4yTUrW5N1aMa2LtuFmdQWq5ZyqmzNHMgrmVu7VFajRsyDHUKV2q613syUcyqrzJSFlV7NpS1rU1Cp2R6FqcpapumR2KMZPirlpVZ4taZUzmFWuem2KzN1rGbKtT2rURaqYlaA",
+       "v": "v1:LS1NdUNNJWYvb59Rw0lnb19fn8fLz2vPGR0zMjY4PFQZPzMyPriY9jg3OysvqYp7OjMzIy1paZs6OXN3JShl3TFDU8vJyNjZ5wk7MyMy8vpJZ2ZsYGjo6XIYWVjZ6PDRaVw8NLXV8ZLVbXQspcXhpHdsZGTmw+Mkdm5kZObHx0l2XmRkbIZGS+dWXnRs7uVNMTOn6rKkpJk1I6fr8qSU2TYjo/PytNTKNidj1/K01so2JmvO9vTUyjQmbs78vPTMNCQs7PS8tNA1JSXs5ra02SUlJ+7usLSYJyZmzu64pJwmJmbK7iionCYmbmvtaKicJmZna+toKJxN5nt3nZkXVA=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 2808.5,
+     "end": 2810.293,
+     "desc": "The gate is shut",
+     "audio": {
+      "src": "AUJ",
+      "start": 6836.081,
+      "volume": 0.99
+     },
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ]
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:Uhai6HfbVUHByyblxZDs56qva0NVVRr+VW3ULFFUi5XpcqpNLgXTpNspYOlcil1qsTTGarxKjUzSWJGuzmXmzYXM6r0yZZiVZlrYm5VYtiJEriKsnpGo1A+l4qHCm2a1WBXFTFS49Zk1arq6a0zUHCRo7oo9hUh9qjNunNlWBtc+MrobHTzplNTiRTU5k5MjSryu5s5hWlkJqML5GmebwpaNjLWkUpsZ28uqiWWmVmWTNo1UVCY1bK5jRzMfDMTlFyWYcOGSC57w6Zshvw07tUmzJlxR82EdMirRGnLkqnIx45qBx582pVJnOXG1WOtlbGr3ZBh5KrIw4ebVecTFmRZ2fjhklhjs+dqmPMcOZW8tThzdbxlJlSpfMtOMimmClytUnyWjyZscyaMyrjPvJmFQx3kzJV8gY2ZJrFoyP2sDTbdjSwSfLsaze+k6MnF90jRkvoCvhxJeDQcOZe1uePmMtlHzzNMmxyqyzieKUu2xZRVVLWYqXKlqyo+A",
+       "v": "v1:8duqLCAgIGDx2r40NBAUJPlIFhQQEBQ0eU4UFBAAEDR5bhSQkIASMnluFJCAgBISfG6cmICCEhJ8LpyYiIISEnwunJiIghISfC6cmIiCEhJ8LpyYiIISEnwunJiIghISfCwcmIiCEhJ8LByYiIISEnwsHJiIghISubisvEkjMxa5uKy8SAMzFrm4rLxIIzM2ubisvEgjMja5uIy8SCMyNrm4rLxIYzI2ubiMPEhjMja5uIw8SGsyNrm4jDxISzI2ubjMPEhLMja5uMw8SEsyNrm4zDxISzI2ubhNNEhLMja5uE00SEsyNrm4zTRISzI2ubhNNEhLMja5uM00SEsyNg=="
+      },
+      "end": {
+       "a": "a1:A+l4qPDm2alWDXlTEC49Zl1arq6a0zVNCTg7pg7QUDdqjNunMlWBtc+MrkbDRzJlLbiRTU5k5MjSriu5s5hWVkJqMLxGnObQpadnbWkUtsZm0uqqWWmVkWTNo1URiY1bKpzRjIOjMTlW02YcOGSC5zw6ZuBvyk7tVubNnxYs2UdMSrRG3Jku2Ix45sRx582JVJHOXG1WOtlbGrzZFp5KrIw4ebVecTFiRZ2fDhknhms+cqmPMcGZW8pzxzdbx1IlSpfMtOMimmilytUnyWjyZscyaMSrDLvJmVQ53kzJV8kY2ZJrFIzN3oDTbdjSwafLsaze2g7MnF90jRkvoOvhxJeDQ8uZe0qfHmMtlFzzpEmwyqyyieKUu0xZRVVKWYqXKlqyoWqtnLUXYlNVR3rWya0jmvSxokdOoctptjZgaMEibFDh2QdmtXHSqMpbXaVMtRs5t5my1qJK1UOLDJWcs5VRa6fMSe2tDamxm1MqmRstW0pZudK51ZtTNRqA",
+       "v": "v1:fC6cmIiCEhJ8LpyYiIISEnwunJiIghISfC6cmIiCEhJ8LpyYiIISEnwsHJiIghISfCwcmIiCEhJ8LByYioISErm4rLxJIzMWubisvEgjMxa5uKy8SCMzNrm4rLxIIzI2ubiMvEgjMja5uKy8SGMyNrm4jDxIazI2ubiMPEhrMja5uMw8SEsyNrm4zDxISzI2ubjMPEhLMja5uMw0SEsyNrm4TTRISzI2ubhNNEhLMja5uM00SEsyNrm4TTRISzI2ubjNNEhLMja5uM00TEsyNuX1qzg4upss5fWrODi6nyzl9as4OLqfLOX1qzg4up8s5fWrODi6nyzl9as4OLqfLA=="
+      }
+     }
+    },
+    {
+     "src": "BOTFA",
+     "start": 2831.0,
+     "end": 2833.252,
+     "desc": "Thorin looks down",
+     "audio": {
+      "src": "AUJ",
+      "start": 6837.874,
+      "volume": 0.99
+     },
+     "video": {
+      "crop": [
+       0,
+       0.12778,
+       1,
+       0.74444
+      ]
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:1HnWWNysw6pZ5GqSHrqrTzFXOUNbuYLiAjcjeHPwnFZw99a6MtR0LW5lvOC9HnZsaSBo2JjzPw5yrrvDEiVdswZGbSMS+WWuOWtn7tVDtgtZqw5jSs2qL1+VuMaycPTLBwalKg7tVTSyFtNZLW7BzpqmNbg8W0p07HyUdyMV2nJobG4pjTMzaIEcWtbTkVlRaslsydKUpVaiapNaTOoxF2ynxFsSFkPPuqjswcIlM53FzGp8TvFwk7iq0tFKFEQue5IYyDzZUTxSQLKutMTt4y1qgJm3ASRjYm0CYPixalqis67U+14HOQp9dUcdfOK2jxK2zi7S7qNeHSq1SxUqnEzotxpVK+FMWs5uWaMTKnJKFnRKZLUYM1VM1TZvHp2ZzaarrGM6SyqZnkkjEibpk1t2FarZFPWmnTAvM6nNmt5WcdsPU2me2QK2Yhma1qjMspNZsXcjFLVV7il5GTVOUyq67Z1aW1VCqpOQzOHTFiqLrkgtGMtoj0Vak1UA",
+       "v": "v1:Q6Pnx4KCQwNDo+fGgoZDByOj48eCgkMG86Pjx4KCQwajo+PDgoJDAqOj48OCgkMCk6Pjw4KCQwLz4+bGhoZDBuumxsaGhkcFt6bGxoaGRwXfpsbGhoZHBM+mxsaGhkUEnosJGRNT4+eaqwkZE1Pj55qrCRlTU+O3mispGVNT46MaKykZU1PjoxorKRlTU+OjGispGVNT46M7KykZU1PjoysrCRlTU+OjKysZGVNT46MrKRkZU1PrsyspGRlTU+uzKykZEVNL67MrKRgRU0vrsyspHBFTS+uzKykYEVND67MrKRgRU1ProyspERlTU9OTOzkxOXFzs5MRETE5YWfnow=="
+      },
+      "end": {
+       "a": "a1:pV8TVnMmnczY+Wsm0Xm2ddrM3FtbZOOZqri2jeYCt2ZzilEVBahN5UVSpJZbW2KsiEqYtKQqnx90SVmDlOoncweI1NjVkyElYVP1rJ0oq08nrFGQqfarXLKTZUzhyVvG2tUds54nupLk2gSDqdkWgXfnVakmql4yU/vqjiZr5VUeZWOGVJ1KwrhbUToVamVa0WFOtOoXgpxslLuVVSs15XTNLKnJKhDzqhPkas11MzSbRXRaZiSWnTGskkQuZvUmiuq7BUpl6mSadFL2GvWUvJTntg71WZcmLUWMcyTNSZlWatLjis6JCuG4jFZRZd6ldyT1GOSqqsZ2bylda7ZOVTZWEFq7LvE0rvOmqpbVKtOVzaFpJEmz5lSzn200hkapdq6JWOJMpeZlca3cip68qFtWXRlalLmFltWzfhskWST6cTixq2aSVaFcNTiIyXNaZynSq5TdTRQUl2YY6WWkylObZ6ty1bNtVs2rttphmdd1VkNlLkqEeklJtorA",
+       "v": "v1:t6bGxoaGRwXfpsbGhoZHBM+mxsaGhkUEnosJGRNT4+eaqwkZE1Pj55qrCRlTU+O3mispGVNT46MaKykZU1PjoxorKRlTU+OjGispGVNT46M7KykZU1PjoysrCRlTU+OjKysZGVNT46MrKRkZU1PrsyspGRlTU+uzKykZEVNL67MrKRgRU0vrsyspHBFTS+uzKykYEVND67MrKRgRU1ProyspERlTU9OTOzkxOXFzs5MRETE5YWfno5ERMDlhZe/jkZU0OSFl5fOVkjQ8MWHl0ZGanhwxcXXRkZKcNCEhZfWFiZiQNSVl9ZGRgIwMLWV14+PjgwNCIgLj4+ODA0MiAg=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 5160.15,
+     "end": 5161.985,
+     "desc": "Bilbo looks up",
+     "audio": {
+      "src": "AUJ",
+      "start": 6840.126,
+      "volume": 0.99
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:MaRoSLRlTK1Gepo5SrS2qkpi4oOUuORlxMUm5m2znFpkauzJVGK0MY7KasxcZK9tFKSVVolzKjVVRq5sOqaGeFVKqmhVqzN1SK4k1VKyKXMqqlxGamq1VMkxVzTOxYI1hUTLOrEogSlzq2s1UqW6VXKWUXaqIiW5NLCao2klWvdTzGylRpNaeuJUtNrVevGhtTUS43Simw3USzkptnCaeLNQjPZTalYV2o1JNWqjmVDa6K3Ku0JVWVpVnMpSTTLcxcqSR4a2XC1tqqy7TiMlLYs8yV1NVpuyR1GbJRLrKmF7NMrdlps4Q1ZtVip3LanuXnKmVkVcSmScipS1aViZjM1KvdVa3FKyiczIlZVuuIkdtdkWtYhqqq3LkFpZLRsWrJbVc7VWozLVQVVuKbEqqlFVquaMt5N0MZW69WlhTb2kk0JNM3W3k2FlLVF49rEt8rq5csquHZTl3HU3HcqWxo0oPVDjWzDbKSWSy6a0S6V01VNrDOmrM1tIqbbA",
+       "v": "v1:u7mKjqZm5pwLCRsZuaEtbQsLGxk5MW1MGhoaGitjWFgWFhYyYnLY2BYWljZm9piYFBW1Nub0uJAUtb3G9LS4sLS1vNT0sLCwNjzM1PSwsLE2NMzU9DCwsXY2zNT0cLAxdlTM1HRycTL01JXQ0FNzc7i4uZmY+edmaOwoOKzszs7g1NxtTMyNneTtrMyMjKwczOCsrCwc3HxpXVxdXDz80qqpna2o+PiscndbWlp4+Hh0dVRWUnLwcHR1VVJy8PD4DDxMTGDo6KgMPExMYOjoqAwcTERg6OioBBxERGDo6KgEFEREZOjoqAYURsTk6OmoBhZGxuTo6Kg2GkrK5OjoqA=="
+      },
+      "end": {
+       "a": "a1:UhxVxIuZYJZhaTbOrEtmilyqms1V7W6VVVTVzaqLzW1tLjboyknWtNZrSqxJlpKeqpUlMrVXuOnNTUS6zS2kykUSzkptGC7KLOciPJWax5Z2o1JdSa29VmSSKzruwpVKVpRvtpXSRKUw1oWF1aWWa9tqu2yziouJKtIyXOtVZKyV1USNRrpK2F7NOKtlCswUxYlNil1EalqWnOmXsVeSrWsisS16VzbjM1qudVT3EpSpUxIlNZuuIlUN11W5UokqqzNiFpLbZsardLVcrUWszLRwVEuKpUqLNlFqmaOxzIkMZWS9klic5mq00xlE5Srk3FlpVFc9LEt06q7aeouGZRlzHFnFI6qTZ0oZZCzWzTDaSWSy6q9a6dk1RsppFW7d1tq6q2+jFZNkjbVLxusLcpMnVEunZtZSrqdJZoxVdlaNVazay2rIpLH0iZGKcuJU2WVtxdmRqlaqoptTZLpnttnIomZeou1Gxci61W3UlPYYm6kNdFtySanGvbZA",
+       "v": "v1:FbW8xvS0uLA2tZzU9LCwsDY8zNT0sLCxNjTM1PQwsDF2dszU9HIwM3RUzNR0cnNy1NSRkNDTU2e4uLi5uajnxmBtbW0sTMzM8PzMzMzMnZ/E4M3cnI1sPOiprawsDJzsKiws/f1cePQqq5nI2Lj4+FJ1V1pScPB4dHVVUlJw8HB0dVVScvDw+Aw8TExg6OioDBxMTGDo6KgEHExEYOjoqAQURERk6OioBhRERGTo6KgGFEbG5OjpqAYeSsLk6OioMhpKyuTo6Kg6CkvJ5OioqDkJzc3k6KioPU3FzeToqKg0RMTM5MioqCZGxMTkyIgIJkbExOTIiAgmwsTE5MiICA=="
+      }
+     }
+    },
+    {
+     "src": "AUJ",
+     "start": 6841.97,
+     "end": 6845.557,
+     "desc": "The ridge",
+     "audio": {
+      "src": "AUJ",
+      "start": 6841.962,
+      "volume": 0.99,
+      "fade_out": 0.25
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:BSpO1WtmxdxNqs2WlKpWpysqVKWqWEWpxVaxyumWzVbvMLa0bJStlVmVK2VVp01O1LPKSlEqlhrUqsptGqpVjL1XBq01Sp+NUsuJtVqqu2VTUpakW60lTZZyKGqZLsSu1bqcrVjZVKXaUxYdW0eUsmu5KhWFkzIiTNKjU1KrpXYmRNV3ZNSWQprsqBaUsUhM7Km2lRTRVj1qKpKt9jE9KUFGJnVSsMxzFNU3bXZuqWqdMpq6NFrllVbUpTlWrWoiua1a9M0rUpqltaylRJi1aqKt6VVbSJq0mmy9pXc7Ms21Dr5pVMsbfnapKazuaVNSNQNaqqDaFpRr1Ttkphxs1s0NaqqGLpWGzUuZqxeWpzE0syqvUrWlako1aXqVhTlJpTNSktNJLaSjSkuqbWaztTNlyxYaykumaaFWqNsykNcqaE2opcxGlZSTUl1LOFzUpdSmpTaTtVmNLRGcxaqVM1qZdUrItKlzrrkVy6qVXSs6ZEbfHO11Kqk7lTyA",
+       "v": "v1:Wpm15eDI9H1ambXkwID0fVqZteTAgOT9Wpm1xMSQ5PlZmbXMxNTk+VmZtcyE1OTxWZm1zYSExPFZmbWNjKTE8VmZtZmIrMTxWZk1mQiswPHdmTURGETA4d2ZNTEYRODh35k1NRHQwOFLmTU1EdjAwUuZNSW1iMDBS5k1ZbWoyMELmTVlpajIyAuZNW0huMjIC5k1bWlYyIgKmTHJaViIiAqZccnJeIiYCplx2dnoiJoKmXHR2eiImgqbcZHZqBi6Cpt1kZHoGLIam3GxsfA48gqZYbGx0HDyCplhoaHAeHIKGWEpoMDo8AoZYSng4OjgChlhaeDg4OCQ2szMyNTY2A=="
+      },
+      "end": {
+       "a": "a1:icspqyNFpllVbUoTVWrSoiua1a1M0pUpqlvKylRJg3a6Kt6UFXSOqkmny5JXM7Ms01TL5pVMs7fnapI6zsaVNSPUdaqqHKFpRK1RMkphRs1skNKrqGTpWOXV2ZKxOUpzN0pyqPcrWnbU41aWqVlTtN5jNagtNJLqSui0uqbXaytTNlzTIawkumaTFWqMtyEN9obE0opMxGlVSTUp1LKVjUqdSmpbShlVmeLVKe1aqRMyqbdU7ItalzvpkVW6qV3SM6JUbdnO11Kqk7hbykkrRqKkWejrkJjZWqVVRppvcWomy9ja6clVMyyVZYnESqqSqRdUMyPSMpVXOY0Tpjti4zVJLzVGMycG1e0k20NlUtt5RLGuaPLS8PKRjq1rLJQTMawla0tM6a9asltSqmLRtFVilNfKq1Rqu9pzqWZu2WaaVTU2aQuuRtNtVqdtFFtRVKax1mFi1TKWuyWrXKRepSulptSLVukbrXpFZhRrZlztKWWeOUqE8t6ik1tA",
+       "v": "v1:S5k1ZbWIyMFLmTVltajIwQuZNWWlqMjIC5k1bSm4yMgKmTHpaViIiAqZcclJWIiICplx2cn4iJoKmTHZ2eiImgqZcdHZ6IiaCpt1kZHoGLoam3WRkegY8hobcbGx4DjyCplhobHAcHIKGWGhocB48AoZYSmgwOjgChlhaeDg6ODS2szMyNXY2LDazMzI1NjYMdrOyszY2Nixys7OzNjY2HFKzsrMzNjYeUrOzsTI2Mh5Sc7MxMjIyHlJzsTEyMzMeM3HxMbIzMx47cfFwMjMzHjlxcXAzMzE+OXFxcDMxOT45cXGwMTk5PDkx8LAxObm9MTCwsDExsb0wsLCwMTm4g=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 8104.45,
+     "end": 8115.586,
+     "desc": "Something under the gold",
+     "audio": {
+      "volume": 0.85
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:tqGLUvrL1lOtVy08i3JdUa1XXCVslqrUQszLlLIYyYWs6yDVqmylNEvRrhVNnSZcSy62UUZq1YrCnTRWJzhiwqiM4otMMlsYlvs5FrXQ07WzNbTZExVpcWMsKzKkklzGZltS24aELZWqqxIDNSaM5UtrX02pw5Jlz2iSWtLK8cHpPFWU2bmbGqn6UxIprHJIm0hJVko6cVnWxtDWUxa0NqiMrNQ1JrLNFo6tzlO1C3qt5qtVKZbVaasMqKaSs1iyhq1XNU1rZ6XUcqyoiSiitWlybJFGTVnJdiq6J3naZPJYWRNVU+rtoqmrtptczLEUarVc1SuSzMqZ4hWZ7NqbKNqV6LGlqQqVW0mVzpW7SUdWxrlIzdUjWLKqoMmbV1jpdiwivcTUu6082y1qXQxOrJTKTeJRJx6aFUE2Uy1zNTmdVa3rlNJFmqqZaqi7VS5VLJVFNStZmmzua2F2a2tSUoupVJRk1pbNnrWxPa0q7sWmvJUpuxzKpJdsc5jA",
+       "v": "v1:uixsTIweDAy6LGxMjB4MDECWBgaGiioYRNQOhI6KahxFzBYkKTFwGEWMCBAQKEgYRYwYSUhIOBhFzk5MDTA4eEmKXFSsqmBwZYzctK6iInRAnEq0rqqytEXcWhwm4rLURM5McMaiYtxVTWzs1qbi1OmszJykpuJc5Vm+tOSuotxqCNiYmMCwkFhYmJiQsJCAENCYkKCwSEDQmJioOMhARJiY0DgoQECEmMiICKBAhISY0CggQECEhNCQiNBAgITE0JCQ0ACEhMBQiCCwkKTEwNiowECkxIDgy8bJyWNjZawSUm7NTlzYmOxsTtiO2Mi7yguZnExqS9LmzN7unpKjYw=="
+      },
+      "end": {
+       "a": "a1:VM4qptK2pY0ljGnZXMqZq0SsqctTWli1ib7pRFVStNLatC0Myaaq1a0xSGlayNdFbyVamZY40rVkapFsrqVLVNe51kTqyUpq0qZZrK6tGMvKrKMyVXTlC1YbXRoTXjKlZNtqlqpHJKS2bWoblcXSkllrrbQws2lMlSga0tMpSVTLsarelpW1m1yolaVZlfapS7uNl6ks+ytFWrF1x5Gbbruq7Kk1M1TYptX0xK1cq+GKEjNce1UF7XBnrysS1tZLacpV5WbRlehrlyzSKMNEXdhfGyKVky4ulyrOuNZq1a5J2lsyxA+2dMG23Ry3YmypFCr1oNMZNSlRGrJSjfK5U0Ja+nFttcF1DpJl3O4VlkvYUi20VKjCayrxjqRWZbn1FmnKY2IsymKKheSU1LDHLPZkca7tZEzOmdUqp71SxSpLldmrWVZK1O260R0rUxektmdbLUbymq2O2WekS02iKV0xnkTVYlhGaK7Vqg7RKHlUbOpUqWLTm2cSzllA",
+       "v": "v1:601LlBg5SVB1dY6fmVgpYPXTzI0qODFQ8ardHZk4KTClWA0dGfnJcFN4jZ4YKamwMLGdHFkoqTDwlZ2fWiipsJFwDR5ZKSmw8fgdHhqoqbDxOIweWimpsHB4HB5baSmwE5JW5eDlpekZElbk4PWl5RlSUuTg9LXlSFli4vT0tOVImLCwkODw+EicsLiY4ND4WJioGJjg8PgJCQ0ODDAwtBQXNhgYNqTwubS8OSqouLCYsrS0tKS0lNGypqKm5uSk+aaiouLi5ubxtrLi4uLi4vOysuLi4uLi87Ki4uLi4uLzsqLi4uLi4vOyouLi4uLi87Ki4uLi4uKzsqLi4uLi4g=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 8200.15,
+     "end": 8204.78,
+     "desc": "He is not alone",
+     "audio": {
+      "src": "DOS",
+      "start": 8276.3,
+      "volume": 0.85
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:dRYuquWrZMKhVmyzjVip01VcMdyNqar13bsrMmK7XFdcbOqS1qq1Lo0qnmskrrWVZ1SVVYdVVS2ySumlLSTtTsrVRqqPKTLGHqbaZqUdqW6sizZmT3l5qenJwskXlVKqW0lo7FTao2QsapTT1tXFVdNp7J2sorTKjqiknVWaTVEsu0VfYltlPka11kxq0i6a6Fp22SbO1RWLjlQYNZr1yqq5UWa1Kboj2KtShpxUuW3V82ZanUSmxbRMnyqqVUutdPrm2rVB9e4lSxlWxbdecKnrapyUUsFrJyxk05ZVLLClMZNdaycmpMrWQzNk1NT2dso6S6sylOeetmWjRtGyeiY7pqXQOsUtq5LvljTqq0Yu3UnS1Y2q0lOm0KnBNbctNPKR5U1s86uKmQk1GyizVaU3WObjarJRJqpOVNlkYNUVKG6UqrSZbW7VohpWjaqruupZplaGyU5dmZZlnKsd2JLOirqrRrJeqlqo7TVU0qW4ZSc2XFqibKytswpA",
+       "v": "v1:hZ25/uNDX3YFjZ1+o+l3dgWNnZ+zkXdWBY0dm5ORd/aFjR2bk5l39pGRJq6KnrR4k5EmroqOtXiSlCauio60eJadJi6KjrR4lp2VLorOlHgWnZUmqo6e/BKUlSaqip78EpaVZ66KjrQQlJ1FrorOtRCUnQUuis60GJSdFS6qzrwNHD48bDi8uA0cPjxsOLy4DRQ8LGy8vLgNNDwsPLys+A02PGwsvKjYDTYsbCysqNgdNixsLKyo2Bw2LGwsrKjYHDZsbKysqNgcNmxsLKy42Bw2bGysrLjYGjZsbCysuNgaNmxsLKy42Bo2bGwsrLjYHmZM7KyouNgWbEzsrKi42A=="
+      },
+      "end": {
+       "a": "a1:pE1Ndawdm5OrOMzNk3VTWVko6zws21Keutq2zThuyai57JqVJMsUbLdajk3Tqq2Zu3WnT1QyS81u2lqtFNPcttmKQ5UdU066amQ0VGylTUeU1eqaJKrLFtrpqZt2maFVbSCZcqlSZLUbV0p1XjaqrmmLJrtaLq05dnZRtrKsduJbJjpmrVjbeqjpKzTVUkqSZRSd2XFeCfaytkxJipZ8otptNaimmVypGamz01GVZJqpy3XTMTO4qrZVVupTJlJ2STUNqnzaLqzmtvZqilWdy01Syzuk3NStS0ijetaUuS7TLKsrXJJx+SlKF6Wx0pSmaQtyp7V/NabtWaVGLUHTUql2svuq6mr2sa0JTLqdSRRdpClrWl11XNsyTUdqStKfNs0VplrRV163Kayuu2ploNsFE1VLqlJSSZM8VtKrFTSZNhsa7ongUfjpSkXihMTV0wuqspZu1nVr6vGJdVUl56TKWaxrWkU1SHWuU01W61aqqtssqsEmIl1VU1UA",
+       "v": "v1:DRQ8LDy8rLgNNjxsPLys2A02LGwsrKjYDTYsbCysqNgcNixsLKyo2Bw2LGysrKjYHDZsbKysqNgcNmxsLKyo2B42bEwsrLjYGjZsTCysuNgeNmxsLKy42B5mbOysrLjYFmRM7KyouNgWbEzsLKi42BZuzOysqLjYFm7M7KyomNgWbsysrKiY2DbuzOyuiJzYNu7MzIyI3Nix6MyQnNTGxrDozJCc1MbGsejMkJzUxsax7MyQnNTGxrHsTJGc1MbC8cxMkZzUxsL4zEyRnNTHwrjMSJGc1MfDuMxIkZzWx+O4zEiRlNTH47jMSJSU1MfjqMxIkJzUx+OoTEiQnJTG4w=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 8314.5,
+     "end": 8316.502,
+     "desc": "It looks at him",
+     "audio": {
+      "src": "DOS",
+      "start": 8280.93,
+      "volume": 0.85
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:e1Wj4m6REc0kW1TnUrfFVSzC7LKsaGUauJlM1ygS6lqrEyko1TYTPlSNa5NaKIlSZr0a1zsxJlvNdmdZtSpW+XrXWqzxOZqaPA808pHomhGkdwqxW5S0XbVxa2OdKpPMSutC4loTDmzamuZKg2Vm4oc8xo7FMdVKnZrNb2zWySqvQ5XU32/hDy88gpKOzScpW+cSTJXVyszGvU4lFY1MusYKpUqFT6vKrRWyM3pVDs5UectpXaPCbYKoHhmajJdgZklZb4fRBG/GSuQa2jBu8m2A7ZWjvDM2QieobNkwd9DiloNjpsy7rM5tjS1WlfDNWkyLUchKT5h4YNSt0h/JVhcinj49DmVJcu7qbOKZjYZij0KUJuT2NW0vxsJZKWwuomLR0tTazVlWBRVYsbyspstaresqvjkNHTb+dJs2VjYX061UxqnOcqEPMJXKieVYxTVRzVDKXbCa++m2qdL3ksuNhiz9EVo+gOWVyOcMyq4SSY2rXJxdXVRC1NTA",
+       "v": "v1:2MjI2OjIwODYyMja0tDQwNjI2Nry0tDA2MjY0tLS0MDIyNjS0tLQ0HBw8PDwsPBwoKCgoODg4OC0lJT08vDQwCwwOLqa2sxgbjI4urrYzGRmMji4upjIZJCZmNDU0NDAkJmZ1NTQ0MCQ2NnQ1NDQwNjY2dDU0NDE2NHZ0dDQ0MTExOigtNTU5MTkqMD01FTkhKSowLRUVGSE5KDA9ERUZMTk4NT0RHRkxMzg1PREdGTEzOD09ER0ZMTM4NT0ZHRkxMzg9PRkdGTEzODU9GR0dMTs4NT0ZGR0xOzg1HRkZHTg88HJ0dPTwcDzwcnR09PBQPPRydPT08FA49HJ09PTwQ=="
+      },
+      "end": {
+       "a": "a1:tC4loTDmzamuZKg2Vm4o+8xo7FMVVqnZrNa2zWyyqvQ5WU32/hDy88gpKOzTcoW+cSTZ3VyszCvU4lFY1MusYKpUqFT6vKrRWyM3pVDs5Uec9pXaPC7YKIHhmajJNgZklZf4fZBG/GSuQ62nBu8m2A7ZejvDc2QieobNkQd9HilqNjpsy7rM5tjS1WlfDNWkyLUUxKTph4aNSt0p/JVocinjo9DmVJOu7qbOKbjIZij0qUJmT2NW0txsLTKWwuomLR0tTazVlWBRVYsbyspstajasrtjkdHXb+dJs2VjYX061UzqnOcqEPEJVKieVYxTVRzVjKXbCa+sm2qdL3ksuNhiztEVo+gMWVyOcMyq4SSY2rXJhdXVRS1NTVMoUarpqkvIksrqFTU52WSexbGSjTvjuTklVOa5Fdqu4XBrZlxq7EiVRMouMqLUxm6dirjTVLtWrKIFPD1X1Koq5Zs3iTNJtqznWilVVp02sqV9WJVKsqSNanWbaQyiWXMA",
+       "v": "v1:LDA4uprazGBuMji6utjMZGYyOLi6mMhkkJmY0NTQ0MCQmZnU1NDQwJDY2dDU0NDA2NjZ0NTQ0MTY0dnR0NDQxMTE6KC01NTkxOSowPTUVOSEpKjAtFRUZITkoMD0RFRkxOTg1PREdGTEzODU9ER0ZMTM4PT0RHRkxMzg1PRkdGTEzOD09GR0ZMTM4NT0ZHR0xOzg1PRkZHTE7ODUdGRkdODzwcnR09PBwPPBydHT08FA89HJ09PTwUDj0cnT09PBQPLQydPbw8Ng8tDo09vDw2Bw0urT28PDYHDQ6tLbw8NgcMDq2tvDw2BwwOra28PDYHDA6trbw8NgcNDq0trDww=="
+      }
+     }
+    },
+    {
+     "src": "DOS",
+     "start": 8330.47,
+     "end": 8331.596,
+     "desc": "The eye",
+     "audio": {
+      "src": "DOS",
+      "start": 8282.932,
+      "volume": 0.85,
+      "fade_out": 0.3
+     },
+     "anchors": {
+      "start": {
+       "a": "a1:ksWstZWq2WYcpUWq1DmhW5lpWsqyVuL9NZ0bXhhTIzbkGpmIss7WrXMmzabTapVm1cqZFs8ss1ayHOSSuSQZyRbnO4Wp1dZtFkOkTzbrjajqTsZxZsNRimrc1sNXCmbXJJZczab3ipWji22pniktSvUcmlqhWTNCnnAwZNS8amjopYqpdulrTJZYTVI5WTY5bGekuZ21Eww7aW5hXRGqmYNKymz2zcm1lKcblFqqTeoqPOVz8WKxhsXFrS8qmapvNC5tTV1Jd8iCyuVwk2mZ2qNFlNVpNapYqrQzcdMrROLNWEcOWqmxyrx1gq2hXqFq6VWnMTRZdxJitFhsoOFOs3KjUYbmZWGwzZniQTG3NkPbT4xrF9plGEYrskfM15SmdMSt80nLiJknNyZpLHZS1EfKcjL3NUYnRq5y7h0zZmpgkudGtEOkeOxWcb3DkK/xJ1xtJjwi+6F4fWZOy+NONJV1njLOlqmWJ4e6qY9hkxVfLfeGVV3DfCo7i4rA",
+       "v": "v1:xe3x1LRMSPbF7fHUtExItsXt0dS0TEi2xe3R1PRMTPLl7dHQ9GxscuXl0VB0bGxy5eXRUHRsbHJl5dFQdOxscmXl8VB07Gx62MiImpiaioHYyIiamJqCgdjIiJqQkoKB2MiImpCSgoHYyJiakJKCgdjYmJqQkpKB2NiYmpKSkoMwMjI4MLjcRDAyOigwuJREMjI4KDi4kEQycigpOLiYxDJyKCk4uJjEWFh4WtDS8mNYWHha0NLyYVhYWFrR0vJjWFh4WtHS8mFYWHhS8dLiYVhIeFLx8uJhWEh4UtHS4mFYSHhb0dLCYVhIeFvR0tJhWGh4W9HS0mFISHhb0dLSYQ=="
+      },
+      "end": {
+       "a": "a1:F2rWQ5ySV2SCe6pc51GluuaM4uhwiKLdMZdNTdjMLVloM11bnOh5yUzaxFKLmLRW+FLmMeylMsUlqFazE1p8KwZoUc6ETpqHqc0NFJFVbM0lOZfLCarHa2+Nm4nklzO24kHhSa2MNap3UzgpGU1NUblUppTnYovVR71Ex7TMbiySMImYtSUm03VZxoVNqKu0rukymR3mFk1fedVoppqpRjVNFNbmTLxnYJRbqwxjy11qOFSOtEy0WHZJXRo04ibLJqJGUouNlD1p72ZU2jRd3KSzGTImbCY0xoh5adGNYvpsuUnddkjo2rYUjJiVvkN5cRXm7m3VJSaCWp3oRkZe5qrA8JVGXImubO9MEl2o9oxeHx2KrzO5clT/JMuJleeUXWSvB+zJWyxp5Kpvs+Z487MyQFF3ZXDONGpL/D7yyqq4Tw0XelNeFN7VLhWbDwymOY0NEY9pKokcJJbKmzlKy1G5Zzy015M7T1uzFC81JaYOTEqRR02VraWKXSqA",
+       "v": "v1:5eXRUPRsbHLl5dFQdGxscmXl0VB0bGxyZeXxUHTsbHLYyIiamJqagdjIiJqYmoKB2MiImpiSgoHYyJiakJKCgdjIiJqQkoKB2MiYmpCSgoHY2JiakJKSgSgyMjowmFxEMDI6ODC4nEQwMjgoMDiQRDIyKCk4uJBEMnAoKTi4mERYWHha0fLyYVhYeFrR0vJjWFh4WtDS8mNYWHha0dLyY1hYeFLR0uJhWFh4UvHy4mFYSHhT0dLiYVhIeFvR0sJhSGh4W9HSwmFYaHhb0dLSYUhoWFvR0tJhSEh4W9HS0mFISFhZ0dLSYUhIeHnR0tJjrCxw0DgQhMSsLHBQOBCExA=="
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

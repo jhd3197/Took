@@ -12,6 +12,8 @@ help them, from an empty computer to the finished movie.
   person's own computer or server. It reads this list and builds one MKV from the person's own
   copies of the three films. Their files are only read, never changed.
 
+The files in [`cuts`](cuts) are the same kind of list, for a trailer and a song.
+
 This repository holds no code. The app, its docs and its installers are in the FansCut repository.
 
 ## What they need
@@ -187,6 +189,24 @@ Tell them the time and the size, and ask if they want to start.
 
 This is a job too. FansCut has to stay open and the computer awake until it is done. Don't wait for it in the
 chat: tell them they can see it under **Jobs**. When it is done, the job's `result.outputs` says where the movie is.
+
+## The trailer and the song
+
+Took comes with two short extras, made from the same three films: a trailer of 1:47 and a song of 1:23 with
+scenes over it. They are optional, so ask before you make one. The song shows the dragon's attack on the town. This
+needs a FansCut newer than 0.1.14. Older ones don't list them.
+
+- **By hand:** on Took's page, under **More from Took**, press **Make it** next to the one they want.
+- **With a command:** `GET /api/cuts/extras?url=https://github.com/jhd3197/took` lists them with their `file`. Then
+  send that file, here for the trailer. FansCut adds it, matches it and builds it:
+
+  ```bash
+  curl -s -X POST http://127.0.0.1:6464/api/cuts/make \
+    -H "Content-Type: application/json" \
+    -d '{"url": "https://github.com/jhd3197/took", "extra": "cuts/trailer.cut.json"}'
+  ```
+
+With `"to_plex": true` they go under Took in Plex. If Took isn't there yet, they are added together with it.
 
 ## Afterwards
 

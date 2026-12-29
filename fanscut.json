@@ -5,6 +5,7 @@
   "version": "0.1.0-draft",
   "title": "Took",
   "series": {"title": "Took"},
+  "extras": ["cuts/trailer.cut.json", "cuts/fireside-song.cut.json"],
   "poster": "https://raw.githubusercontent.com/jhd3197/took/main/assets/poster.jpg",
   "credits": {
     "author": "jhd3197",
