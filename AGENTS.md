@@ -195,7 +195,7 @@ chat: tell them they can see it under **Jobs**. When it is done, the job's `resu
 Took comes with eight extras, made from the same three films: a short of 56 minutes about where the wizard was, four
 songs with scenes over them, and three trailers. The README has a table of them. They are optional, so ask which ones
 they want and don't make them all. If they haven't watched Took yet, `cuts/trailer.cut.json` is the one that doesn't
-give the end away. This needs a FansCut newer than 0.1.14. Older ones don't list them.
+give the end away. This needs a FansCut newer than 0.1.15. Older ones don't list them.
 
 - **By hand:** on Took's page, under **More from Took**, press **Make it** next to the one they want.
 - **With a command:** `GET /api/cuts/extras?url=https://github.com/jhd3197/took` lists them with their `file`. Then

@@ -89,7 +89,7 @@ All of these are made from the same three films, and Took is whole without them.
 
 The songs show pictures from all over the story, without telling it.
 
-In FansCut they are on Took’s page, under **More from Took**, each with its own button. With Plex they go under Took, not next to it. You need a FansCut newer than 0.1.14 for this. An older one makes Took as before and doesn’t show them.
+In FansCut they are on Took’s page, under **More from Took**, each with its own button. With Plex they go under Took, not next to it. You need a FansCut newer than 0.1.15 for this. An older one makes Took as before and doesn’t show them.
 
 ## Good to know
 
