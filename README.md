@@ -56,7 +56,7 @@ You don’t need Plex. If you have it, FansCut can put the movie there.
 
 1. [Get FansCut](https://fanscut.com/install/). If you already have it, update it first.
 2. Show it your films. It finds Plex and Radarr by itself. For a normal folder, go to **Settings**, then **Sources**. Each film needs a folder of its own in there.
-3. Press **Open in FansCut** above. You can also open **Discover** in FansCut, choose **Add by repo URL** and paste `https://github.com/jhd3197/took`.
+3. Press **Open in FansCut** above. You can also open **Community** in FansCut and paste `https://github.com/jhd3197/took` into the search box.
 4. Build it. FansCut shows how long it takes and how big it gets on your computer. Your own files stay as they are.
 
 ### Or let your AI help you
@@ -112,6 +112,12 @@ If a cut feels off, or a scene should be in or out, [open an issue](https://gith
 ## Make your own
 
 Fork this repository, change the cut in FansCut’s editor, export it over `fanscut.json` (the short, the songs and the trailers are in `cuts`) and put your name in `credits`. You can use the times, the notes and the drawings for anything, as long as you say where they come from ([CC BY 4.0](LICENSE)). The version to watch is on `main`. I work on the next one on `dev`.
+
+## More to watch
+
+[Leaf Cut](https://github.com/jhd3197/leaf) turns a long series into movies, with the recaps trimmed away.
+[Waltz](https://github.com/jhd3197/waltz) follows 25 songs through 17 animated films.
+[Open FansCut Community](https://fanscut.com/community/) to find cuts for your library.
 
 ## Fair play
 
