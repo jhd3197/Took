@@ -91,6 +91,10 @@ The songs show pictures from all over the story, without telling it.
 
 In FansCut they are on Took’s page, under **More from Took**, each with its own button. With Plex they go under Took, not next to it. You need a FansCut newer than 0.1.15 for this. An older one makes Took as before and doesn’t show them.
 
+## Watch in six episodes
+
+For a shorter evening, the [TV guide](tv/README.md) divides the journey into six episodes of about 41 to 60 minutes each. It includes six illustrations, a scene map and a place for all eight extras in Specials. Keep the complete movie for when you want to watch straight through.
+
 ## Good to know
 
 Took is still a draft.
