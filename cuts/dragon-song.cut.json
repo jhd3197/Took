@@ -4,6 +4,7 @@
  "id": "jhd3197/took-dragon-song",
  "type": "song",
  "title": "The dragon's song",
+ "poster": "https://raw.githubusercontent.com/jhd3197/took/main/assets/dragon-song.webp",
  "series": {
   "title": "Took"
  },

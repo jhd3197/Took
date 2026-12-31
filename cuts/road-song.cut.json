@@ -4,6 +4,7 @@
  "id": "jhd3197/took-road-song",
  "type": "song",
  "title": "The song of the road",
+ "poster": "https://raw.githubusercontent.com/jhd3197/took/main/assets/road-song.webp",
  "series": {
   "title": "Took"
  },

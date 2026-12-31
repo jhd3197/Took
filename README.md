@@ -73,19 +73,19 @@ An agent on your computer, such as Claude Code or Codex, can do the steps with y
 
 All of these are made from the same three films, and Took is whole without them. You make only the ones you want.
 
-| | Length | |
-|---|---|---|
-| **A short** | | |
-| Where the wizard went | 56:18 | What he was doing while the others walked on. Took leaves this out, so here it is in one piece. It gives away the middle of the story, so watch Took first. |
-| **Songs** | | |
-| The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. |
-| The song of the road | 4:26 | From the front door to the first sight of the Mountain. |
-| The dragon’s song | 4:56 | Fire, gold and night skies. Calm enough to leave on in the background. |
-| The farewell song | 4:08 | Hills, rivers and the road back to the garden. For the background too. |
-| **Trailers** | | |
-| Took trailer | 1:47 | How it starts, some of the way, and who is waiting at the end of it. It doesn’t say how it ends. |
-| Where the wizard went, trailer | 1:28 | For the short. |
-| Took trailer, Gen Z edit | 1:08 | The same journey, told by somebody with a phone. |
+| | Extra | Length | Description |
+|---|---|---|---|
+| | **A short** | | |
+| <img src="assets/where-the-wizard-went.webp" width="48" alt=""> | Where the wizard went | 56:18 | What he was doing while the others walked on. Took leaves this out, so here it is in one piece. It gives away the middle of the story, so watch Took first. |
+| | **Songs** | | |
+| <img src="assets/fireside-song.webp" width="48" alt=""> | The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. |
+| <img src="assets/road-song.webp" width="48" alt=""> | The song of the road | 4:26 | From the front door to the first sight of the Mountain. |
+| <img src="assets/dragon-song.webp" width="48" alt=""> | The dragon’s song | 4:56 | Fire, gold and night skies. Calm enough to leave on in the background. |
+| <img src="assets/farewell-song.webp" width="48" alt=""> | The farewell song | 4:08 | Hills, rivers and the road back to the garden. For the background too. |
+| | **Trailers** | | |
+| <img src="assets/trailer.webp" width="48" alt=""> | Took trailer | 1:47 | How it starts, some of the way, and who is waiting at the end of it. It doesn’t say how it ends. |
+| <img src="assets/trailer-wizard.webp" width="48" alt=""> | Where the wizard went, trailer | 1:28 | For the short. |
+| <img src="assets/trailer-gen-z.webp" width="48" alt=""> | Took trailer, Gen Z edit | 1:08 | The same journey, told by somebody with a phone. |
 
 The songs show pictures from all over the story, without telling it.
 

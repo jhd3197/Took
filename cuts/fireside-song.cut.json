@@ -4,6 +4,7 @@
  "id": "jhd3197/took-fireside-song",
  "type": "song",
  "title": "The fireside song",
+ "poster": "https://raw.githubusercontent.com/jhd3197/took/main/assets/fireside-song.webp",
  "series": {
   "title": "Took"
  },
