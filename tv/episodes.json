@@ -1,0 +1,217 @@
+{
+  "title": "Took television layout",
+  "formatVersion": 1,
+  "status": "reference",
+  "baseRecipe": {
+    "path": "../fanscut.json",
+    "id": "jhd3197/took",
+    "version": "0.1.0-draft",
+    "commit": "fae940dacf76c6f5487a8187dbd4dbddcdd4f92a",
+    "segmentArray": "parts[0].segments",
+    "segmentCount": 166,
+    "numbering": "one-based inclusive",
+    "referenceDurationMs": 18719118
+  },
+  "show": {
+    "title": "Took",
+    "summary": "Bilbo leaves the Shire with thirteen dwarves and a wizard. This six-episode edition follows their journey from the unexpected party to the road home. Watch the eight optional extras in Specials.",
+    "poster": "../assets/poster.jpg",
+    "background": "../assets/took.webp"
+  },
+  "seasons": [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "poster": "../assets/trailer.webp",
+      "episodes": [
+        {
+          "code": "S01E01",
+          "episode": 1,
+          "title": "An Unexpected Gathering",
+          "summary": "A quiet evening in the Shire turns into a dinner party for thirteen unexpected guests.",
+          "segments": {
+            "first": 1,
+            "last": 16,
+            "firstScene": "A01",
+            "lastScene": "A18"
+          },
+          "referenceStartMs": 0,
+          "referenceDurationMs": 3382846,
+          "artwork": "art/S01E01.jpg"
+        },
+        {
+          "code": "S01E02",
+          "episode": 2,
+          "title": "Beyond the Valley",
+          "summary": "The company finds a hidden path into the valley. Bilbo has to find his own way through the mountains.",
+          "segments": {
+            "first": 17,
+            "last": 38,
+            "firstScene": "A20",
+            "lastScene": "A40"
+          },
+          "referenceStartMs": 3382846,
+          "referenceDurationMs": 2825490,
+          "artwork": "art/S01E02.jpg"
+        },
+        {
+          "code": "S01E03",
+          "episode": 3,
+          "title": "The Forest Path",
+          "summary": "Beyond the mountains, a long stretch of forest stands between the company and the road east.",
+          "segments": {
+            "first": 39,
+            "last": 65,
+            "firstScene": "A41",
+            "lastScene": "D13"
+          },
+          "referenceStartMs": 6208336,
+          "referenceDurationMs": 2904111,
+          "artwork": "art/S01E03.jpg"
+        },
+        {
+          "code": "S01E04",
+          "episode": 4,
+          "title": "The Lonely Mountain",
+          "summary": "The journey continues by river, through Lake-town and up to the hidden door.",
+          "segments": {
+            "first": 66,
+            "last": 99,
+            "firstScene": "D14",
+            "lastScene": "D53"
+          },
+          "referenceStartMs": 9112447,
+          "referenceDurationMs": 3564938,
+          "artwork": "art/S01E04.jpg"
+        },
+        {
+          "code": "S01E05",
+          "episode": 5,
+          "title": "At the Gate",
+          "summary": "News travels quickly from the mountain. The roads fill with unexpected visitors.",
+          "segments": {
+            "first": 100,
+            "last": 134,
+            "firstScene": "B02",
+            "lastScene": "B28"
+          },
+          "referenceStartMs": 12677385,
+          "referenceDurationMs": 2454788,
+          "artwork": "art/S01E05.jpg"
+        },
+        {
+          "code": "S01E06",
+          "episode": 6,
+          "title": "The Road Home",
+          "summary": "Bilbo faces one last test before he can turn his thoughts to home.",
+          "segments": {
+            "first": 135,
+            "last": 166,
+            "firstScene": "B30",
+            "lastScene": "B54"
+          },
+          "referenceStartMs": 15132173,
+          "referenceDurationMs": 3586945,
+          "artwork": "art/S01E06.jpg"
+        }
+      ]
+    },
+    {
+      "season": 0,
+      "title": "Specials",
+      "poster": "../assets/where-the-wizard-went.webp",
+      "episodes": [
+        {
+          "code": "S00E01",
+          "episode": 1,
+          "title": "Where the wizard went",
+          "summary": "What he was doing while the others walked on. Took leaves this out, so here it is in one piece. It gives away the middle of the story, so watch Took first.",
+          "kind": "short",
+          "cut": "../cuts/where-the-wizard-went.cut.json",
+          "artwork": "../assets/where-the-wizard-went.webp"
+        },
+        {
+          "code": "S00E02",
+          "episode": 2,
+          "title": "The fireside song",
+          "summary": "The song from the first evening, with scenes from the journey over it.",
+          "kind": "song",
+          "cut": "../cuts/fireside-song.cut.json",
+          "artwork": "../assets/fireside-song.webp"
+        },
+        {
+          "code": "S00E03",
+          "episode": 3,
+          "title": "The song of the road",
+          "summary": "From the front door to the first sight of the Mountain.",
+          "kind": "song",
+          "cut": "../cuts/road-song.cut.json",
+          "artwork": "../assets/road-song.webp"
+        },
+        {
+          "code": "S00E04",
+          "episode": 4,
+          "title": "The dragon's song",
+          "summary": "Fire, gold and night skies. Calm enough to leave on in the background.",
+          "kind": "song",
+          "cut": "../cuts/dragon-song.cut.json",
+          "artwork": "../assets/dragon-song.webp"
+        },
+        {
+          "code": "S00E05",
+          "episode": 5,
+          "title": "The farewell song",
+          "summary": "Hills, rivers and the road back to the garden. For the background too.",
+          "kind": "song",
+          "cut": "../cuts/farewell-song.cut.json",
+          "artwork": "../assets/farewell-song.webp"
+        },
+        {
+          "code": "S00E06",
+          "episode": 6,
+          "title": "Took trailer",
+          "summary": "How it starts, some of the way, and who is waiting at the end of it. It doesn’t say how it ends.",
+          "kind": "trailer",
+          "cut": "../cuts/trailer.cut.json",
+          "artwork": "../assets/trailer.webp"
+        },
+        {
+          "code": "S00E07",
+          "episode": 7,
+          "title": "Where the wizard went, trailer",
+          "summary": "For the short.",
+          "kind": "trailer",
+          "cut": "../cuts/trailer-wizard.cut.json",
+          "artwork": "../assets/trailer-wizard.webp"
+        },
+        {
+          "code": "S00E08",
+          "episode": 8,
+          "title": "Took trailer, Gen Z edit",
+          "summary": "The same journey, told by somebody with a phone.",
+          "kind": "trailer",
+          "cut": "../cuts/trailer-gen-z.cut.json",
+          "artwork": "../assets/trailer-gen-z.webp"
+        }
+      ]
+    }
+  ],
+  "playlist": {
+    "title": "Took · Season 1",
+    "episodes": [
+      "S01E01",
+      "S01E02",
+      "S01E03",
+      "S01E04",
+      "S01E05",
+      "S01E06"
+    ]
+  },
+  "credits": {
+    "source": "https://github.com/jhd3197/took",
+    "author": "jhd3197",
+    "license": "CC-BY-4.0",
+    "licenseFile": "../LICENSE",
+    "changes": "Episode groupings, summaries and six illustrations generated with built-in ImageGen using the original drawings as style references."
+  }
+}
