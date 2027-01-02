@@ -161,6 +161,11 @@ the cinema version: tell them before they build.
 
 ## 5. Build it
 
+For English captions, check that **each** extended film has English text subtitles. A picture-only track on
+the second film can leave Episode 4 without captions and affect the companion film too. Follow the
+[subtitle instructions](README.md#subtitles) for local source files. Check the output against the source
+before adding it to Plex. Keep captions, OCR data and media out of this repository.
+
 Check these with them, in this order:
 
 - **Graphics card.** `GET /api/doctor` has an entry `nvenc`. If it says there is a card that works but builds don't

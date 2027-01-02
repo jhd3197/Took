@@ -120,7 +120,7 @@
     },
     {
      "src": "AUJ",
-     "start": 6660.488,
+     "start": 6657.986,
      "end": 6777.897,
      "desc": "In the morning, Galadriel offers her help",
      "transition": {
@@ -133,14 +133,14 @@
        "v": "v1:IWMrIiIyMrIhYysiIjIysiFjKyIiMjKyIWMrIiIyMrIhYysiIjIysiFjKyIiMrKyIWMrIiIyMrIhYysiIjKysiFjKyIiMrKyIWMrIiIyMrIhYysiIjIysiFjKyIiMjKyISMrIiIysrIhYysiIjIysiFjKyIiMrKyIWMrIiIyMrIhYysiIjKysiFjKyIiMjKyIWMrIiIysrIhYysqIjIysuCwwMDA0OjgsNDIwMCQ6OBQyMTAwJDo8NTExMDAkOzg5uDAwMCw7ODg0MDAwJDM4NDY4MDAkOjw2OCgwMCQyODI6KDAwJDg4ODooMDA0ODg4MjgwsDQ4ODAyODCwNDg4A=="
       },
       "start": {
-       "a": "a1:ZcyJVpCoo06rG3mxoyY1tKYlVroozVmNMS3KmSr1WbtWnNdmyNxZqlLaaVJmorTQqMa0kVZSXKklpUUpUEkrNtQjUqrvdUrrSzSq3bdMbT1XRlvNVs2qzqiuJlWsrFxErIZZFZ1ZSSirTKf8YiGa21tXSudoNm6YlFjjLUtS1cVYiJtJW2uaupDjVtWyqt5FE1WU8JroyynRM7E2qTGlXNO16R0hWVq2KV0Xpk5SOrDZpSosw+be1RzNiTVmbXJmtLWN7Ek7JRqqmi1Y1Fiookmic1RokUz1qWI6UjJdTMTMLF62RrXKm5GKw5WLYiAZzaOohRG5lzEnO3sbVWrbU1NrYVJWs6bG1q2ZThSm1Nqv72VN2aqhoqXUc0ZManHpmZzVZuq6SCr8eFDNqjZDhxpSrgcMyrE+dKmyMmfp2szs2jmrTZZMnLJupbOxZI1hZ+OZdOpzlm3TdnBVuqxgMQZNmZc6Iwk+NtjNtYi5qxKpD3ZkSzPGyWrzBsAA",
-       "v": "v1:wcrCyuDg5MzCysuC4ODE7IrKi+Lg4MbsiouLYmDgxq6Cy4tg4ODi9oOLCWHg4OL2g4kJYeDg4vaDiYlh4KDi1oGJiWHwkOLWgYmpYfDQ4tKBiaXh8NDy8oGJpfDQ0PL6gYGl8NDQ8OqBgaVw0IDw6oGFpHDYiPDoiYSkcNio8OiY3P//9/e+v5jc/7//976/mJz/v//3/r24nP6/v/f+vbi8/n+/9/79OLj+e7/3/vw8OP57f/f+/Tw8/vt7//79LDy++nv//3wsfL76++/vfGxsvvv768/8bGy++9vrz/xs7O7b2+vv/mzsb1vb6+/+bOxvW9vrz/7MzE/Zn+vP/g=="
+       "a": "a1:jWZmatTqyUtVq43Stzt2cqrSxu1lZ1FlTLZE6MlGWN4ylOkJ0lblXqzNJUxtMRqq0oZG6NWlStrNq0kUyZpyoi1SaaVMWtRXbJclJszVdtxsGa9MmRkkWqiaW5azbRqVLrVdtquleqsrNYyqRhR1bUkdV9EzVOuNLvLLmxKtIVFGnVY280NHTGtpREqtdFGKkzpqW5UyVerzdq057t2VuLNUpbTSpM1FaaFRjWsmrKS9UklKilOhklZtqGal1drilcaWaVW7bpjaOq7ct7qlE1WdVVxsq1lYuIlYDLJrGrKSUV6ZT/jOQzU2tqaVjtRszXEgscZaluWzirERNta21zV1Icatq2VVrIomqynxNdEW0yJnYm1SQ0q5pmrSMkKytexSui9MnKR1YaNKVFmDz52qOxsSakza5M1pSxnaknbKNVV0WrGosVFEk0XmqNEimOtSxHSkxPm5qZhYueiNaxU3IxSGKxbEQDObQ1EIJ3MmYlx29raq1bK2p9TA",
+       "v": "v1:YVNTwYTFsTFh05OFpsWx8dCTk4WmpLH5oCMUJKakcfkiIgQmJiBg+GITJScmYGDsQQekZ0Zg4OwRp2ZDQmDg7KFmRkNC4ORsoUZCSuLg5MzBysLK4ODkzMLKy4Lg4MTsisqL4uDgxuyKi4tiYODGroLLi2Dg4OL2g4sJYeDg4vaDiQlh4ODi9oOJiWHgoOLWgYmJYfCQ4taBialh8NDi0oGJpeHw0PLSgYml8NDQ8vqBgaXw0NDw6oGBpXDQgPDqiYWkcNCI8OiBhKRw2Kjw6Jjcf9/3976/mNz/v//3vr+YnP+///f+vbic/r+/9/69uLz+f7/3/v04uP57v/f+/A=="
       }
      }
     },
     {
      "src": "DOS",
-     "start": 1403.862,
+     "start": 1401.36,
      "end": 1542.417,
      "desc": "Beorn tells him what is moving, and about the tombs",
      "transition": {
@@ -153,14 +153,14 @@
        "v": "v1:TExMRlbEhhhMTFxOV5QGGERcXExThRYYTExMLlPDVhomJCweZ0VEGpOVNhdLc2JhZmHgt3cm7cvjY+OxcTPjwmBg47N1JevHYGLjt3Ql6sdiY+emZGbqp2Bn52bsYuqnQWdmZupi6q5BZeZm4mbmp2Fl5qJmZuanYWHmomZm5qdhY+aiZmZmp2Fj5qJnZ2bnYWNmpmcnZsdlY2amZ2dj5zM7O7NTCuo9Mzu7s9MLaj0ZG5szkxtbdRubOzOzG9t8MxszM5Mb+3ozMxOyMrL69DMzMzYyMvXVcjsyNjKx9dlbGzsWUtPV2VsbG1ZW2enbW1tbUlrMyrrT2tqG7s7qsg=="
       },
       "start": {
-       "a": "a1:9ZCQmkpboSDF2aUrbImdhlNZWX0BmpGwueLitcoDaFWqlRDRY6hr0yaladOwrW0aUrGtKlqlqUpFlmkakFRCe3xyaiZ2w9s26TomcWrZxqyVVFKUU47bVPdMq36xpKPKuVSI1NMSqXGqUmVN1Jau1Mqo7lZp1W00pM6Heq0aQKptHSSkppdZTZ0qS7MIVcyjEsmLKHsRlSnZMjKplxRx55Z4iM0hNOE6KMGmHdqiq1x5kNT4a1iFqXLPnayMHVY56V4kS6ncxeiiZypB29FdrsoOd3lMWZSqqie1fDJYz6m9NFNJKTp629KZi3wqy9sWXLi1kNVJ01HJprOWeSVJFJPQ+HGxp5rvVaWhvTa4uNGwiwn7OYs6dbQ5GVm5M40WdGU9cniJOyrKpk5Pjxid0JtWSahWjsOb0Oay5ZmypQVjJZL8J2aINVpa0xK61OWqHPTZzDSldKdpNSs2aQmjZUjSE29rtivFd0tUlz1iK2NdTLGzqVPJfVIyZpPA",
-       "v": "v1:sbOx5eTNrVmzs7PhxM1tWaS0tfHU1dXVpLS18dTV1dWktLXx1NXV1aS0tfHU1dXVpLS18dTV1dXk9PXz9NTV1WT09dN0VNXVZHT103R05NVkdHbzdnTk9WR0cnJydGR0NLQ2cnJ0ZPQcVNYyNjRktAw0dzM+NCS1DCRl1ywsJDV6JwJprm6qa3onAmmubqpreicCaaxuq2t6JwJprm6rK2onAmmubqs7aicCae5uqztqJwJ57m6rO2onAnnqbqs7aicCefpuqztqJgJ56m6rO2omAmnqaqs7aiYCaepqqztqJgJp6mqrO2omAnjqaqs7aiYCeOpqqztpJgJo6mqrOw=="
+       "a": "a1:pNqYyzI5tTrRZy1lFNauUcs2mSNnMyVgy2zDY9k0idWiNklE1w3KKdKsrRNqurPapzGxVbUrbRGjNVtSM6cq2nUzZtSSq1THiJVtua2UssYpdk0poaOqrTVlUo5YyRtVNUoaLOlKmEiajOVjuyNK0UdXQkRq03eTnFjuMSE0tLdCQY+zSlbREzuMorKyMkMlI2FxhcVrtCbQq1QqIaLHWNcmTUrTp2Fa2jSnYtJUsUNSFIss0jUiqITmeOTVTK2Dtm3SdEzi1bONWaqopSinHbapzpVUfWNJQ5VyoTOppiVC41SkyrspLV2ptVHcqNOq6mlJjRz1WjSBVNo6SUnpKraZelSXZhCrmVYlkzZQ9mMqWbImZVMuKePPLPkRmkJLxjVRw1g7tUVWuPOhqfDGswtS5Z87WRg6LHPSvAmTE7mL0gSPVIOVsrld1Bxu4pgzKVVUTOr4ZPGfUzjopphSdOW3pSMe2FeWtiy5WWshqpW2o5Ndawzy2pcpJ6DA",
+       "v": "v1:eHhoeVl5LWk8PDwsPJy0tJyclpbc3rKUzsrKzlpaWlznY2M7LamuuvFl3ZVd3U6bMbWVtKTnXduxtJWWlPV1WbGzlZa05WVdubG1trTlbV2xs7Hl5M2tWbOzs+HEzW1ZpLS18dTV1dWktLXx1NXV1aS0tfHU1dXVpLS18dTV1dWktLXx1NXV1eT09fP01NXVZPT103RU1dVkdPXTdHTk1WR0dvN2dOT1ZHRycnJ0ZHQ0tDZycnRk9BxU1jI2NGS0DDR3Mz40JLUMJGXXLCwkNXonAmmubqpreicCaa5uqmt6JwJprG6ra3onAmmubqsraicCaa5uqztqJwJp7m6rOw=="
       }
      }
     },
     {
      "src": "DOS",
-     "start": 1609.051,
+     "start": 1605.715,
      "end": 1695.387,
      "desc": "The forest gate: a sign on the old stone, and he has to go",
      "transition": {
@@ -169,8 +169,8 @@
      },
      "anchors": {
       "start": {
-       "a": "a1:Z81SqmhGyiVSjVUqqVTOptSq9XqxJNS2Q6zQ1XajKU3oavJutaikVNVLXtR0abKrkm6y9sVqz6UUYtb1hqzZjOGL6pUsSVUNcWWJVGKqpjqNaitbDWpVUWIW1Ski0jKWjLTVxVoFYnOLLcpc2cmgaWjxkoDWSpXJQs3FTNJOCLWranFII2bUy9zFzXoD8QMSrEbOJGlx9Dj5tHPl0Ua0aOyszibxSJqNmXyZNVvzeVzpm6tlT2tVdltGXCVpaqzKisdb4MyJVlPYkZKrVjmbJpbE2XGVUm8ZUyeU7E6Noj6LFpkhqd7MyVcRm6xUqZPC1K0zucYsbfR05K5KGPpRfNomdHFqVZMXatSrZjOzGm3ChwYl1saOHNqLxOPFSaf9wahrkdZWyIZzh4uTT7oeZJUieW3ZskS2Krk0OU8cOTastx0ybVtJjzkcU1QOGptjiB45KrYuxLuqdQTNm1VKhR8ygh+4q6ryp82KtaUZ9VdFcyWHjMXmTHKSypvA",
-       "v": "v1:xubs7quamrnG5Ozu+t6asMTM6u722piwxM3K7v7amLTNy87m3tjYtM3Kzube2NC2jt7O5t7Y1Lee3t7G2NjUt+6smIi0HBzYbqyYqLQInNhurJioLAiY2G6smKgsCJjYbqyYqCgImNhuqJioKAiY2O6omKioGBiY7qiYqCgImNi8vbGys7GxMb29s7KzsTExvb2zs7OxMTG9vbOzsbExMb29s7OxkTExvb2zs7GRsTG9vLOzsZGxMby8s7OxkbExvLyzs7GRMTC8vLOzsZExMDBw5LCw4KDQMHDksLDgoNAwcOSwsOCg1DJw5PCw4KDUMHDk8LDgoNQycOSwsOCg1A=="
+       "a": "a1:NMy1bmtovKTUv2t2YLleUqRtqVZlEularbWRZnSyKzVi00XMPsVtU0ItSLNmrlqJapJza19U3RSlVue7M1Om64OzUuV3B2qp8o7olWPYOO5qc5X4S3dlr5M6VXGBWdIia0GappoZ/JlTdDP5lLivOztZdpcxOUNXWmKWZq02atFTRq6xZDRm1kWiqudWak3KLqrWNVxbNNUYltJJjJtKqZiLlNVUkYmVSq2xm30ziI1VqUVqteNTK1SCVZOq7QZSy1DVpLltMam5vpa4qajVZVNU2STNilmcasrVrasF0btZ0hLXKtqSqrpSyxEw1VUEdRSUbpS61KqgVC2qUUWteS0aeyrK9qqhRxVYlbuXNVTV8eMlQa2zokqlmcpXpLwRJVfUaJBGzanVNIWLUiejljVYjY0I0qPpebMox8GjrKrRm2me5eORsxsy6TpKN2byudOnW8qUlmrMtSy8VtjVCZQXjbvDqSscp5MjJU3M8mdKLYGy5yo0FrWWXwnA",
+       "v": "v1:LojYyJaMjNluKJjoqrqYmeBw0rKa0rLy4LKyupKystriIlJSsrIy2OKWktJyclHYlhKSsvLz0NaykrKys9XWzLays7Ny1t7atqOzcmTWjtui4+JkpJyL22JmYuSkn4ubZmLk7K6bm5jm5uzsr5qauMbk7O663pqxxMzq7vbambDEzOru9tqYtM3Lyu7e2ti0zcrO5t7Y0LbNys7m3tjUto7ezuba2NS37qyYiLQcHNjurJiItAwc2G6smKgkCJjYbqyYqCwImNhurJioKAiY2G6smKgoCJjY7qiYqKgYGNjuqJioqAgYmLS9ubKzsbExvb2zsrOxsTG9vbOys7ExMQ=="
       },
       "end": {
        "a": "a1:nDNLcXRsaqxSyY8qhsWeLjVMmlBE3kVJkcWy6dVmlUbTgpkbbTYpMiVUvJZVzkUxVJNLLaamtMRLJVGqytpt80Msk0qc1VmkzSfqe6KTVSqt2ujiVRh5izONLY8HLuvYW1yS1GnZYuZpvKNNNMpNQxJLXU2cJT0yylUTmlGF+SVqsVyj0qXicrGN2qaVdCVvTDtZjNXV4qRbNZpV0pRNJKsUqsndUamqIzKqsVc2qn9SJmsRRLrptXYzsWrarmqOnC1oMTtU5qpNWSpq2TtrtEVWVRdUyrpamSuVYqE6F2qOlalTdTlqlraq1MUcq1OKUyk0VoQi3FK1QpPrtUNtdqVqmjUsTdHyWk7aqpOq8qqVGqYmNZq1qqUtWHJVym1RiVGuSr4lGaZqqNPJbtUiqhTTrFTOjdMdZNsrqdwP12qSryzr1IVf06BUiKDFkbkZQYMzNn98bbkRztjHsLYWD2VjTEDERVV1ILFVqqqrzrtI9VmsatFKMpKxilWA",
@@ -361,5 +361,6 @@
     }
    ]
   }
- ]
+ ],
+ "version": "0.1.1"
 }

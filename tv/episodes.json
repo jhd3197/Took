@@ -5,8 +5,8 @@
   "baseRecipe": {
     "path": "../fanscut.json",
     "id": "jhd3197/took",
-    "version": "0.1.0-draft",
-    "commit": "fae940dacf76c6f5487a8187dbd4dbddcdd4f92a",
+    "version": "0.1.1",
+    "commit": "c0323a1901d79e7e2ece962081aca32c4f1026cc",
     "segmentArray": "parts[0].segments",
     "segmentCount": 166,
     "numbering": "one-based inclusive",
