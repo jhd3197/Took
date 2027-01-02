@@ -57,7 +57,15 @@ You don’t need Plex. If you have it, FansCut can put the movie there.
 1. [Get FansCut](https://fanscut.com/install/). If you already have it, update it first.
 2. Show it your films. It finds Plex and Radarr by itself. For a normal folder, go to **Settings**, then **Sources**. Each film needs a folder of its own in there.
 3. Press **Open in FansCut** above. You can also open **Community** in FansCut and paste `https://github.com/jhd3197/took` into the search box.
-4. Build it. FansCut shows how long it takes and how big it gets on your computer. Your own files stay as they are.
+4. [Check your subtitles](#subtitles), then build it. FansCut shows how long it takes and how big it gets on your computer. Your own files stay as they are.
+
+### Subtitles
+
+Check all three extended films before building. If the second film lacks English text subtitles, captions can disappear about 17 minutes into Episode 3 and return at the start of Episode 5.
+
+FansCut reads embedded text or a matching subtitle file beside each source movie. If your only track is PGS or VobSub, use optical character recognition (OCR) on your own copy and check the resulting text and timing. For a source named `Film Two.mkv`, save regular English as `Film Two.eng.srt` and English with sound descriptions as `Film Two.eng.sdh.srt`. Keep the source movie’s clock. FansCut adjusts the lines as it makes the cut.
+
+Check the barge scene and *Where the wizard went* before adding the results to your library. If a caption is missing at the barge, look near 1:14:34 in the second extended film. Some tracks group two remarks into one caption across the edit. Split that caption at the pause in your source SRT so FansCut can keep the part you hear.
 
 ### Or let your AI help you
 
@@ -76,7 +84,7 @@ All of these are made from the same three films, and Took is whole without them.
 | | Extra | Length | Description |
 |---|---|---|---|
 | | **A short** | | |
-| <img src="assets/where-the-wizard-went.webp" width="48" alt=""> | Where the wizard went | 56:18 | What he was doing while the others walked on. Took leaves this out, so here it is in one piece. It gives away the middle of the story, so watch Took first. |
+| <img src="assets/where-the-wizard-went.webp" width="48" alt=""> | Where the wizard went | 56:26 | What he was doing while the others walked on. Took leaves this out, so here it is in one piece. It gives away the middle of the story, so watch Took first. |
 | | **Songs** | | |
 | <img src="assets/fireside-song.webp" width="48" alt=""> | The fireside song | 1:23 | The song from the first evening, with scenes from the journey over it. |
 | <img src="assets/road-song.webp" width="48" alt=""> | The song of the road | 4:26 | From the front door to the first sight of the Mountain. |
@@ -97,10 +105,9 @@ For a shorter evening, the [TV guide](tv/README.md) divides the journey into six
 
 ## Good to know
 
-Took is still a draft.
+In version 0.1.1, the barge conversation starts a little earlier in the audio. The movie's length and all six episode breaks stay the same. *Where the wizard went* restores the questions and instructions at three scene changes, adding about eight seconds. If you have an older copy, update both cuts in FansCut.
 
 - **Other releases:** I timed it on my copies. Every cut point has a fingerprint of the sound and the picture around it, so FansCut can find the same spot in yours, even if your copy starts a little earlier or later. It does this by itself before it builds.
-- **Subtitles** come from your copies. FansCut carries over text subtitles, but not picture subtitles.
 - **Credits:** they are the ones from film 3, with its song.
 
 ## What I want to try next
